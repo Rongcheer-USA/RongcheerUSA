@@ -4,40 +4,46 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Rongcheer USA | Precision Automation &amp; Machine Vision Equipment</title>
-<meta name="description" content="Rongcheer USA builds precision automation, machine vision inspection, automated dispensing, and servo fastening equipment for North American consumer electronics manufacturers.">
-<meta name="theme-color" content="#0f172a">
+<meta name="description" content="Rongcheer USA delivers precision automation, machine vision inspection, automated dispensing, and fastening lines for global consumer electronics manufacturers.">
+<meta name="theme-color" content="#0a1935">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Rongcheer USA | Precision Automation &amp; Machine Vision Equipment">
-<meta property="og:description" content="Mass-production dispensing, optical inspection, and automated fastening systems for North American consumer electronics manufacturing.">
+<meta property="og:description" content="Field-proven automated dispensing, optical inspection, and assembly lines for global consumer electronics manufacturing.">
 <meta property="og:image" content="https://cxsunny525.github.io/RongcheerUSA/og.jpg">
 <meta property="og:url" content="https://cxsunny525.github.io/RongcheerUSA/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --canvas: #ffffff;
-  --paper: #f4f7fa;
-  --surface-dark: #0f172a;
-  --surface-dark-2: #16213a;
-  --ink: #0f172a;
-  --body: #334155;
-  --muted: #5b687c;
-  --line: #dce3ec;
-  --line-dark: rgba(226, 232, 240, 0.16);
-  --accent: #1d4ed8;
-  --accent-hover: #1e40af;
-  --accent-soft: #eff6ff;
-  --text-on-dark: #f8fafc;
-  --muted-on-dark: #cbd5e1;
+  /* Brand Palette Anchored to Rongcheer USA Royal Blue (#3059A2) */
+  --brand: #3059a2;
+  --brand-bright: #3e7be8;
+  --brand-sky: #7cc0ff;
+  --navy-deep: #061022;
+  --navy-mid: #0d2146;
+  --navy-royal: #163468;
+
+  /* Light Mist-Blue Text & Surfaces (Zero Stark White) */
+  --ink-light-band: #0a1935;
+  --body-light-band: #283c5e;
+  --muted-light-band: #4f6487;
+  --line-light-band: rgba(48, 89, 162, 0.18);
+
+  /* Dark Cobalt-Blue Text & Surfaces */
+  --ink-dark-band: #f4f8ff;
+  --body-dark-band: #cddcf2;
+  --muted-dark-band: #94b0d8;
+  --line-dark-band: rgba(124, 192, 255, 0.18);
+
   --display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  --radius-lg: 10px;
-  --radius-md: 6px;
-  --radius-sm: 4px;
+  --radius-lg: 12px;
+  --radius-md: 8px;
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -49,17 +55,17 @@
 
 html {
   scroll-behavior: smooth;
-  background: var(--canvas);
-  color: var(--ink);
+  background: var(--navy-deep);
+  color: var(--ink-dark-band);
   -webkit-text-size-adjust: 100%;
 }
 
 body {
   font-family: var(--sans);
   font-size: 16px;
-  line-height: 1.62;
-  color: var(--body);
-  background: var(--canvas);
+  line-height: 1.6;
+  color: var(--body-dark-band);
+  background: var(--navy-deep);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -80,26 +86,26 @@ button, input, select, textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--accent);
+  outline: 2px solid var(--brand-sky);
   outline-offset: 2px;
 }
 
 .container {
   width: 100%;
-  max-width: 1200px;
+  max-width: 1180px;
   margin: 0 auto;
   padding: 0 24px;
 }
 
-/* Sticky Top Navigation — 3-Zone Contract */
+/* Top Navigation — Strict 3-Zone Contract */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--line);
+  background: linear-gradient(90deg, rgba(6, 16, 34, 0.90) 0%, rgba(14, 34, 70, 0.88) 100%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line-dark-band);
 }
 
 .header-inner {
@@ -118,7 +124,7 @@ button, input, select, textarea {
   font-size: 18px;
   font-weight: 700;
   letter-spacing: -0.02em;
-  color: var(--ink);
+  color: #ffffff;
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -127,6 +133,9 @@ button, input, select, textarea {
   width: 28px;
   height: 28px;
   object-fit: contain;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.96);
+  padding: 2px;
 }
 
 .primary-nav {
@@ -138,7 +147,7 @@ button, input, select, textarea {
 .primary-nav a {
   font-size: 14px;
   font-weight: 500;
-  color: var(--body);
+  color: var(--body-dark-band);
   white-space: nowrap;
   flex-shrink: 0;
   padding: 6px 0;
@@ -148,8 +157,8 @@ button, input, select, textarea {
 
 .primary-nav a:hover,
 .primary-nav a[aria-current="true"] {
-  color: var(--ink);
-  border-bottom-color: var(--accent);
+  color: #ffffff;
+  border-bottom-color: var(--brand-sky);
 }
 
 .header-action {
@@ -158,35 +167,39 @@ button, input, select, textarea {
   justify-content: center;
   padding: 9px 18px;
   min-height: 40px;
-  background: var(--ink);
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-bright) 100%);
   color: #ffffff;
   font-size: 13.5px;
   font-weight: 600;
   border-radius: var(--radius-md);
   white-space: nowrap;
   flex-shrink: 0;
-  transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+  box-shadow: 0 2px 12px rgba(48, 89, 162, 0.35);
+  transition: filter 180ms var(--ease), transform 180ms var(--ease);
 }
 
 .header-action:hover {
-  background: var(--accent);
+  filter: brightness(1.1);
 }
 
 .header-action:active {
   transform: translateY(1px);
 }
 
-/* Brochure Cover / Hero — Calibrated so Section 01 peeks cleanly below */
+/* Executive Cover Band — Deep Royal Blue Gradient */
 .cover-band {
-  background: var(--canvas);
-  padding: 36px 0 40px;
-  border-bottom: 1px solid var(--line);
+  background:
+    radial-gradient(ellipse 75% 65% at 78% 22%, rgba(62, 123, 232, 0.34) 0%, transparent 62%),
+    radial-gradient(ellipse 55% 50% at 10% 85%, rgba(48, 89, 162, 0.28) 0%, transparent 64%),
+    linear-gradient(155deg, #061022 0%, #0d2042 52%, #153264 100%);
+  padding: 40px 0 44px;
+  border-bottom: 1px solid var(--line-dark-band);
 }
 
 .cover-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 28px;
+  gap: 32px;
   align-items: stretch;
 }
 
@@ -203,35 +216,44 @@ button, input, select, textarea {
   gap: 8px;
   font-size: 13px;
   font-weight: 500;
-  color: var(--muted);
+  color: var(--brand-sky);
   margin-bottom: 14px;
 }
 
 .meta-sep {
-  color: #94a3b8;
+  opacity: 0.55;
 }
 
 .cover-title {
   font-family: var(--display);
-  font-size: clamp(2.15rem, 3.6vw, 3.15rem);
+  font-size: clamp(2.15rem, 3.8vw, 3.25rem);
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.09;
   letter-spacing: -0.03em;
-  color: var(--ink);
+  color: #ffffff;
   text-wrap: balance;
-  max-width: 18ch;
+  max-width: 17ch;
+}
+
+.cover-title em {
+  font-style: normal;
+  background: linear-gradient(95deg, #9ad0ff 0%, #e4f2ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
 
 .cover-lead {
   margin-top: 16px;
   font-size: 16px;
   line-height: 1.65;
-  color: var(--body);
-  max-width: 52ch;
+  color: var(--body-dark-band);
+  letter-spacing: 0.005em;
+  max-width: 48ch;
 }
 
 .cover-actions {
-  margin-top: 24px;
+  margin-top: 26px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -244,50 +266,50 @@ button, input, select, textarea {
   justify-content: center;
   min-height: 44px;
   padding: 11px 22px;
-  background: var(--accent);
+  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-bright) 100%);
   color: #ffffff;
   font-size: 14.5px;
   font-weight: 600;
   border-radius: var(--radius-md);
-  border: 1px solid transparent;
+  border: 1px solid rgba(154, 208, 255, 0.24);
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
-  transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+  box-shadow: 0 6px 20px rgba(10, 26, 56, 0.35);
+  transition: filter 180ms var(--ease), transform 180ms var(--ease);
 }
 
 .btn-primary:hover {
-  background: var(--accent-hover);
+  filter: brightness(1.1);
 }
 
 .btn-primary:active {
   transform: translateY(1px);
 }
 
-.btn-link-quiet {
+.btn-link-dark {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
   min-height: 44px;
   padding: 8px 2px;
   background: transparent;
   border: 0;
-  color: var(--ink);
+  color: #e6f0ff;
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
-  border-bottom: 1px solid var(--line);
+  border-bottom: 1px solid rgba(124, 192, 255, 0.36);
   transition: color 180ms var(--ease), border-color 180ms var(--ease);
 }
 
-.btn-link-quiet:hover {
-  color: var(--accent);
-  border-bottom-color: var(--accent);
+.btn-link-dark:hover {
+  color: #ffffff;
+  border-bottom-color: var(--brand-sky);
 }
 
-/* Media Frames with Resilient Fallback */
+/* Media Frames */
 .figure-block {
   display: flex;
   flex-direction: column;
@@ -299,9 +321,19 @@ button, input, select, textarea {
   width: 100%;
   overflow: hidden;
   border-radius: var(--radius-lg);
-  border: 1px solid var(--line);
-  background: linear-gradient(135deg, #e8eef6 0%, #f4f7fa 100%);
   flex: 1 1 auto;
+}
+
+.media-frame--dark {
+  border: 1px solid rgba(124, 192, 255, 0.22);
+  background: linear-gradient(135deg, #0d2146 0%, #17366d 100%);
+  box-shadow: 0 18px 40px rgba(4, 11, 24, 0.42);
+}
+
+.media-frame--light {
+  border: 1px solid rgba(48, 89, 162, 0.22);
+  background: linear-gradient(135deg, #c7dbf6 0%, #deebfc 100%);
+  box-shadow: 0 16px 36px rgba(15, 40, 86, 0.12);
 }
 
 .media-frame--16-9 {
@@ -332,8 +364,7 @@ button, input, select, textarea {
   align-items: center;
   justify-content: center;
   text-align: center;
-  gap: 8px;
-  color: var(--muted);
+  gap: 6px;
   font-size: 14px;
 }
 
@@ -345,14 +376,24 @@ button, input, select, textarea {
   margin-top: 10px;
   font-size: 12.5px;
   line-height: 1.45;
-  color: var(--muted);
 }
 
-/* Full-Width Cover Metrics Strip */
+.band-dark .figure-caption,
+.cover-band .figure-caption {
+  color: var(--muted-dark-band);
+}
+
+.band-mist .figure-caption {
+  color: var(--muted-light-band);
+}
+
+/* Full-Width Cover Executive Strip */
 .proof-strip {
   margin-top: 32px;
-  padding-top: 24px;
-  border-top: 1px solid var(--line);
+  padding: 22px 24px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line-dark-band);
+  background: linear-gradient(135deg, rgba(48, 89, 162, 0.26) 0%, rgba(12, 29, 60, 0.62) 100%);
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px 24px;
@@ -367,40 +408,68 @@ button, input, select, textarea {
 .proof-value {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
-  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-size: clamp(1.25rem, 2vw, 1.7rem);
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.15;
-  color: var(--ink);
+  color: #ffffff;
 }
 
 .proof-label {
   font-size: 13px;
-  line-height: 1.45;
-  color: var(--muted);
+  line-height: 1.4;
+  color: var(--body-dark-band);
 }
 
-/* Brochure Chapter Bands */
+/* Brochure Bands — Alternating Mist-Blue & Deep Cobalt Gradients */
 .brochure-band {
-  padding: 56px 0;
-  border-bottom: 1px solid var(--line);
-  scroll-margin-top: 72px;
+  padding: 60px 0;
+  scroll-margin-top: 70px;
 }
 
-.brochure-band--white {
-  background: var(--canvas);
+.band-mist {
+  background:
+    radial-gradient(ellipse 72% 58% at 88% 16%, rgba(48, 89, 162, 0.15) 0%, transparent 62%),
+    radial-gradient(ellipse 55% 48% at 8% 90%, rgba(62, 123, 232, 0.10) 0%, transparent 60%),
+    linear-gradient(158deg, #e3edf9 0%, #d2e2f7 50%, #eaf2fc 100%);
+  color: var(--body-light-band);
+  border-bottom: 1px solid var(--line-light-band);
 }
 
-.brochure-band--paper {
-  background: var(--paper);
+.band-mist-alt {
+  background:
+    radial-gradient(ellipse 70% 56% at 12% 20%, rgba(48, 89, 162, 0.15) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 50% at 90% 85%, rgba(62, 123, 232, 0.11) 0%, transparent 62%),
+    linear-gradient(152deg, #dfeafa 0%, #cfe0f6 52%, #e6effb 100%);
+  color: var(--body-light-band);
+  border-bottom: 1px solid var(--line-light-band);
 }
 
+.band-dark {
+  background:
+    radial-gradient(ellipse 68% 60% at 14% 24%, rgba(62, 123, 232, 0.28) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 50% at 88% 82%, rgba(48, 89, 162, 0.26) 0%, transparent 62%),
+    linear-gradient(164deg, #08152c 0%, #102750 54%, #0b1b38 100%);
+  color: var(--body-dark-band);
+  border-bottom: 1px solid var(--line-dark-band);
+}
+
+.band-royal {
+  background:
+    radial-gradient(ellipse 74% 60% at 84% 22%, rgba(62, 123, 232, 0.34) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 55% at 14% 85%, rgba(48, 89, 162, 0.30) 0%, transparent 62%),
+    linear-gradient(155deg, #0a1a36 0%, #163469 52%, #0c1f40 100%);
+  color: var(--body-dark-band);
+  border-bottom: 1px solid var(--line-dark-band);
+}
+
+/* Chapter Header */
 .chapter-header {
   display: flex;
   flex-direction: column;
   gap: 10px;
   margin-bottom: 32px;
-  max-width: 78ch;
+  max-width: 72ch;
 }
 
 .chapter-kicker {
@@ -409,35 +478,61 @@ button, input, select, textarea {
   align-items: center;
   gap: 8px;
   font-size: 13px;
-  font-weight: 500;
-  color: var(--muted);
+  font-weight: 600;
+}
+
+.band-mist .chapter-kicker,
+.band-mist-alt .chapter-kicker {
+  color: var(--muted-light-band);
+}
+
+.band-dark .chapter-kicker,
+.band-royal .chapter-kicker {
+  color: var(--muted-dark-band);
 }
 
 .chapter-num {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
-  color: var(--accent);
+}
+
+.band-mist .chapter-num,
+.band-mist-alt .chapter-num {
+  color: var(--brand);
+}
+
+.band-dark .chapter-num,
+.band-royal .chapter-num {
+  color: var(--brand-sky);
 }
 
 .chapter-title {
   font-family: var(--display);
-  font-size: clamp(1.65rem, 2.7vw, 2.35rem);
+  font-size: clamp(1.7rem, 2.8vw, 2.4rem);
   font-weight: 700;
-  line-height: 1.16;
+  line-height: 1.15;
   letter-spacing: -0.025em;
-  color: var(--ink);
   text-wrap: balance;
+}
+
+.band-mist .chapter-title,
+.band-mist-alt .chapter-title {
+  color: var(--ink-light-band);
+}
+
+.band-dark .chapter-title,
+.band-royal .chapter-title {
+  color: #ffffff;
 }
 
 .chapter-summary {
   font-size: 16px;
-  line-height: 1.65;
-  color: var(--body);
-  max-width: 68ch;
+  line-height: 1.62;
+  max-width: 60ch;
 }
 
-/* Asymmetric Editorial Spreads */
+/* Editorial Spreads */
 .spread {
   display: grid;
   grid-template-columns: 1fr;
@@ -454,191 +549,129 @@ button, input, select, textarea {
 
 .capability-list {
   list-style: none;
-  border-top: 1px solid var(--line);
+}
+
+.band-mist .capability-list,
+.band-mist-alt .capability-list {
+  border-top: 1px solid var(--line-light-band);
+}
+
+.band-dark .capability-list {
+  border-top: 1px solid var(--line-dark-band);
 }
 
 .capability-list li {
   padding: 16px 0;
-  border-bottom: 1px solid var(--line);
+}
+
+.band-mist .capability-list li,
+.band-mist-alt .capability-list li {
+  border-bottom: 1px solid var(--line-light-band);
+}
+
+.band-dark .capability-list li {
+  border-bottom: 1px solid var(--line-dark-band);
 }
 
 .capability-list h3 {
   font-family: var(--display);
-  font-size: 16px;
+  font-size: 16.5px;
   font-weight: 700;
   line-height: 1.35;
-  color: var(--ink);
-  margin-bottom: 6px;
+  margin-bottom: 4px;
+}
+
+.band-mist .capability-list h3,
+.band-mist-alt .capability-list h3 {
+  color: var(--ink-light-band);
+}
+
+.band-dark .capability-list h3 {
+  color: #ffffff;
 }
 
 .capability-list p {
   font-size: 14.5px;
-  line-height: 1.6;
-  color: var(--body);
+  line-height: 1.58;
 }
 
-/* Tabular Spec Grid inside each scenario */
-.spec-panel {
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  background: var(--canvas);
-  padding: 18px 20px;
-}
-
-.brochure-band--white .spec-panel {
-  background: var(--paper);
-}
-
-.spec-panel-title {
-  font-family: var(--display);
-  font-size: 13.5px;
-  font-weight: 700;
-  color: var(--ink);
-  margin-bottom: 12px;
-}
-
-.spec-grid {
+/* Concise 2-Metric Highlight Bar */
+.metric-pair {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 14px 18px;
+  gap: 16px;
+  padding: 18px 20px;
+  border-radius: var(--radius-lg);
 }
 
-.spec-cell {
+.band-mist .metric-pair,
+.band-mist-alt .metric-pair {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.56) 0%, rgba(206, 226, 251, 0.56) 100%);
+  border: 1px solid rgba(48, 89, 162, 0.22);
+}
+
+.band-dark .metric-pair {
+  background: linear-gradient(135deg, rgba(48, 89, 162, 0.26) 0%, rgba(12, 28, 58, 0.58) 100%);
+  border: 1px solid var(--line-dark-band);
+}
+
+.metric-cell {
   display: flex;
   flex-direction: column;
   gap: 2px;
 }
 
-.spec-key {
-  font-size: 12px;
-  color: var(--muted);
-}
-
-.spec-val {
+.metric-val {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
-  font-size: 13.5px;
+  font-size: 1.25rem;
   font-weight: 600;
-  color: var(--ink);
+  letter-spacing: -0.02em;
 }
 
-/* Interactive Process Specification Matrix */
-.matrix-header {
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-  margin-bottom: 24px;
+.band-mist .metric-val,
+.band-mist-alt .metric-val {
+  color: var(--brand);
 }
 
-.filter-bar {
-  display: inline-flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  padding: 4px;
-  background: #e9eff6;
-  border-radius: var(--radius-md);
-  width: fit-content;
+.band-dark .metric-val {
+  color: #ffffff;
 }
 
-.filter-btn {
-  min-height: 36px;
-  padding: 6px 14px;
-  border: 0;
-  border-radius: var(--radius-sm);
-  background: transparent;
-  color: var(--body);
-  font-size: 13.5px;
-  font-weight: 600;
-  cursor: pointer;
-  white-space: nowrap;
-  flex-shrink: 0;
-  transition: background-color 160ms var(--ease), color 160ms var(--ease);
-}
-
-.filter-btn:hover {
-  color: var(--ink);
-}
-
-.filter-btn[aria-pressed="true"] {
-  background: var(--canvas);
-  color: var(--ink);
-  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
-}
-
-.table-scroll {
-  width: 100%;
-  overflow-x: auto;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  background: var(--canvas);
-}
-
-.spec-table {
-  width: 100%;
-  border-collapse: collapse;
-  min-width: 720px;
-  text-align: left;
-}
-
-.spec-table th {
-  padding: 13px 16px;
+.metric-key {
   font-size: 12.5px;
-  font-weight: 600;
-  color: var(--muted);
-  border-bottom: 1px solid var(--line);
-  background: var(--paper);
-  white-space: nowrap;
+  line-height: 1.4;
 }
 
-.spec-table td {
-  padding: 14px 16px;
-  font-size: 14px;
-  color: var(--body);
-  border-bottom: 1px solid var(--line);
-  vertical-align: top;
+.band-mist .metric-key,
+.band-mist-alt .metric-key {
+  color: var(--muted-light-band);
 }
 
-.spec-table tr:last-child td {
-  border-bottom: 0;
+.band-dark .metric-key {
+  color: var(--muted-dark-band);
 }
 
-.spec-table td.col-name {
-  font-weight: 600;
-  color: var(--ink);
-}
-
-.spec-table td.col-mono {
-  font-family: var(--mono);
-  font-variant-numeric: tabular-nums;
-  font-size: 13px;
-  color: var(--ink);
-  white-space: nowrap;
-}
-
-.spec-table tr.is-hidden {
-  display: none;
-}
-
-/* US Delivery & Equipment Integration Band */
+/* Band 04: Global Scale & Silicon Valley Presence */
 .delivery-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 36px;
-  align-items: start;
+  align-items: center;
 }
 
 .hardware-showcase {
-  border: 1px solid var(--line);
   border-radius: var(--radius-lg);
-  background: var(--canvas);
-  padding: 24px;
+  border: 1px solid var(--line-dark-band);
+  background: linear-gradient(145deg, rgba(48, 89, 162, 0.26) 0%, rgba(10, 24, 52, 0.62) 100%);
+  padding: 22px;
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-.hardware-img-wrap {
-  background: radial-gradient(circle at 50% 45%, #eef3f9 0%, #dde6f0 100%);
+.hardware-stage {
+  background: radial-gradient(circle at 50% 45%, #edf4fd 0%, #c8dcf6 62%, #9ebee8 100%);
   border-radius: var(--radius-md);
   padding: 24px;
   display: flex;
@@ -646,86 +679,150 @@ button, input, select, textarea {
   justify-content: center;
 }
 
-.hardware-img-wrap img {
+.hardware-stage img {
   width: 100%;
-  max-width: 440px;
+  max-width: 420px;
   height: auto;
   object-fit: contain;
 }
 
-.workflow-steps {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 16px;
-  margin-top: 24px;
-  padding-top: 24px;
-  border-top: 1px solid var(--line);
-}
-
-.workflow-step {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-}
-
-.workflow-step span {
+.cert-line {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
   font-size: 12px;
+  line-height: 1.6;
+  color: var(--body-dark-band);
+  padding-top: 12px;
+  border-top: 1px solid var(--line-dark-band);
+}
+
+.cert-line strong {
+  color: var(--brand-sky);
+  font-family: var(--sans);
   font-weight: 600;
-  color: var(--accent);
+  margin-right: 8px;
 }
 
-.workflow-step strong {
-  font-family: var(--display);
-  font-size: 15px;
-  color: var(--ink);
+.scale-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 24px;
+  margin-top: 24px;
+  padding: 20px 0;
+  border-top: 1px solid var(--line-dark-band);
+  border-bottom: 1px solid var(--line-dark-band);
 }
 
-.workflow-step p {
-  font-size: 13.5px;
-  line-height: 1.5;
-  color: var(--muted);
-}
-
-.region-list {
-  list-style: none;
-  border-top: 1px solid var(--line);
-  margin-top: 20px;
-}
-
-.region-list li {
+.scale-item {
   display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.scale-val {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.scale-label {
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--muted-dark-band);
+}
+
+.office-list {
+  list-style: none;
+  margin-top: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.office-list li {
+  display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
   align-items: baseline;
-  gap: 16px;
-  padding: 14px 0;
-  border-bottom: 1px solid var(--line);
+  gap: 6px 16px;
+  font-size: 14px;
 }
 
-.region-list strong {
+.office-list strong {
+  color: #ffffff;
   font-family: var(--display);
-  font-size: 15px;
-  color: var(--ink);
+  font-weight: 600;
 }
 
-.region-list span {
-  font-size: 14px;
-  color: var(--body);
-  text-align: right;
+.office-list span {
+  color: var(--body-dark-band);
 }
 
-.global-note {
-  margin-top: 16px;
-  font-size: 14px;
-  color: var(--muted);
+/* Concise 4-Sector Strip */
+.sector-strip {
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line-dark-band);
+}
+
+.sector-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 20px;
+  margin-bottom: 16px;
+}
+
+.sector-head h3 {
+  font-family: var(--display);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.sector-head span {
+  font-size: 13px;
+  color: var(--brand-sky);
+}
+
+.sector-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.sector-item {
+  padding: 16px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-dark-band);
+  background: linear-gradient(145deg, rgba(48, 89, 162, 0.22) 0%, rgba(10, 24, 52, 0.44) 100%);
+}
+
+.sector-item strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.sector-item p {
+  font-size: 13.5px;
+  line-height: 1.48;
+  color: var(--body-dark-band);
 }
 
 /* Contact & Consultation Back Cover */
 .contact-band {
-  background: var(--surface-dark);
-  color: var(--text-on-dark);
-  padding: 64px 0 48px;
+  background:
+    radial-gradient(ellipse 68% 58% at 22% 18%, rgba(48, 89, 162, 0.34) 0%, transparent 62%),
+    linear-gradient(175deg, #061022 0%, #0d2248 56%, #15346a 100%);
+  color: var(--ink-dark-band);
+  padding: 64px 0 52px;
   scroll-margin-top: 64px;
 }
 
@@ -736,54 +833,50 @@ button, input, select, textarea {
   align-items: start;
 }
 
-.contact-copy .meta-line {
-  color: var(--muted-on-dark);
-}
-
 .contact-title {
   font-family: var(--display);
-  font-size: clamp(1.85rem, 3vw, 2.55rem);
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.02em;
-  color: var(--text-on-dark);
+  color: #ffffff;
   text-wrap: balance;
 }
 
 .contact-lead {
   margin-top: 14px;
   font-size: 16px;
-  line-height: 1.65;
-  color: var(--muted-on-dark);
-  letter-spacing: 0.005em;
-  max-width: 48ch;
+  line-height: 1.62;
+  color: var(--body-dark-band);
+  max-width: 44ch;
 }
 
 .direct-channels {
-  margin-top: 28px;
-  border-top: 1px solid var(--line-dark);
+  margin-top: 26px;
+  border-top: 1px solid var(--line-dark-band);
 }
 
 .channel-row {
   display: flex;
   justify-content: space-between;
-  align-items: center;
+  align-items: baseline;
   gap: 16px;
-  padding: 16px 0;
-  border-bottom: 1px solid var(--line-dark);
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line-dark-band);
 }
 
 .channel-label {
   font-size: 13px;
-  color: var(--muted-on-dark);
+  color: var(--muted-dark-band);
+  white-space: nowrap;
 }
 
 .channel-link {
   font-family: var(--mono);
-  font-size: 14px;
+  font-size: 13.5px;
   font-weight: 500;
-  color: var(--text-on-dark);
-  border-bottom: 1px solid rgba(248, 250, 252, 0.3);
+  color: #ffffff;
+  border-bottom: 1px solid rgba(124, 192, 255, 0.38);
   padding-bottom: 2px;
   transition: border-color 180ms var(--ease);
 }
@@ -792,7 +885,16 @@ button, input, select, textarea {
   border-bottom-color: #ffffff;
 }
 
-.btn-print-dark {
+.channel-text {
+  font-family: var(--mono);
+  font-size: 13px;
+  font-weight: 500;
+  color: #eef5ff;
+  text-align: right;
+  line-height: 1.45;
+}
+
+.btn-outline-dark {
   margin-top: 24px;
   display: inline-flex;
   align-items: center;
@@ -800,9 +902,9 @@ button, input, select, textarea {
   min-height: 44px;
   padding: 10px 18px;
   border-radius: var(--radius-md);
-  border: 1px solid rgba(248, 250, 252, 0.28);
-  background: transparent;
-  color: var(--text-on-dark);
+  border: 1px solid rgba(124, 192, 255, 0.35);
+  background: rgba(48, 89, 162, 0.16);
+  color: #ffffff;
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
@@ -810,37 +912,48 @@ button, input, select, textarea {
   transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
 }
 
-.btn-print-dark:hover {
-  background: rgba(255, 255, 255, 0.08);
-  border-color: rgba(248, 250, 252, 0.55);
+.btn-outline-dark:hover {
+  background: rgba(62, 123, 232, 0.28);
+  border-color: rgba(154, 208, 255, 0.65);
 }
 
-/* Validated Inquiry Form */
+.mt-0 {
+  margin-top: 0;
+}
+
+/* Validated Inquiry Card */
 .inquiry-card {
-  background: var(--surface-dark-2);
-  border: 1px solid var(--line-dark);
+  background: linear-gradient(155deg, rgba(16, 38, 78, 0.82) 0%, rgba(8, 20, 44, 0.90) 100%);
+  border: 1px solid rgba(124, 192, 255, 0.22);
   border-radius: var(--radius-lg);
   padding: 28px;
+  box-shadow: 0 20px 44px rgba(4, 11, 24, 0.36);
 }
 
 .inquiry-card h3 {
   font-family: var(--display);
   font-size: 19px;
   font-weight: 700;
-  color: var(--text-on-dark);
+  color: #ffffff;
   margin-bottom: 6px;
 }
 
 .inquiry-card > p {
   font-size: 14px;
-  color: var(--muted-on-dark);
+  color: var(--muted-dark-band);
   margin-bottom: 20px;
 }
 
 .form-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 16px;
+  gap: 15px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
 }
 
 .field {
@@ -852,7 +965,7 @@ button, input, select, textarea {
 .field label {
   font-size: 13px;
   font-weight: 500;
-  color: #e2e8f0;
+  color: #dbeafe;
 }
 
 .field input,
@@ -861,8 +974,8 @@ button, input, select, textarea {
   width: 100%;
   min-height: 42px;
   padding: 10px 12px;
-  background: #0b1222;
-  border: 1px solid rgba(226, 232, 240, 0.22);
+  background: rgba(6, 16, 34, 0.78);
+  border: 1px solid rgba(124, 192, 255, 0.24);
   border-radius: var(--radius-md);
   color: #ffffff;
   font-size: 14.5px;
@@ -870,7 +983,7 @@ button, input, select, textarea {
 }
 
 .field textarea {
-  min-height: 92px;
+  min-height: 86px;
   resize: vertical;
 }
 
@@ -878,7 +991,7 @@ button, input, select, textarea {
 .field select:focus,
 .field textarea:focus {
   outline: none;
-  border-color: #60a5fa;
+  border-color: var(--brand-sky);
 }
 
 .field-error {
@@ -888,7 +1001,7 @@ button, input, select, textarea {
 }
 
 .form-actions {
-  margin-top: 6px;
+  margin-top: 4px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -898,16 +1011,16 @@ button, input, select, textarea {
 
 .form-note {
   font-size: 12.5px;
-  color: var(--muted-on-dark);
+  color: var(--muted-dark-band);
 }
 
 .form-confirmation {
   display: none;
   padding: 20px;
   border-radius: var(--radius-md);
-  background: rgba(29, 78, 216, 0.16);
-  border: 1px solid rgba(147, 197, 253, 0.4);
-  color: #f8fafc;
+  background: rgba(48, 89, 162, 0.28);
+  border: 1px solid rgba(124, 192, 255, 0.42);
+  color: #ffffff;
 }
 
 .form-confirmation.is-visible {
@@ -936,10 +1049,10 @@ button, input, select, textarea {
 
 /* Quiet Footer */
 .site-footer {
-  background: #0b1120;
-  border-top: 1px solid var(--line-dark);
+  background: #040b18;
+  border-top: 1px solid var(--line-dark-band);
   padding: 24px 0;
-  color: #94a3b8;
+  color: var(--muted-dark-band);
   font-size: 13px;
 }
 
@@ -961,14 +1074,20 @@ button, input, select, textarea {
   color: #ffffff;
 }
 
-/* Desktop Layout Enhancements (Baseline 1440px, 1200px container) */
+/* Responsive Desktop Layout */
+@media (min-width: 700px) {
+  .sector-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (min-width: 900px) {
   .primary-nav {
     display: flex;
   }
 
   .cover-band {
-    padding: 44px 0 44px;
+    padding: 46px 0 44px;
   }
 
   .cover-grid {
@@ -980,11 +1099,12 @@ button, input, select, textarea {
   .proof-strip {
     grid-template-columns: repeat(4, 1fr);
     gap: 0;
+    padding: 22px 28px;
   }
 
   .proof-item {
-    padding: 0 24px;
-    border-right: 1px solid var(--line);
+    padding: 0 22px;
+    border-right: 1px solid var(--line-dark-band);
   }
 
   .proof-item:first-child {
@@ -997,7 +1117,7 @@ button, input, select, textarea {
   }
 
   .brochure-band {
-    padding: 68px 0;
+    padding: 72px 0;
   }
 
   .spread {
@@ -1017,39 +1137,24 @@ button, input, select, textarea {
     order: 1;
   }
 
-  .matrix-header {
-    flex-direction: row;
-    align-items: flex-end;
-    justify-content: space-between;
-  }
-
   .delivery-grid {
-    grid-template-columns: 6fr 6fr;
+    grid-template-columns: 5fr 7fr;
     gap: 48px;
-    align-items: stretch;
-  }
-
-  .workflow-steps {
-    grid-template-columns: repeat(4, 1fr);
   }
 
   .contact-grid {
     grid-template-columns: 5fr 7fr;
-    gap: 56px;
+    gap: 52px;
   }
 
   .form-grid-2 {
-    display: grid;
     grid-template-columns: 1fr 1fr;
-    gap: 16px;
   }
 }
 
-@media (max-width: 899px) {
-  .form-grid-2 {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 16px;
+@media (min-width: 1040px) {
+  .sector-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
@@ -1062,12 +1167,10 @@ button, input, select, textarea {
   }
 }
 
-/* Print / PDF Brochure Output */
 @media print {
   .site-header,
   .cover-actions,
-  .filter-bar,
-  .btn-print-dark,
+  .btn-outline-dark,
   .inquiry-card {
     display: none !important;
   }
@@ -1077,10 +1180,6 @@ button, input, select, textarea {
     padding: 28px 0 !important;
     break-inside: avoid;
   }
-  body {
-    background: #ffffff;
-    color: #0f172a;
-  }
 }
 </style>
 </head>
@@ -1088,7 +1187,7 @@ button, input, select, textarea {
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand-link" href="#top">
-      <img src="assets/mark.png" alt="Rongcheer USA mark" width="28" height="28">
+      <img src="assets/mark.png" alt="Rongcheer USA logo" width="28" height="28">
       <span>Rongcheer USA</span>
     </a>
 
@@ -1096,15 +1195,15 @@ button, input, select, textarea {
       <a href="#smart-glasses">Smart Glasses</a>
       <a href="#smartphone-aoi">Smartphone AOI</a>
       <a href="#fastening">Fastening</a>
-      <a href="#delivery">US Delivery</a>
+      <a href="#global-scale">Global Scale</a>
     </nav>
 
-    <a class="header-action" href="#contact">Contact Engineering</a>
+    <a class="header-action" href="#contact">Contact Us</a>
   </div>
 </header>
 
 <main id="top">
-  <!-- Executive Cover Band -->
+  <!-- Executive Cover -->
   <section class="cover-band" aria-labelledby="cover-heading">
     <div class="container">
       <div class="cover-grid">
@@ -1114,57 +1213,57 @@ button, input, select, textarea {
             <span class="meta-sep" aria-hidden="true">&middot;</span>
             <span>Machine Vision</span>
             <span class="meta-sep" aria-hidden="true">&middot;</span>
-            <span>North America</span>
+            <span>Cupertino, CA</span>
           </div>
-          <h1 id="cover-heading" class="cover-title">Mass-production automation for high-volume consumer electronics.</h1>
-          <p class="cover-lead">Rongcheer USA designs and delivers field-proven automated dispensing, optical inspection, and precision fastening lines for global hardware programs—supported by local application and field engineers across the United States.</p>
+          <h1 id="cover-heading" class="cover-title">Precision automation built for global <em>consumer electronics</em>.</h1>
+          <p class="cover-lead">Rongcheer USA delivers field-proven automated dispensing, optical inspection, and precision assembly lines—backed by Silicon Valley engineering and public-company manufacturing scale.</p>
           <div class="cover-actions">
-            <a class="btn-primary" href="#contact">Request Technical Consultation</a>
-            <button type="button" class="btn-link-quiet" id="print-brochure-top">Print / Save Brochure PDF</button>
+            <a class="btn-primary" href="#contact">Schedule Consultation</a>
+            <button type="button" class="btn-link-dark" id="print-brochure-top">Save Brochure PDF</button>
           </div>
         </div>
 
         <figure class="figure-block">
-          <div class="media-frame media-frame--16-9">
+          <div class="media-frame media-frame--16-9 media-frame--dark">
             <img
               src="assets/hero-manufacturing-line.jpg"
-              alt="Cleanroom automated consumer electronics manufacturing line with modular robotic assembly cells"
+              alt="Automated consumer electronics manufacturing line with modular robotic assembly cells"
               referrerpolicy="no-referrer"
               loading="eager"
               decoding="async"
               onerror="this.parentElement.classList.add('is-fallback')">
             <div class="media-fallback">
-              <strong>Cleanroom Automated Production Line</strong>
+              <strong>Automated Production Line</strong>
               <span>Modular robotics and inline optical inspection architecture</span>
             </div>
           </div>
-          <figcaption class="figure-caption">ISO-7 cleanroom production deployment &middot; Modular inline automation stations built for continuous 24/7 ramp</figcaption>
+          <figcaption class="figure-caption">High-volume inline automation engineered for continuous 24/7 production ramp.</figcaption>
         </figure>
       </div>
 
-      <div class="proof-strip" aria-label="Production performance benchmarks">
+      <div class="proof-strip" aria-label="Company highlights">
         <div class="proof-item">
-          <span class="proof-value">98&ndash;99%</span>
-          <span class="proof-label">Sustained OEE across delivered mass-production lines</span>
+          <span class="proof-value">SZSE: 301360</span>
+          <span class="proof-label">Publicly listed parent company (Est. 2011)</span>
         </div>
         <div class="proof-item">
-          <span class="proof-value">&plusmn;2.0 &micro;m</span>
-          <span class="proof-label">Optical alignment and metrology repeatability (3&sigma;)</span>
-        </div>
-        <div class="proof-item">
-          <span class="proof-value">6 Weeks</span>
-          <span class="proof-label">Standard build lead time for single-station systems</span>
+          <span class="proof-value">98&ndash;99.5%</span>
+          <span class="proof-label">Sustained OEE across mass-production lines</span>
         </div>
         <div class="proof-item">
           <span class="proof-value">100 Units/wk</span>
-          <span class="proof-label">Global equipment integration and factory build capacity</span>
+          <span class="proof-label">Single-machine &amp; multi-station build capacity</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-value">Cupertino, CA</span>
+          <span class="proof-label">Dedicated US engineering &amp; customer hub</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Scenario 01: Smart Glasses & AR/VR Assembly -->
-  <section id="smart-glasses" class="brochure-band brochure-band--paper" aria-labelledby="heading-glasses">
+  <!-- Chapter 01: Smart Glasses & AR/VR Assembly -->
+  <section id="smart-glasses" class="brochure-band band-mist" aria-labelledby="heading-glasses">
     <div class="container">
       <div class="chapter-header">
         <div class="chapter-kicker">
@@ -1172,66 +1271,53 @@ button, input, select, textarea {
           <span>Smart Glasses &amp; AR/VR Assembly</span>
           <span class="meta-sep" aria-hidden="true">&middot;</span>
           <span>Automated Dispensing</span>
-          <span class="meta-sep" aria-hidden="true">&middot;</span>
-          <span>Optical Alignment</span>
         </div>
-        <h2 id="heading-glasses" class="chapter-title">Micron-level dispensing and optical module assembly for wearable eyewear.</h2>
-        <p class="chapter-summary">Proven across multi-million-unit ramps for tier-1 smart eyewear brands, our cleanroom stations combine non-contact micro-dispensing with 6-DOF optical alignment to maintain sub-micron bond stability on lightweight wearable frames.</p>
+        <h2 id="heading-glasses" class="chapter-title">Ultra-precision dispensing and optical assembly for smart eyewear.</h2>
+        <p class="chapter-summary">Proven in mass production for tier-1 smart eyewear brands—combining 5-axis vision-guided dispensing with inline optical verification.</p>
       </div>
 
       <div class="spread">
         <figure class="figure-block spread-media">
-          <div class="media-frame media-frame--4-3">
+          <div class="media-frame media-frame--4-3 media-frame--light">
             <img
               src="assets/smart-glasses-dispensing.jpg"
-              alt="Precision piezo micro-jet dispensing valve and coaxial machine vision lens aligned over a smart glasses frame fixture"
+              alt="High-precision 5-axis automated dispensing head with coaxial vision ring light applying an ultra-fine optical adhesive trace along the inner rim of a smart glasses frame in a dark anodized CNC fixture"
               referrerpolicy="no-referrer"
               loading="lazy"
               decoding="async"
               onerror="this.parentElement.classList.add('is-fallback')">
             <div class="media-fallback">
-              <strong>Smart Glasses Automated Dispensing Cell</strong>
-              <span>Non-contact jet valve and coaxial optical alignment gantry</span>
+              <strong>Smart Glasses 5-Axis Dispensing</strong>
+              <span>Precision vision-guided micro-dispensing workcell</span>
             </div>
           </div>
-          <figcaption class="figure-caption">Fig. 01 &mdash; Piezo micro-jet dispensing valve paired with coaxial machine vision alignment over a smart glasses frame tooling fixture.</figcaption>
+          <figcaption class="figure-caption">5-axis vision-guided micro-dispensing along the inner lens rim of a smart glasses frame.</figcaption>
         </figure>
 
         <div class="spread-details">
           <ul class="capability-list">
             <li>
-              <h3>High-Precision Automated Dispensing</h3>
-              <p>Non-contact piezo jetting and volumetric micro-dispensing for optical-grade UV adhesives, moisture seals, and narrow frame channels. Closed-loop gravimetric calibration and inline laser height tracking compensate for part-to-part warpage.</p>
+              <h3>5-Axis Vision Dispensing</h3>
+              <p>Automated micro-dispensing along curved eyewear rims with built-in vision guidance, weighing calibration, and nozzle wiping for spotless, uniform bond lines.</p>
             </li>
             <li>
-              <h3>Micron-Level Optical Module Alignment</h3>
-              <p>Active and passive 6-DOF alignment for waveguide combiners, micro-display projectors, and precision lens barrels. Coaxial machine vision locks fiducial geometry prior to UV tack-curing.</p>
+              <h3>Optical Alignment &amp; Wearable Testing</h3>
+              <p>Precision module assembly paired with dedicated AR/VR/MR pose testing and optical display inspection prior to final pack-out.</p>
             </li>
             <li>
-              <h3>Cleanroom-Ready Compact Footprints</h3>
-              <p>Low-particulate stainless and anodized enclosures engineered for ISO Class 6 and 7 assembly environments, integrating seamless tray handling and inline pre/post-cure bond verification.</p>
+              <h3>Compact Enclosed Workcells</h3>
+              <p>Clean, modular footprints engineered to drop directly into high-volume wearable assembly lines with automated tray handling.</p>
             </li>
           </ul>
 
-          <div class="spec-panel">
-            <div class="spec-panel-title">Mass-Production Process Specifications</div>
-            <div class="spec-grid">
-              <div class="spec-cell">
-                <span class="spec-key">Dispensing Repeatability</span>
-                <span class="spec-val">&plusmn;1.5% by weight</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Optical Alignment Accuracy</span>
-                <span class="spec-val">&plusmn;2.0 &micro;m (3&sigma;)</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Minimum Bead Width</span>
-                <span class="spec-val">0.15 mm</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Cleanroom Standard</span>
-                <span class="spec-val">ISO Class 6 / 7</span>
-              </div>
+          <div class="metric-pair" aria-label="Smart glasses dispensing benchmarks">
+            <div class="metric-cell">
+              <span class="metric-val">&plusmn;0.03 mm</span>
+              <span class="metric-key">5-axis dispensing repeatability</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val">99.5%</span>
+              <span class="metric-key">Sustained production OEE</span>
             </div>
           </div>
         </div>
@@ -1239,75 +1325,62 @@ button, input, select, textarea {
     </div>
   </section>
 
-  <!-- Scenario 02: Smartphone Component AOI -->
-  <section id="smartphone-aoi" class="brochure-band brochure-band--white" aria-labelledby="heading-aoi">
+  <!-- Chapter 02: Smartphone Component AOI -->
+  <section id="smartphone-aoi" class="brochure-band band-dark" aria-labelledby="heading-aoi">
     <div class="container">
       <div class="chapter-header">
         <div class="chapter-kicker">
           <span class="chapter-num">02.</span>
           <span>Smartphone Component AOI</span>
           <span class="meta-sep" aria-hidden="true">&middot;</span>
-          <span>Machine Vision</span>
-          <span class="meta-sep" aria-hidden="true">&middot;</span>
-          <span>Optical Inspection Algorithms</span>
+          <span>Machine Vision &amp; Metrology</span>
         </div>
-        <h2 id="heading-aoi" class="chapter-title">High-speed optical quality inspection for structural frames, cover glass, and camera modules.</h2>
-        <p class="chapter-summary">Deployed at scale for leading global smartphone manufacturers, our Automated Optical Inspection (AOI) systems execute full-surface cosmetic defect screening and micron-grade 2D/3D dimensional verification at production takt speed.</p>
+        <h2 id="heading-aoi" class="chapter-title">High-speed optical inspection built for flagship smartphone scale.</h2>
+        <p class="chapter-summary">Trusted by leading global smartphone manufacturers to inspect structural enclosures, cover glass, camera modules, and flexible circuits at full line speed.</p>
       </div>
 
       <div class="spread spread--reversed">
         <figure class="figure-block spread-media">
-          <div class="media-frame media-frame--4-3">
+          <div class="media-frame media-frame--4-3 media-frame--dark">
             <img
               src="assets/smartphone-aoi.jpg"
-              alt="Multi-camera Automated Optical Inspection station with telecentric lenses inspecting CNC smartphone enclosures and camera modules"
+              alt="Multi-camera Automated Optical Inspection station inspecting CNC smartphone enclosures and camera modules"
               referrerpolicy="no-referrer"
               loading="lazy"
               decoding="async"
               onerror="this.parentElement.classList.add('is-fallback')">
             <div class="media-fallback">
-              <strong>Smartphone Component AOI Station</strong>
-              <span>Multi-angle industrial machine vision and telecentric metrology</span>
+              <strong>Smartphone Component AOI</strong>
+              <span>Multi-angle industrial machine vision and metrology</span>
             </div>
           </div>
-          <figcaption class="figure-caption">Fig. 02 &mdash; Multi-camera AOI station with coaxial dome and angled LED bars inspecting CNC-machined smartphone housings and camera modules.</figcaption>
+          <figcaption class="figure-caption">Multi-angle automated optical inspection for precision housings, glass, and camera modules.</figcaption>
         </figure>
 
         <div class="spread-details">
           <ul class="capability-list">
             <li>
-              <h3>Multi-Spectral Cosmetic Defect Screening</h3>
-              <p>Custom optical engineering combines coaxial, dark-field, low-angle bar, and structured dome lighting to reveal micro-scratches, dents, anodizing streaks, adhesive overflow, and edge chipping across anodized aluminum, titanium, and glass.</p>
+              <h3>Proprietary Optical Imaging</h3>
+              <p>In-house multi-wavelength, multi-angle lighting and 3D imaging expose subtle surface and edge defects across anodized metal, glass, and mirror finishes.</p>
             </li>
             <li>
-              <h3>Deterministic Optical Inspection Algorithms</h3>
-              <p>In-house machine vision pipelines and sub-pixel measurement routines separate genuine structural defects from harmless surface grain, sustaining ultra-low false-call rates without sacrificing escape protection.</p>
+              <h3>Deterministic Inspection Algorithms</h3>
+              <p>In-house machine vision software distinguishes genuine structural flaws from benign surface grain to maintain high yield at mass-production speed.</p>
             </li>
             <li>
-              <h3>2D/3D Dimensional Metrology &amp; MES Binning</h3>
-              <p>Telecentric lenses and laser confocal sensors verify flatness, step height, camera aperture concentricity, and datum tolerances inline—automatically routing OK/NG trays with full unit-level MES serialization.</p>
+              <h3>Inline 2D/3D Dimensional Metrology</h3>
+              <p>High-resolution cameras and laser profiling verify critical tolerances inline while automatically sorting trays with full unit traceability.</p>
             </li>
           </ul>
 
-          <div class="spec-panel">
-            <div class="spec-panel-title">Mass-Production Inspection Specifications</div>
-            <div class="spec-grid">
-              <div class="spec-cell">
-                <span class="spec-key">Detectable Defect Size</span>
-                <span class="spec-val">&ge; 10 &micro;m surface</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Metrology Repeatability</span>
-                <span class="spec-val">&plusmn;1.5 &micro;m (GR&amp;R &lt; 10%)</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Inline Takt Time</span>
-                <span class="spec-val">1.2 &ndash; 2.5 s / unit</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Production False-Call Rate</span>
-                <span class="spec-val">&lt; 0.5% validated</span>
-              </div>
+          <div class="metric-pair" aria-label="AOI production benchmarks">
+            <div class="metric-cell">
+              <span class="metric-val">Up to 2,000 UPH</span>
+              <span class="metric-key">Verified high-speed inspection throughput</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val">98&ndash;99%</span>
+              <span class="metric-key">Sustained AOI &amp; AVI line OEE</span>
             </div>
           </div>
         </div>
@@ -1315,75 +1388,62 @@ button, input, select, textarea {
     </div>
   </section>
 
-  <!-- Scenario 03: Automated Screwdriving & Precision Fastening -->
-  <section id="fastening" class="brochure-band brochure-band--paper" aria-labelledby="heading-fastening">
+  <!-- Chapter 03: Automated Screwdriving & Integrated Lines -->
+  <section id="fastening" class="brochure-band band-mist-alt" aria-labelledby="heading-fastening">
     <div class="container">
       <div class="chapter-header">
         <div class="chapter-kicker">
           <span class="chapter-num">03.</span>
-          <span>Automated Screwdriving &amp; Fastening</span>
+          <span>Automated Screwdriving &amp; Line Integration</span>
           <span class="meta-sep" aria-hidden="true">&middot;</span>
-          <span>Servo Torque Control</span>
-          <span class="meta-sep" aria-hidden="true">&middot;</span>
-          <span>Line Integration</span>
+          <span>Turnkey Assembly</span>
         </div>
-        <h2 id="heading-fastening" class="chapter-title">Multi-axis automated screwdriving and closed-loop precision fastening lines.</h2>
-        <p class="chapter-summary">Engineered for high-volume consumer electronics OEMs assembling compact internal modules, EMI shields, and rigid device enclosures—pairing multi-spindle servo screwdrivers with complete torque-angle traceability and inline automation.</p>
+        <h2 id="heading-fastening" class="chapter-title">Multi-axis automated fastening and turnkey assembly line integration.</h2>
+        <p class="chapter-summary">Standardized modular lines for high-volume consumer electronics—uniting precision fastening, sub-assembly, and inline function testing.</p>
       </div>
 
       <div class="spread">
         <figure class="figure-block spread-media">
-          <div class="media-frame media-frame--4-3">
+          <div class="media-frame media-frame--4-3 media-frame--light">
             <img
               src="assets/automated-screwdriving.jpg"
-              alt="Dual-spindle servo automated screwdriving gantry with vacuum micro-fastener feeders fastening consumer electronics housings on an inline conveyor"
+              alt="Multi-axis automated screwdriving gantry with vacuum fastener delivery over an inline consumer electronics assembly conveyor"
               referrerpolicy="no-referrer"
               loading="lazy"
               decoding="async"
               onerror="this.parentElement.classList.add('is-fallback')">
             <div class="media-fallback">
-              <strong>Multi-Axis Automated Screwdriving Cell</strong>
-              <span>Servo torque control spindles and vacuum micro-fastener feeding</span>
+              <strong>Automated Screwdriving Cell</strong>
+              <span>Multi-axis servo fastening and inline line integration</span>
             </div>
           </div>
-          <figcaption class="figure-caption">Fig. 03 &mdash; Dual-spindle servo screwdriving gantry with automated vacuum fastener delivery integrated over an inline pallet conveyor.</figcaption>
+          <figcaption class="figure-caption">Dual-spindle automated screwdriving integrated directly over a continuous pallet assembly line.</figcaption>
         </figure>
 
         <div class="spread-details">
           <ul class="capability-list">
             <li>
-              <h3>Multi-Axis Micro-Fastener Delivery</h3>
-              <p>Dual- and quad-spindle Cartesian gantries and articulated robotic cells drive M0.8 to M3.0 micro-fasteners via vacuum pick or blow-feed modules, guided by inline machine vision hole-offset compensation.</p>
+              <h3>Multi-Axis Precision Fastening</h3>
+              <p>Vision-guided multi-spindle fastening with closed-loop torque control, tailored to each assembly&rsquo;s fastener geometry and quality window.</p>
             </li>
             <li>
-              <h3>Closed-Loop Servo Torque &amp; Angle Control</h3>
-              <p>Real-time torque-versus-angle signature verification catches cross-threading, stripped bosses, floating heads, and missing screws instantaneously—preventing latent field failures in high-density assemblies.</p>
+              <h3>Modular Turnkey Line Architecture</h3>
+              <p>Unified automation frames connect dispensing, robotic sub-assembly, fastening, and automated material handling into one balanced line.</p>
             </li>
             <li>
-              <h3>Turnkey Assembly Line Integration</h3>
-              <p>Standardized modular frames link upstream dispensing, robotic pick-and-place, fastening, laser serialization, and downstream electrical function testing into a single MES-connected production line.</p>
+              <h3>Inline Function Testing &amp; Traceability</h3>
+              <p>Integrated electrical and mechanical testing verifies finished sub-assemblies inline while logging unit-level factory production data.</p>
             </li>
           </ul>
 
-          <div class="spec-panel">
-            <div class="spec-panel-title">Mass-Production Fastening Specifications</div>
-            <div class="spec-grid">
-              <div class="spec-cell">
-                <span class="spec-key">Fastener Range</span>
-                <span class="spec-val">M0.8 &ndash; M3.0 micro</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Torque Accuracy</span>
-                <span class="spec-val">&plusmn;3.0% closed-loop</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Cycle Time per Screw</span>
-                <span class="spec-val">1.0 &ndash; 1.5 s / fastener</span>
-              </div>
-              <div class="spec-cell">
-                <span class="spec-key">Process Traceability</span>
-                <span class="spec-val">100% curve to MES</span>
-              </div>
+          <div class="metric-pair" aria-label="Integrated line benchmarks">
+            <div class="metric-cell">
+              <span class="metric-val">8 Lines / wk</span>
+              <span class="metric-key">Multi-station automated line capacity</span>
+            </div>
+            <div class="metric-cell">
+              <span class="metric-val">99%</span>
+              <span class="metric-key">Integrated assembly line OEE</span>
             </div>
           </div>
         </div>
@@ -1391,184 +1451,134 @@ button, input, select, textarea {
     </div>
   </section>
 
-  <!-- Process Specification Comparison Matrix -->
-  <section class="brochure-band brochure-band--white" aria-labelledby="heading-matrix">
-    <div class="container">
-      <div class="matrix-header">
-        <div>
-          <div class="chapter-kicker">
-            <span class="chapter-num">04.</span>
-            <span>Technical Reference Matrix</span>
-          </div>
-          <h2 id="heading-matrix" class="chapter-title">Line-ready equipment platforms at a glance.</h2>
-        </div>
-
-        <div class="filter-bar" role="group" aria-label="Filter equipment specifications by manufacturing scenario">
-          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Platforms</button>
-          <button type="button" class="filter-btn" data-filter="glasses" aria-pressed="false">Smart Glasses</button>
-          <button type="button" class="filter-btn" data-filter="aoi" aria-pressed="false">Smartphone AOI</button>
-          <button type="button" class="filter-btn" data-filter="fastening" aria-pressed="false">Fastening</button>
-        </div>
-      </div>
-
-      <div class="table-scroll">
-        <table class="spec-table">
-          <thead>
-            <tr>
-              <th>Platform Module</th>
-              <th>Target Application</th>
-              <th>Core Process Technology</th>
-              <th>Precision / Tolerance</th>
-              <th>Typical Takt</th>
-            </tr>
-          </thead>
-          <tbody id="spec-matrix-body">
-            <tr data-category="glasses">
-              <td class="col-name">Micro-Jet Dispensing Station</td>
-              <td>Smart eyewear frames &amp; optical seals</td>
-              <td>Piezo jetting, gravimetric weight loop, UV cure</td>
-              <td class="col-mono">&plusmn;1.5% wt / 0.15 mm bead</td>
-              <td class="col-mono">3.0 &ndash; 6.0 s</td>
-            </tr>
-            <tr data-category="glasses">
-              <td class="col-name">6-DOF Optical Alignment Cell</td>
-              <td>AR/VR waveguides &amp; micro-display modules</td>
-              <td>Coaxial machine vision, active/passive 6-axis stage</td>
-              <td class="col-mono">&plusmn;2.0 &micro;m (3&sigma;)</td>
-              <td class="col-mono">4.5 &ndash; 8.0 s</td>
-            </tr>
-            <tr data-category="aoi">
-              <td class="col-name">Multi-Angle Cosmetic AOI</td>
-              <td>Smartphone CNC enclosures &amp; cover glass</td>
-              <td>Coaxial, dark-field &amp; dome optics + inspection algorithms</td>
-              <td class="col-mono">&ge; 10 &micro;m defect size</td>
-              <td class="col-mono">1.2 &ndash; 2.5 s</td>
-            </tr>
-            <tr data-category="aoi">
-              <td class="col-name">2D/3D Inline Metrology Station</td>
-              <td>Camera modules, mid-frames &amp; chassis datums</td>
-              <td>Telecentric imaging &amp; confocal laser profiling</td>
-              <td class="col-mono">&plusmn;1.5 &micro;m (GR&amp;R &lt; 10%)</td>
-              <td class="col-mono">1.5 &ndash; 2.8 s</td>
-            </tr>
-            <tr data-category="fastening">
-              <td class="col-name">Multi-Spindle Servo Fastening</td>
-              <td>Enclosures, EMI shields &amp; battery brackets</td>
-              <td>Vacuum/blow-feed M0.8&ndash;M3.0, vision offset lock</td>
-              <td class="col-mono">&plusmn;3.0% torque accuracy</td>
-              <td class="col-mono">1.0 &ndash; 1.5 s / screw</td>
-            </tr>
-            <tr data-category="fastening">
-              <td class="col-name">Integrated Assembly &amp; Test Line</td>
-              <td>Turnkey consumer electronics sub-assemblies</td>
-              <td>Dispensing, fastening, pick-and-place &amp; inline MES</td>
-              <td class="col-mono">98&ndash;99% line OEE</td>
-              <td class="col-mono">Line balanced</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
-  </section>
-
-  <!-- US Engineering Delivery & Modular Hardware Band -->
-  <section id="delivery" class="brochure-band brochure-band--paper" aria-labelledby="heading-delivery">
+  <!-- Chapter 04: Brand Scale & Silicon Valley Presence -->
+  <section id="global-scale" class="brochure-band band-royal" aria-labelledby="heading-scale">
     <div class="container">
       <div class="delivery-grid">
         <div class="hardware-showcase">
-          <div class="hardware-img-wrap">
+          <div class="hardware-stage">
             <img
               src="assets/machine.webp"
-              alt="Rongcheer modular automated optical inspection and precision assembly station"
+              alt="Rongcheer standardized modular optical inspection and automated assembly machine"
               width="820"
               height="660"
               loading="lazy"
               decoding="async">
           </div>
-          <p class="figure-caption">Standardized modular Rongcheer equipment frame engineered for rapid factory commissioning, safety compliance, and direct MES integration.</p>
+          <div class="cert-line">
+            <strong>Certified Quality:</strong> ISO 9001 &middot; ISO 14001 &middot; ISO 45001 &middot; ISO 27001 &middot; SA8000
+          </div>
         </div>
 
         <div>
           <div class="chapter-kicker">
-            <span class="chapter-num">05.</span>
-            <span>North American Engineering &amp; Service</span>
+            <span class="chapter-num">04.</span>
+            <span>Silicon Valley Hub &amp; Global Scale</span>
           </div>
-          <h2 id="heading-delivery" class="chapter-title">From initial part evaluation to full-scale factory ramp.</h2>
-          <p class="chapter-summary" style="margin-top:12px;">Every program is supported by dedicated US-based sales, application engineering, and on-site field service teams—backed by global manufacturing capacity for rapid multi-line replication.</p>
+          <h2 id="heading-scale" class="chapter-title">Local Cupertino engineering backed by public-company scale.</h2>
+          <p class="chapter-summary">Founded in 2019 in Cupertino, California, Rongcheer LLC is the wholly owned US subsidiary of Rongcheer Industrial Technology (SZSE: 301360) and the official US general agent for WeSpectra—supporting programs from feasibility trials through global ramp.</p>
 
-          <div class="workflow-steps">
-            <div class="workflow-step">
-              <span>Step 01</span>
-              <strong>Sample Evaluation</strong>
-              <p>Feasibility trials and GR&amp;R studies on your actual parts.</p>
+          <div class="scale-grid" aria-label="Corporate scale metrics">
+            <div class="scale-item">
+              <span class="scale-val">35,000 m&sup2;</span>
+              <span class="scale-label">Manufacturing &amp; assembly campus</span>
             </div>
-            <div class="workflow-step">
-              <span>Step 02</span>
-              <strong>Pilot Build</strong>
-              <p>Optical tuning, tooling validation, and factory acceptance.</p>
+            <div class="scale-item">
+              <span class="scale-val">837 Staff</span>
+              <span class="scale-label">Global team (~15% revenue in R&amp;D)</span>
             </div>
-            <div class="workflow-step">
-              <span>Step 03</span>
-              <strong>On-Site Ramp</strong>
-              <p>Installation, MES handoff, and line-speed qualification.</p>
+            <div class="scale-item">
+              <span class="scale-val">240 Patents</span>
+              <span class="scale-label">Plus 126 registered software copyrights</span>
             </div>
-            <div class="workflow-step">
-              <span>Step 04</span>
-              <strong>Local Support</strong>
-              <p>US field service, spare parts, and preventative maintenance.</p>
+            <div class="scale-item">
+              <span class="scale-val">6&ndash;8 Weeks</span>
+              <span class="scale-label">Standard machine &amp; line delivery</span>
             </div>
           </div>
 
-          <ul class="region-list" aria-label="United States regional offices">
+          <ul class="office-list" aria-label="US and global footprint">
             <li>
-              <strong>California</strong>
-              <span>Sales &amp; Application Engineering</span>
+              <strong>US Headquarters</strong>
+              <span>20863 Stevens Creek Blvd, Suite 450, Cupertino, CA 95014</span>
             </li>
             <li>
-              <strong>Arizona</strong>
-              <span>Regional Sales &amp; Program Support</span>
-            </li>
-            <li>
-              <strong>Michigan</strong>
-              <span>Field Service &amp; Line Commissioning</span>
+              <strong>Global Network</strong>
+              <span>Suzhou HQ &middot; Shenzhen &middot; Chengdu &middot; Hong Kong &middot; Vietnam &middot; India</span>
             </li>
           </ul>
-          <p class="global-note">Additional manufacturing and field support centers operate in Vietnam, Hong Kong, and India to support cross-regional production programs.</p>
+        </div>
+      </div>
+
+      <div class="sector-strip" aria-labelledby="heading-sectors">
+        <div class="sector-head">
+          <h3 id="heading-sectors">Four Core Industries Worldwide</h3>
+          <span>Metrology &middot; Inspection &middot; Function Test &middot; Automation</span>
+        </div>
+        <div class="sector-grid">
+          <div class="sector-item">
+            <strong>Consumer Electronics</strong>
+            <p>Smart glasses, smartphone components, camera modules, and wireless charging.</p>
+          </div>
+          <div class="sector-item">
+            <strong>New Energy</strong>
+            <p>High-speed inspection and test systems for lithium-ion battery lines.</p>
+          </div>
+          <div class="sector-item">
+            <strong>Semiconductor</strong>
+            <p>Precision automated production, metrology, and inline test equipment.</p>
+          </div>
+          <div class="sector-item">
+            <strong>Solar &amp; Photovoltaics</strong>
+            <p>Optical inspection platforms for PV panels, silicon wafers, and perovskite.</p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Contact & Engineering Consultation Band -->
+  <!-- Chapter 05: Executive Consultation & Contact -->
   <section id="contact" class="contact-band" aria-labelledby="heading-contact">
     <div class="container">
       <div class="contact-grid">
-        <div class="contact-copy">
+        <div>
           <div class="meta-line">
-            <span>Technical Consultation</span>
+            <span>Cupertino, California</span>
             <span class="meta-sep" aria-hidden="true">&middot;</span>
-            <span>Sample Evaluation</span>
+            <span>Engineering Consultation</span>
           </div>
-          <h2 id="heading-contact" class="contact-title">Review your part tolerances and cycle targets with our engineers.</h2>
-          <p class="contact-lead">Share your assembly drawings, inspection defect criteria, or fastening specifications. Our US application engineering team will prepare a feasibility review and cycle-time estimate.</p>
+          <h2 id="heading-contact" class="contact-title">Discuss your next production program with our US team.</h2>
+          <p class="contact-lead">Connect directly with our Cupertino office for part feasibility trials, equipment demonstrations, or multi-line ramp planning.</p>
 
           <div class="direct-channels">
             <div class="channel-row">
-              <span class="channel-label">Sales &amp; Engineering RFQs</span>
-              <a class="channel-link" href="mailto:Sales@rongcheerusa.com?subject=Technical%20Inquiry%20-%20Rongcheer%20USA">Sales@rongcheerusa.com</a>
+              <span class="channel-label">Cupertino Office</span>
+              <span class="channel-text">20863 Stevens Creek Blvd, Ste 450, Cupertino, CA 95014</span>
             </div>
             <div class="channel-row">
-              <span class="channel-label">US Engineering Careers</span>
-              <a class="channel-link" href="mailto:Recruit@rongcheerusa.com?subject=Engineering%20Careers%20-%20Rongcheer%20USA">Recruit@rongcheerusa.com</a>
+              <span class="channel-label">US Direct Phone</span>
+              <a class="channel-link" href="tel:+16692419275">669-241-9275</a>
+            </div>
+            <div class="channel-row">
+              <span class="channel-label">US Contact</span>
+              <a class="channel-link" href="mailto:bruce.qian@rongcheerusa.com?subject=Program%20Inquiry%20-%20Rongcheer%20USA">bruce.qian@rongcheerusa.com</a>
+            </div>
+            <div class="channel-row">
+              <span class="channel-label">Sales &amp; RFQs</span>
+              <a class="channel-link" href="mailto:Sales@rongcheerusa.com?subject=Program%20Inquiry%20-%20Rongcheer%20USA">Sales@rongcheerusa.com</a>
+            </div>
+            <div class="channel-row">
+              <span class="channel-label">Careers</span>
+              <a class="channel-link" href="mailto:Recruit@rongcheerusa.com?subject=Careers%20-%20Rongcheer%20USA">Recruit@rongcheerusa.com</a>
             </div>
           </div>
 
-          <button type="button" class="btn-print-dark" id="print-brochure-bottom">Print / Save Digital Brochure PDF</button>
+          <button type="button" class="btn-outline-dark" id="print-brochure-bottom">Print / Save Digital Brochure PDF</button>
         </div>
 
         <div class="inquiry-card">
-          <h3>Request an Engineering Feasibility Review</h3>
-          <p>Direct routing to our California, Arizona, and Michigan application engineering desks.</p>
+          <h3>Request a Technical Consultation</h3>
+          <p>Routed directly to our Cupertino application engineering desk.</p>
 
           <form id="inquiry-form" novalidate>
             <div class="form-grid">
@@ -1587,40 +1597,40 @@ button, input, select, textarea {
 
               <div class="form-grid-2">
                 <div class="field">
-                  <label for="inq-company">Company / Manufacturing Site</label>
-                  <input id="inq-company" name="company" type="text" autocomplete="organization" required placeholder="Company name and location">
+                  <label for="inq-company">Company</label>
+                  <input id="inq-company" name="company" type="text" autocomplete="organization" required placeholder="Company name">
                   <span class="field-error" id="err-company" role="alert"></span>
                 </div>
                 <div class="field">
-                  <label for="inq-scenario">Target Manufacturing Scenario</label>
+                  <label for="inq-scenario">Application Focus</label>
                   <select id="inq-scenario" name="scenario">
-                    <option value="Smart Glasses Automated Dispensing & Optical Assembly">Smart Glasses Dispensing &amp; Optical Assembly</option>
-                    <option value="Smartphone Component AOI Inspection">Smartphone Component AOI Inspection</option>
-                    <option value="Automated Screwdriving & Precision Fastening">Automated Screwdriving &amp; Precision Fastening</option>
-                    <option value="Turnkey Multi-Station Line Integration">Turnkey Multi-Station Line Integration</option>
+                    <option value="Smart Glasses Dispensing & Optical Assembly">Smart Glasses Dispensing &amp; Assembly</option>
+                    <option value="Smartphone Component AOI">Smartphone Component AOI</option>
+                    <option value="Automated Screwdriving & Fastening">Automated Screwdriving &amp; Fastening</option>
+                    <option value="Turnkey Assembly & Test Line">Turnkey Assembly &amp; Test Line</option>
                   </select>
                 </div>
               </div>
 
               <div class="field">
-                <label for="inq-details">Project Scope &amp; Target Takt Time</label>
-                <textarea id="inq-details" name="details" required placeholder="Describe part materials, required tolerances, target cycle time, and expected ramp timeline."></textarea>
+                <label for="inq-details">Project Overview</label>
+                <textarea id="inq-details" name="details" required placeholder="Share your target application, volume, or timeline."></textarea>
                 <span class="field-error" id="err-details" role="alert"></span>
               </div>
 
               <div class="form-actions">
-                <span class="form-note">Typical engineering response within 1 business day.</span>
-                <button type="submit" class="btn-primary">Submit Engineering Inquiry</button>
+                <span class="form-note">Typical response within 1 business day.</span>
+                <button type="submit" class="btn-primary">Send Inquiry</button>
               </div>
             </div>
           </form>
 
           <div class="form-confirmation" id="inquiry-confirmation" aria-live="polite">
-            <h4>Inquiry prepared for Rongcheer USA Engineering</h4>
+            <h4>Inquiry ready for Rongcheer USA</h4>
             <p id="confirmation-summary"></p>
             <div class="confirmation-actions">
               <a class="btn-primary" id="mailto-dispatch" href="mailto:Sales@rongcheerusa.com">Open in Email Client</a>
-              <button type="button" class="btn-print-dark" id="reset-inquiry" style="margin-top:0;">Edit Inquiry</button>
+              <button type="button" class="btn-outline-dark mt-0" id="reset-inquiry">Edit Inquiry</button>
             </div>
           </div>
         </div>
@@ -1631,12 +1641,13 @@ button, input, select, textarea {
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <span>&copy; 2026 Rongcheer LLC &middot; Precision Automation &amp; Machine Vision Equipment</span>
+    <span>&copy; 2026 Rongcheer LLC &middot; Subsidiary of Rongcheer Industrial Technology (SZSE: 301360) &middot; Cupertino, CA</span>
     <div class="footer-links">
       <a href="#smart-glasses">Smart Glasses</a>
       <a href="#smartphone-aoi">Smartphone AOI</a>
       <a href="#fastening">Fastening</a>
-      <a href="#delivery">US Delivery</a>
+      <a href="#global-scale">Global Scale</a>
+      <a href="tel:+16692419275">669-241-9275</a>
       <a href="mailto:Sales@rongcheerusa.com">Sales@rongcheerusa.com</a>
     </div>
   </div>
@@ -1644,7 +1655,6 @@ button, input, select, textarea {
 
 <script>
 (function () {
-  // Print / Save PDF brochure handlers
   function handlePrint() {
     window.print();
   }
@@ -1653,25 +1663,7 @@ button, input, select, textarea {
   if (printTop) printTop.addEventListener('click', handlePrint);
   if (printBottom) printBottom.addEventListener('click', handlePrint);
 
-  // Specification Matrix Filter Controls
-  var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
-  var matrixRows = Array.prototype.slice.call(document.querySelectorAll('#spec-matrix-body tr'));
-
-  filterButtons.forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var selected = btn.getAttribute('data-filter');
-      filterButtons.forEach(function (other) {
-        other.setAttribute('aria-pressed', other === btn ? 'true' : 'false');
-      });
-      matrixRows.forEach(function (row) {
-        var cat = row.getAttribute('data-category');
-        var show = selected === 'all' || cat === selected;
-        row.classList.toggle('is-hidden', !show);
-      });
-    });
-  });
-
-  // Quiet active navigation highlight on continuous scroll
+  // Subtle active navigation indicator on continuous scroll
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.primary-nav a'));
   var trackedSections = navLinks
     .map(function (link) {
@@ -1697,7 +1689,7 @@ button, input, select, textarea {
     trackedSections.forEach(function (item) { observer.observe(item.el); });
   }
 
-  // Inquiry Form Validation & Confirmation
+  // Validated Engineering Consultation Form
   var form = document.getElementById('inquiry-form');
   var confirmation = document.getElementById('inquiry-confirmation');
   var confirmationSummary = document.getElementById('confirmation-summary');
@@ -1729,32 +1721,32 @@ button, input, select, textarea {
         valid = false;
       }
       if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        setError('err-email', 'Please enter a valid work email address.');
+        setError('err-email', 'Please enter a valid work email.');
         valid = false;
       }
       if (!company) {
-        setError('err-company', 'Please enter your company or manufacturing site.');
+        setError('err-company', 'Please enter your company name.');
         valid = false;
       }
-      if (details.length < 10) {
-        setError('err-details', 'Please share a brief overview of your project requirements.');
+      if (details.length < 8) {
+        setError('err-details', 'Please share a brief overview of your project.');
         valid = false;
       }
 
       if (!valid) return;
 
-      var subject = encodeURIComponent('Engineering Inquiry: ' + scenario + ' (' + company + ')');
+      var subject = encodeURIComponent('Program Inquiry: ' + scenario + ' (' + company + ')');
       var body = encodeURIComponent(
         'Name: ' + name + '\n' +
         'Work Email: ' + email + '\n' +
         'Company: ' + company + '\n' +
-        'Manufacturing Scenario: ' + scenario + '\n\n' +
-        'Project Scope:\n' + details
+        'Application Focus: ' + scenario + '\n\n' +
+        'Project Overview:\n' + details
       );
       mailtoDispatch.setAttribute('href', 'mailto:Sales@rongcheerusa.com?subject=' + subject + '&body=' + body);
       confirmationSummary.textContent =
-        'Thank you, ' + name + '. Your technical request regarding ' + scenario +
-        ' for ' + company + ' is ready to dispatch to Sales@rongcheerusa.com.';
+        'Thank you, ' + name + '. Your inquiry regarding ' + scenario +
+        ' for ' + company + ' is ready to send to Sales@rongcheerusa.com.';
 
       form.style.display = 'none';
       confirmation.classList.add('is-visible');
