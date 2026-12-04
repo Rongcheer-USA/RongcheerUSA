@@ -15,6 +15,10 @@ app.get('/og.jpg', (_req, res) => {
   res.sendFile(path.join(__dirname, 'og.jpg'));
 });
 
+app.get('/rongcheer-usa-site.zip', (_req, res) => {
+  res.download(path.join(__dirname, 'rongcheer-usa-site.zip'), 'rongcheer-usa-site.zip');
+});
+
 app.get(['/', '/index.html'], (_req, res) => {
   res.sendFile(path.join(__dirname, 'index.html'));
 });
