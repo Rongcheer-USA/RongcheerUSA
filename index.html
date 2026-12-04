@@ -3,594 +3,1770 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rongcheer USA | AI-Powered Inspection &amp; Automation Equipment</title>
-<meta name="description" content="Rongcheer USA builds AI-powered inspection, metrology, test and automation equipment for North American manufacturers, with engineering and service across the US.">
-<meta name="theme-color" content="#060a13">
+<title>Rongcheer USA | Precision Automation &amp; Machine Vision Equipment</title>
+<meta name="description" content="Rongcheer USA builds precision automation, machine vision inspection, automated dispensing, and servo fastening equipment for North American consumer electronics manufacturers.">
+<meta name="theme-color" content="#0f172a">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Rongcheer USA | Precision, seen by AI">
-<meta property="og:description" content="AI-powered inspection and automation equipment for North American manufacturing.">
+<meta property="og:title" content="Rongcheer USA | Precision Automation &amp; Machine Vision Equipment">
+<meta property="og:description" content="Mass-production dispensing, optical inspection, and automated fastening systems for North American consumer electronics manufacturing.">
 <meta property="og:image" content="https://cxsunny525.github.io/RongcheerUSA/og.jpg">
 <meta property="og:url" content="https://cxsunny525.github.io/RongcheerUSA/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" as="image" href="assets/mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#060a13;--navy:#0a1326;--panel:#101b33;--line:rgba(160,185,230,.16);--blue:#3a6fd8;--brand:#3059a2;--cyan:#6fd3ff;--text:#e9eef7;--muted:#97a3ba;--light:#f2f5fa;--dark-text:#0e1628;--dark-muted:#55627a;
---sans:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,"Helvetica Neue",Arial,"PingFang SC","Microsoft YaHei",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,"Liberation Mono",monospace}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-snap-type:y mandatory;scroll-behavior:smooth;background:var(--ink);-webkit-text-size-adjust:100%}
-body{font-family:var(--sans);color:var(--text);background:var(--ink);line-height:1.45;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-.page{position:relative;min-height:100vh;min-height:100svh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;align-items:center;overflow:hidden;padding:84px 22px 64px}
-.wrap{width:100%;max-width:1120px;margin:0 auto;position:relative;z-index:2}
-.eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan);display:flex;align-items:center;gap:10px;margin-bottom:16px}
-.eyebrow::before{content:"";width:22px;height:1.5px;background:currentColor}
-h1,h2{font-weight:700;letter-spacing:-.025em;line-height:1.05}
-h1{font-size:clamp(40px,10.5vw,84px)}
-h2{font-size:clamp(30px,7.6vw,56px)}
-h1 em,h2 em{font-style:normal;background:linear-gradient(90deg,#7fb2ff,var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:clamp(16px,4.2vw,20px);color:var(--muted);margin-top:16px;max-width:34em}
-.grid-bg{position:absolute;inset:0;background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:44px 44px;opacity:.35;-webkit-mask-image:radial-gradient(ellipse at 70% 45%,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse at 70% 45%,#000 0%,transparent 70%);pointer-events:none}
-/* header + nav */
-.top{position:fixed;top:0;left:0;right:0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:linear-gradient(180deg,rgba(6,10,19,.85),rgba(6,10,19,0));pointer-events:none}
-.top>*{pointer-events:auto}
-.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;font-size:17px}
-.brand img{width:30px;height:30px}
-.brand b{color:var(--cyan);font-weight:700}
-.top .cta{font-size:14px;font-weight:600;border:1px solid rgba(233,238,247,.35);border-radius:999px;padding:8px 16px;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
-.counter{position:fixed;left:22px;bottom:18px;z-index:20;font-family:var(--mono);font-size:12px;letter-spacing:.12em;color:var(--muted)}
-.counter b{color:var(--text)}
-.dots{position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:12px}
-.dots a{display:flex;flex-direction:row-reverse;align-items:center;justify-content:flex-start;gap:10px;height:14px}
-.dots i{width:7px;height:7px;border-radius:50%;background:rgba(233,238,247,.35);transition:all .25s}
-.dots span{display:none;font-size:12px;color:var(--muted);font-family:var(--mono);letter-spacing:.08em}
-.dots a.on i{background:var(--cyan);height:22px;border-radius:4px}
-.on-light .dots i{background:rgba(14,22,40,.25)}
-.on-light .dots a.on i{background:var(--blue)}
-.on-light .top{background:linear-gradient(180deg,rgba(242,245,250,.94),rgba(242,245,250,0));color:var(--dark-text)}.on-light .brand b{color:var(--blue)}.on-light .top .cta{border-color:rgba(14,22,40,.3)}.top,.top .cta{transition:background .3s,color .3s}
-.on-light .counter{color:var(--dark-muted)}.on-light .counter b{color:var(--dark-text)}
-/* hero */
-#p1{background:radial-gradient(ellipse at 72% 40%,#14254a 0%,#0a1326 45%,var(--ink) 100%)}
-.hero{display:grid;gap:8px}
-.hero-svg{width:min(78vw,46vh,520px);height:auto;display:block;margin:0 auto -6px;overflow:visible}
-.hero-svg .ring{transform-origin:200px 200px;animation:spin 60s linear infinite}
-.hero-svg .beam{animation:scan 4.2s cubic-bezier(.55,0,.45,1) infinite}
-.hero-svg .det{animation:lock 4.2s ease-out infinite;transform-origin:262px 150px}
-.hero-svg .t1{font:600 9.5px var(--mono);fill:#e9eef7}.hero-svg .t2{font:500 8.5px var(--mono);fill:#6fd3ff}.hero-svg .t3{font:500 10px var(--mono);fill:#c9d8f5;letter-spacing:.04em}
-@keyframes spin{to{transform:rotate(360deg)}}
-@keyframes scan{0%{transform:translateY(0)}55%{transform:translateY(240px)}100%{transform:translateY(240px);opacity:0}}
-@keyframes lock{0%,42%{opacity:0;transform:scale(1.6)}52%{opacity:1;transform:scale(1)}92%{opacity:1}100%{opacity:0}}
-.hero .btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.btn{display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:13px 22px;font-weight:600;font-size:15.5px;transition:transform .15s,background .15s}
-.btn:active{transform:scale(.97)}
-.btn-main{background:linear-gradient(90deg,var(--blue),#4f8cf0);color:#fff;box-shadow:0 8px 30px -8px rgba(58,111,216,.7)}
-.btn-ghost{border:1px solid rgba(233,238,247,.3)}
-.swipe{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);z-index:3;font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:6px}
-.swipe::after{content:"";width:10px;height:10px;border-right:1.5px solid var(--cyan);border-bottom:1.5px solid var(--cyan);transform:rotate(45deg);animation:bob 1.6s ease-in-out infinite}
-@keyframes bob{50%{transform:translateY(5px) rotate(45deg)}}
-/* proof */
-#p2{background:var(--light);color:var(--dark-text)}
-#p2 .eyebrow{color:var(--blue)}
-.trusted{margin-top:6px;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 26px;font-size:clamp(34px,10vw,72px);font-weight:700;letter-spacing:-.035em;color:var(--dark-text)}
-.trusted span{opacity:.92}
-.trusted small{font-size:clamp(14px,3.8vw,17px);font-weight:500;letter-spacing:0;color:var(--dark-muted);flex-basis:100%;margin-top:4px}
-.stats{display:grid;grid-template-columns:1fr 1fr;margin-top:34px;border-top:1px solid #d5ddea}
-.stat{padding:18px 0 4px}
-.stat:nth-child(odd){padding-right:14px;border-right:1px solid #d5ddea}
-.stat:nth-child(even){padding-left:18px}
-.stat:nth-child(n+3){border-top:1px solid #d5ddea}
-.stat b{display:block;font-size:clamp(34px,9.6vw,60px);font-weight:700;letter-spacing:-.04em;line-height:1;background:linear-gradient(90deg,var(--brand),var(--blue));-webkit-background-clip:text;background-clip:text;color:transparent}
-.stat b small{font-size:.45em;letter-spacing:0}
-.stat span{display:block;font-size:14px;color:var(--dark-muted);margin:8px 0 14px}
-/* equipment */
-#p3{background:linear-gradient(180deg,var(--navy),var(--ink))}
-.rail{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:28px -22px 0;padding:4px 22px 14px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-.rail::-webkit-scrollbar{display:none}
-.card{flex:0 0 80%;scroll-snap-align:start;background:linear-gradient(160deg,#13213f,#0c162b);border:1px solid var(--line);border-radius:20px;padding:18px 20px 22px;position:relative}
-.card .no{position:absolute;top:22px;right:22px;font-family:var(--mono);font-size:12px;color:var(--muted)}
-.card .art{width:100%;max-width:250px;height:auto;display:block;margin:2px auto 4px}
-.card h3{font-size:21px;margin:6px 0 6px;letter-spacing:-.01em}
-.card p{color:var(--muted);font-size:15.5px}
-.hint{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted);margin-top:8px}
-/* technology */
-#p4{background:radial-gradient(ellipse at 50% 38%,#16284f 0%,var(--navy) 50%,var(--ink) 100%)}
-.machine{position:relative;width:min(88vw,46vh,560px);margin:26px auto 8px}
-.machine img{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
-.hud{position:absolute;inset:-4% -3%;pointer-events:none}
-.hud::before,.hud::after{content:"";position:absolute;width:26px;height:26px;border:2px solid var(--cyan)}
-.hud::before{top:0;left:0;border-right:0;border-bottom:0}.hud::after{bottom:0;right:0;border-left:0;border-top:0}
-.hud i{position:absolute;left:3%;right:3%;height:2px;top:6%;background:linear-gradient(90deg,transparent,var(--cyan),transparent);box-shadow:0 0 18px 2px rgba(111,211,255,.55);animation:sweep 3.6s ease-in-out infinite}
-@keyframes sweep{0%,100%{top:8%;opacity:0}10%{opacity:1}50%{top:88%;opacity:1}60%{opacity:0}}
-.tags{display:grid;gap:10px;margin-top:20px}
-.tag{display:flex;gap:14px;align-items:baseline;border-top:1px solid var(--line);padding-top:12px}
-.tag b{font-family:var(--mono);font-size:12px;color:var(--cyan);letter-spacing:.1em;min-width:26px}
-.tag span{font-size:16px}.tag small{display:block;color:var(--muted);font-size:14px}
-/* industries */
-#p5{background:var(--light);color:var(--dark-text)}
-#p5 .eyebrow{color:var(--blue)}
-.inds{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
-.inds li{background:#fff;border:1px solid #dde4ef;border-radius:18px;padding:12px 12px 14px;display:flex;flex-direction:column;align-items:center;gap:4px;font-weight:600;font-size:15px;text-align:center;box-shadow:0 1px 0 rgba(14,22,40,.03)}
-.inds .ill{width:100%;max-width:116px;height:auto;display:block}
-/* team */
-#p6{background:linear-gradient(180deg,var(--ink),var(--navy))}
-.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:30px;position:relative}
-.flow::before{content:"";position:absolute;left:6%;right:6%;top:11px;height:2px;background:linear-gradient(90deg,var(--blue),var(--cyan))}
-.flow div{position:relative;text-align:center;font-size:13.5px;color:var(--muted);padding:0 4px}
-.flow div::before{content:"";display:block;width:24px;height:24px;margin:0 auto 10px;border-radius:50%;background:var(--ink);border:2px solid var(--cyan);box-shadow:0 0 0 5px rgba(111,211,255,.12)}
-.flow b{display:block;color:var(--text);font-size:14.5px;margin-bottom:2px}
-.sites{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:34px}
-.site{border:1px solid var(--line);border-radius:16px;padding:14px 12px;background:rgba(16,27,51,.6)}
-.site b{display:block;font-size:15.5px}.site span{font-size:12.5px;color:var(--muted)}
-.global{margin-top:14px;font-size:14px;color:var(--muted)}
-/* contact */
-#p7{background:radial-gradient(ellipse at 30% 30%,#2a5bc4 0%,#173a86 40%,#0a1730 100%)}
-#p7 .eyebrow{color:#bfe6ff}
-#p7::after{content:"";position:absolute;right:-28vh;top:50%;width:72vh;height:72vh;transform:translateY(-50%);border-radius:50%;border:1px solid rgba(255,255,255,.16);box-shadow:0 0 0 7vh rgba(255,255,255,.035),0 0 0 14vh rgba(255,255,255,.025),inset 0 0 0 9vh rgba(255,255,255,.03);pointer-events:none}
-#p7 .lead{color:#c8d6f2}
-.contact-btns{display:grid;gap:12px;margin-top:30px;max-width:420px}
-.contact-btns .btn{justify-content:space-between;padding:17px 22px;font-size:16.5px}
-.btn-white{background:#fff;color:#0e1a36}
-.btn-line{border:1px solid rgba(255,255,255,.45)}
-.foot{position:absolute;left:22px;right:22px;bottom:44px;z-index:3;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;font-size:12px;color:#a9bbe0}
-/* reveal */
-.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.js .in .reveal{opacity:1;transform:none}
-.js .in .reveal:nth-child(2){transition-delay:.08s}.js .in .reveal:nth-child(3){transition-delay:.16s}.js .in .reveal:nth-child(4){transition-delay:.24s}.js .in .reveal:nth-child(5){transition-delay:.32s}.js .in .reveal:nth-child(6){transition-delay:.4s}
-/* desktop */
-@media (min-width:900px){
-  .page{padding:96px 64px 72px}
-  .top{padding:20px 40px}
-  .counter{left:40px;bottom:26px}
-  .dots{right:30px}.dots span{display:inline}.dots a:not(.on) span{opacity:0}.dots a:hover span{opacity:1}
-  .hero{grid-template-columns:1.05fr .95fr;align-items:center;gap:40px}
-  .hero-svg{width:min(42vw,72vh,540px);margin:0}
-  .rail{display:grid;grid-template-columns:repeat(4,1fr);overflow:visible;margin:40px 0 0;padding:0}
-  .hint{display:none}
-  .split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
-  .machine{width:min(46vw,64vh,600px);margin:0}
-  .inds{grid-template-columns:repeat(3,1fr);gap:16px}
-  .inds li{padding:18px 18px 20px;font-size:17px}.inds .ill{max-width:150px}
-  .stats{grid-template-columns:repeat(4,1fr)}
-  .stat:nth-child(n){padding:22px 20px 6px;border-right:1px solid #d5ddea;border-top:0}
-  .stat:first-child{padding-left:0}.stat:last-child{border-right:0}
-  .flow div{font-size:15px}
-  .foot{left:40px;right:40px;bottom:26px;padding-left:110px}
+:root {
+  --canvas: #ffffff;
+  --paper: #f4f7fa;
+  --surface-dark: #0f172a;
+  --surface-dark-2: #16213a;
+  --ink: #0f172a;
+  --body: #334155;
+  --muted: #5b687c;
+  --line: #dce3ec;
+  --line-dark: rgba(226, 232, 240, 0.16);
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-soft: #eff6ff;
+  --text-on-dark: #f8fafc;
+  --muted-on-dark: #cbd5e1;
+  --display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  --radius-lg: 10px;
+  --radius-md: 6px;
+  --radius-sm: 4px;
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
-@media (max-height:700px) and (max-width:899px){
-  .page{padding-top:70px;padding-bottom:50px}
-  .hero-svg{width:min(64vw,38vh)}
-  .card .art{max-width:190px}.card h3{font-size:19px}
-  .stats{margin-top:22px}.inds{gap:9px;margin-top:20px}.inds li{padding:8px 8px 10px;gap:2px;font-size:14px}.inds .ill{max-width:84px}
-  .hero .btns{margin-top:18px;gap:10px}.hero .btn{padding:11px 15px;font-size:14.5px}
-  .machine{width:min(72vw,34vh);margin-top:14px}.tags{gap:6px;margin-top:12px}.tag{padding-top:8px}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+html {
+  scroll-behavior: smooth;
+  background: var(--canvas);
+  color: var(--ink);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.62;
+  color: var(--body);
+  background: var(--canvas);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+button, input, select, textarea {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Sticky Top Navigation — 3-Zone Contract */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+}
+
+.brand-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--display);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.brand-link img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+.primary-nav {
+  display: none;
+  align-items: center;
+  gap: 28px;
+}
+
+.primary-nav a {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--body);
+  white-space: nowrap;
+  flex-shrink: 0;
+  padding: 6px 0;
+  border-bottom: 1.5px solid transparent;
+  transition: color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.primary-nav a:hover,
+.primary-nav a[aria-current="true"] {
+  color: var(--ink);
+  border-bottom-color: var(--accent);
+}
+
+.header-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 18px;
+  min-height: 40px;
+  background: var(--ink);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+}
+
+.header-action:hover {
+  background: var(--accent);
+}
+
+.header-action:active {
+  transform: translateY(1px);
+}
+
+/* Brochure Cover / Hero — Calibrated so Section 01 peeks cleanly below */
+.cover-band {
+  background: var(--canvas);
+  padding: 36px 0 40px;
+  border-bottom: 1px solid var(--line);
+}
+
+.cover-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.cover-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.meta-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+
+.meta-sep {
+  color: #94a3b8;
+}
+
+.cover-title {
+  font-family: var(--display);
+  font-size: clamp(2.15rem, 3.6vw, 3.15rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+  text-wrap: balance;
+  max-width: 18ch;
+}
+
+.cover-lead {
+  margin-top: 16px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--body);
+  max-width: 52ch;
+}
+
+.cover-actions {
+  margin-top: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 11px 22px;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 14.5px;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 180ms var(--ease), transform 180ms var(--ease);
+}
+
+.btn-primary:hover {
+  background: var(--accent-hover);
+}
+
+.btn-primary:active {
+  transform: translateY(1px);
+}
+
+.btn-link-quiet {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 8px 2px;
+  background: transparent;
+  border: 0;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  border-bottom: 1px solid var(--line);
+  transition: color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.btn-link-quiet:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+/* Media Frames with Resilient Fallback */
+.figure-block {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.media-frame {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: linear-gradient(135deg, #e8eef6 0%, #f4f7fa 100%);
+  flex: 1 1 auto;
+}
+
+.media-frame--16-9 {
+  aspect-ratio: 16 / 9;
+}
+
+.media-frame--4-3 {
+  aspect-ratio: 4 / 3;
+}
+
+.media-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.media-frame.is-fallback img {
+  display: none;
+}
+
+.media-fallback {
+  display: none;
+  position: absolute;
+  inset: 0;
+  padding: 24px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.media-frame.is-fallback .media-fallback {
+  display: flex;
+}
+
+.figure-caption {
+  margin-top: 10px;
+  font-size: 12.5px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* Full-Width Cover Metrics Strip */
+.proof-strip {
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 24px;
+}
+
+.proof-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.proof-value {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  color: var(--ink);
+}
+
+.proof-label {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+/* Brochure Chapter Bands */
+.brochure-band {
+  padding: 56px 0;
+  border-bottom: 1px solid var(--line);
+  scroll-margin-top: 72px;
+}
+
+.brochure-band--white {
+  background: var(--canvas);
+}
+
+.brochure-band--paper {
+  background: var(--paper);
+}
+
+.chapter-header {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 32px;
+  max-width: 78ch;
+}
+
+.chapter-kicker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.chapter-num {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.chapter-title {
+  font-family: var(--display);
+  font-size: clamp(1.65rem, 2.7vw, 2.35rem);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.025em;
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.chapter-summary {
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--body);
+  max-width: 68ch;
+}
+
+/* Asymmetric Editorial Spreads */
+.spread {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.spread-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.capability-list {
+  list-style: none;
+  border-top: 1px solid var(--line);
+}
+
+.capability-list li {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.capability-list h3 {
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+  margin-bottom: 6px;
+}
+
+.capability-list p {
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: var(--body);
+}
+
+/* Tabular Spec Grid inside each scenario */
+.spec-panel {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--canvas);
+  padding: 18px 20px;
+}
+
+.brochure-band--white .spec-panel {
+  background: var(--paper);
+}
+
+.spec-panel-title {
+  font-family: var(--display);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 12px;
+}
+
+.spec-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 18px;
+}
+
+.spec-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.spec-key {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.spec-val {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+/* Interactive Process Specification Matrix */
+.matrix-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.filter-bar {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 4px;
+  background: #e9eff6;
+  border-radius: var(--radius-md);
+  width: fit-content;
+}
+
+.filter-btn {
+  min-height: 36px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--body);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color 160ms var(--ease), color 160ms var(--ease);
+}
+
+.filter-btn:hover {
+  color: var(--ink);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background: var(--canvas);
+  color: var(--ink);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.08);
+}
+
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--canvas);
+}
+
+.spec-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 720px;
+  text-align: left;
+}
+
+.spec-table th {
+  padding: 13px 16px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--muted);
+  border-bottom: 1px solid var(--line);
+  background: var(--paper);
+  white-space: nowrap;
+}
+
+.spec-table td {
+  padding: 14px 16px;
+  font-size: 14px;
+  color: var(--body);
+  border-bottom: 1px solid var(--line);
+  vertical-align: top;
+}
+
+.spec-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.spec-table td.col-name {
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.spec-table td.col-mono {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.spec-table tr.is-hidden {
+  display: none;
+}
+
+/* US Delivery & Equipment Integration Band */
+.delivery-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.hardware-showcase {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  background: var(--canvas);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hardware-img-wrap {
+  background: radial-gradient(circle at 50% 45%, #eef3f9 0%, #dde6f0 100%);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hardware-img-wrap img {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  object-fit: contain;
+}
+
+.workflow-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+.workflow-step {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.workflow-step span {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.workflow-step strong {
+  font-family: var(--display);
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.workflow-step p {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.region-list {
+  list-style: none;
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+}
+
+.region-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.region-list strong {
+  font-family: var(--display);
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.region-list span {
+  font-size: 14px;
+  color: var(--body);
+  text-align: right;
+}
+
+.global-note {
+  margin-top: 16px;
+  font-size: 14px;
+  color: var(--muted);
+}
+
+/* Contact & Consultation Back Cover */
+.contact-band {
+  background: var(--surface-dark);
+  color: var(--text-on-dark);
+  padding: 64px 0 48px;
+  scroll-margin-top: 64px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.contact-copy .meta-line {
+  color: var(--muted-on-dark);
+}
+
+.contact-title {
+  font-family: var(--display);
+  font-size: clamp(1.85rem, 3vw, 2.55rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  color: var(--text-on-dark);
+  text-wrap: balance;
+}
+
+.contact-lead {
+  margin-top: 14px;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--muted-on-dark);
+  letter-spacing: 0.005em;
+  max-width: 48ch;
+}
+
+.direct-channels {
+  margin-top: 28px;
+  border-top: 1px solid var(--line-dark);
+}
+
+.channel-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line-dark);
+}
+
+.channel-label {
+  font-size: 13px;
+  color: var(--muted-on-dark);
+}
+
+.channel-link {
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-on-dark);
+  border-bottom: 1px solid rgba(248, 250, 252, 0.3);
+  padding-bottom: 2px;
+  transition: border-color 180ms var(--ease);
+}
+
+.channel-link:hover {
+  border-bottom-color: #ffffff;
+}
+
+.btn-print-dark {
+  margin-top: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(248, 250, 252, 0.28);
+  background: transparent;
+  color: var(--text-on-dark);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
+}
+
+.btn-print-dark:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(248, 250, 252, 0.55);
+}
+
+/* Validated Inquiry Form */
+.inquiry-card {
+  background: var(--surface-dark-2);
+  border: 1px solid var(--line-dark);
+  border-radius: var(--radius-lg);
+  padding: 28px;
+}
+
+.inquiry-card h3 {
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--text-on-dark);
+  margin-bottom: 6px;
+}
+
+.inquiry-card > p {
+  font-size: 14px;
+  color: var(--muted-on-dark);
+  margin-bottom: 20px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #e2e8f0;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 12px;
+  background: #0b1222;
+  border: 1px solid rgba(226, 232, 240, 0.22);
+  border-radius: var(--radius-md);
+  color: #ffffff;
+  font-size: 14.5px;
+  transition: border-color 160ms var(--ease);
+}
+
+.field textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: #60a5fa;
+}
+
+.field-error {
+  font-size: 12.5px;
+  color: #fca5a5;
+  min-height: 16px;
+}
+
+.form-actions {
+  margin-top: 6px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.form-note {
+  font-size: 12.5px;
+  color: var(--muted-on-dark);
+}
+
+.form-confirmation {
+  display: none;
+  padding: 20px;
+  border-radius: var(--radius-md);
+  background: rgba(29, 78, 216, 0.16);
+  border: 1px solid rgba(147, 197, 253, 0.4);
+  color: #f8fafc;
+}
+
+.form-confirmation.is-visible {
+  display: block;
+}
+
+.form-confirmation h4 {
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.form-confirmation p {
+  font-size: 14px;
+  color: #dbeafe;
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+.confirmation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Quiet Footer */
+.site-footer {
+  background: #0b1120;
+  border-top: 1px solid var(--line-dark);
+  padding: 24px 0;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.footer-links a:hover {
+  color: #ffffff;
+}
+
+/* Desktop Layout Enhancements (Baseline 1440px, 1200px container) */
+@media (min-width: 900px) {
+  .primary-nav {
+    display: flex;
+  }
+
+  .cover-band {
+    padding: 44px 0 44px;
+  }
+
+  .cover-grid {
+    grid-template-columns: 5fr 7fr;
+    gap: 44px;
+    align-items: stretch;
+  }
+
+  .proof-strip {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+  }
+
+  .proof-item {
+    padding: 0 24px;
+    border-right: 1px solid var(--line);
+  }
+
+  .proof-item:first-child {
+    padding-left: 0;
+  }
+
+  .proof-item:last-child {
+    padding-right: 0;
+    border-right: 0;
+  }
+
+  .brochure-band {
+    padding: 68px 0;
+  }
+
+  .spread {
+    grid-template-columns: 7fr 5fr;
+    gap: 44px;
+  }
+
+  .spread--reversed {
+    grid-template-columns: 5fr 7fr;
+  }
+
+  .spread--reversed .spread-media {
+    order: 2;
+  }
+
+  .spread--reversed .spread-details {
+    order: 1;
+  }
+
+  .matrix-header {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .delivery-grid {
+    grid-template-columns: 6fr 6fr;
+    gap: 48px;
+    align-items: stretch;
+  }
+
+  .workflow-steps {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: 5fr 7fr;
+    gap: 56px;
+  }
+
+  .form-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 899px) {
+  .form-grid-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Print / PDF Brochure Output */
+@media print {
+  .site-header,
+  .cover-actions,
+  .filter-bar,
+  .btn-print-dark,
+  .inquiry-card {
+    display: none !important;
+  }
+  .brochure-band,
+  .cover-band,
+  .contact-band {
+    padding: 28px 0 !important;
+    break-inside: avoid;
+  }
+  body {
+    background: #ffffff;
+    color: #0f172a;
+  }
+}
 </style>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="#p1"><img src="assets/mark.png" alt="" width="30" height="30">Rongcheer <b>USA</b></a>
-  <a class="cta" href="#p7">Contact</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="#top">
+      <img src="assets/mark.png" alt="Rongcheer USA mark" width="28" height="28">
+      <span>Rongcheer USA</span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary sections">
+      <a href="#smart-glasses">Smart Glasses</a>
+      <a href="#smartphone-aoi">Smartphone AOI</a>
+      <a href="#fastening">Fastening</a>
+      <a href="#delivery">US Delivery</a>
+    </nav>
+
+    <a class="header-action" href="#contact">Contact Engineering</a>
+  </div>
 </header>
-<nav class="dots" aria-label="Pages">
-    <a href="#p1" aria-label="Home"><i></i><span>Home</span></a>
-    <a href="#p2" aria-label="Proof"><i></i><span>Proof</span></a>
-    <a href="#p3" aria-label="Equipment"><i></i><span>Equipment</span></a>
-    <a href="#p4" aria-label="Technology"><i></i><span>Technology</span></a>
-    <a href="#p5" aria-label="Industries"><i></i><span>Industries</span></a>
-    <a href="#p6" aria-label="Team"><i></i><span>Team</span></a>
-    <a href="#p7" aria-label="Contact"><i></i><span>Contact</span></a>
-</nav>
-<div class="counter" aria-hidden="true"><b id="num">01</b> / 07</div>
 
-<main>
-  <section class="page" id="p1">
-    <div class="grid-bg"></div>
-    <div class="wrap hero">
-      <div>
-        <div class="eyebrow reveal">AI &middot; Optics &middot; Automation</div>
-        <h1 class="reveal">Precision,<br><em>seen by AI.</em></h1>
-        <p class="lead reveal">Inspection and automation equipment for North American manufacturing.</p>
-        <div class="btns reveal"><a class="btn btn-main" href="#p7">Talk to an engineer &rarr;</a><a class="btn btn-ghost" href="#p3">Our equipment</a></div>
+<main id="top">
+  <!-- Executive Cover Band -->
+  <section class="cover-band" aria-labelledby="cover-heading">
+    <div class="container">
+      <div class="cover-grid">
+        <div class="cover-copy">
+          <div class="meta-line">
+            <span>Precision Automation</span>
+            <span class="meta-sep" aria-hidden="true">&middot;</span>
+            <span>Machine Vision</span>
+            <span class="meta-sep" aria-hidden="true">&middot;</span>
+            <span>North America</span>
+          </div>
+          <h1 id="cover-heading" class="cover-title">Mass-production automation for high-volume consumer electronics.</h1>
+          <p class="cover-lead">Rongcheer USA designs and delivers field-proven automated dispensing, optical inspection, and precision fastening lines for global hardware programs—supported by local application and field engineers across the United States.</p>
+          <div class="cover-actions">
+            <a class="btn-primary" href="#contact">Request Technical Consultation</a>
+            <button type="button" class="btn-link-quiet" id="print-brochure-top">Print / Save Brochure PDF</button>
+          </div>
+        </div>
+
+        <figure class="figure-block">
+          <div class="media-frame media-frame--16-9">
+            <img
+              src="assets/hero-manufacturing-line.jpg"
+              alt="Cleanroom automated consumer electronics manufacturing line with modular robotic assembly cells"
+              referrerpolicy="no-referrer"
+              loading="eager"
+              decoding="async"
+              onerror="this.parentElement.classList.add('is-fallback')">
+            <div class="media-fallback">
+              <strong>Cleanroom Automated Production Line</strong>
+              <span>Modular robotics and inline optical inspection architecture</span>
+            </div>
+          </div>
+          <figcaption class="figure-caption">ISO-7 cleanroom production deployment &middot; Modular inline automation stations built for continuous 24/7 ramp</figcaption>
+        </figure>
       </div>
-      <svg class="hero-svg" viewBox="0 0 400 400" role="img" aria-label="Illustration: a precision part measured and inspected by AI">
-  <defs>
-    <radialGradient id="g-lens" cx=".42" cy=".38" r=".7"><stop offset="0" stop-color="#9fdcff"/><stop offset=".35" stop-color="#3a6fd8"/><stop offset="1" stop-color="#0b1730"/></radialGradient>
-    <radialGradient id="g-body" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#1a2a4a"/><stop offset="1" stop-color="#0d1629"/></radialGradient>
-    <radialGradient id="g-halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#3a6fd8" stop-opacity=".35"/><stop offset="1" stop-color="#3a6fd8" stop-opacity="0"/></radialGradient>
-    <linearGradient id="g-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fd3ff" stop-opacity="0"/><stop offset=".85" stop-color="#6fd3ff" stop-opacity=".35"/><stop offset="1" stop-color="#bff0ff" stop-opacity=".95"/></linearGradient>
-    <clipPath id="c-part"><circle cx="200" cy="200" r="124"/></clipPath>
-  </defs>
-  <circle cx="200" cy="200" r="200" fill="url(#g-halo)"/>
-  <g class="net" stroke="#6fd3ff" stroke-opacity=".28" fill="#6fd3ff" fill-opacity=".55"><line x1="46" y1="70" x2="88" y2="40"/><line x1="46" y1="70" x2="70" y2="118"/><line x1="70" y1="118" x2="24" y2="150"/><line x1="88" y1="40" x2="70" y2="118"/><line x1="352" y1="300" x2="330" y2="352"/><line x1="330" y1="352" x2="376" y2="342"/><line x1="352" y1="300" x2="376" y2="342"/><line x1="330" y1="352" x2="300" y2="378"/><circle cx="46" cy="70" r="3"/><circle cx="88" cy="40" r="3"/><circle cx="70" cy="118" r="3"/><circle cx="24" cy="150" r="3"/><circle cx="352" cy="300" r="3"/><circle cx="330" cy="352" r="3"/><circle cx="376" cy="342" r="3"/><circle cx="300" cy="378" r="3"/></g>
-  <g class="ring" stroke="#8fb4ff" stroke-opacity=".45" stroke-width="1.2"><line x1="364.0" y1="200.0" x2="378.0" y2="200.0"/><line x1="371.8" y1="209.0" x2="377.8" y2="209.3"/><line x1="371.1" y1="218.0" x2="377.0" y2="218.6"/><line x1="369.9" y1="226.9" x2="375.8" y2="227.8"/><line x1="368.2" y1="235.8" x2="374.1" y2="237.0"/><line x1="366.1" y1="244.5" x2="371.9" y2="246.1"/><line x1="363.6" y1="253.2" x2="369.3" y2="255.0"/><line x1="360.6" y1="261.6" x2="366.2" y2="263.8"/><line x1="357.1" y1="270.0" x2="362.6" y2="272.4"/><line x1="353.3" y1="278.1" x2="358.6" y2="280.8"/><line x1="342.0" y1="282.0" x2="354.2" y2="289.0"/><line x1="344.3" y1="293.7" x2="349.3" y2="296.9"/><line x1="339.2" y1="301.1" x2="344.0" y2="304.6"/><line x1="333.7" y1="308.2" x2="338.3" y2="312.0"/><line x1="327.8" y1="315.1" x2="332.3" y2="319.1"/><line x1="321.6" y1="321.6" x2="325.9" y2="325.9"/><line x1="315.1" y1="327.8" x2="319.1" y2="332.3"/><line x1="308.2" y1="333.7" x2="312.0" y2="338.3"/><line x1="301.1" y1="339.2" x2="304.6" y2="344.0"/><line x1="293.7" y1="344.3" x2="296.9" y2="349.3"/><line x1="282.0" y1="342.0" x2="289.0" y2="354.2"/><line x1="278.1" y1="353.3" x2="280.8" y2="358.6"/><line x1="270.0" y1="357.1" x2="272.4" y2="362.6"/><line x1="261.6" y1="360.6" x2="263.8" y2="366.2"/><line x1="253.2" y1="363.6" x2="255.0" y2="369.3"/><line x1="244.5" y1="366.1" x2="246.1" y2="371.9"/><line x1="235.8" y1="368.2" x2="237.0" y2="374.1"/><line x1="226.9" y1="369.9" x2="227.8" y2="375.8"/><line x1="218.0" y1="371.1" x2="218.6" y2="377.0"/><line x1="209.0" y1="371.8" x2="209.3" y2="377.8"/><line x1="200.0" y1="364.0" x2="200.0" y2="378.0"/><line x1="191.0" y1="371.8" x2="190.7" y2="377.8"/><line x1="182.0" y1="371.1" x2="181.4" y2="377.0"/><line x1="173.1" y1="369.9" x2="172.2" y2="375.8"/><line x1="164.2" y1="368.2" x2="163.0" y2="374.1"/><line x1="155.5" y1="366.1" x2="153.9" y2="371.9"/><line x1="146.8" y1="363.6" x2="145.0" y2="369.3"/><line x1="138.4" y1="360.6" x2="136.2" y2="366.2"/><line x1="130.0" y1="357.1" x2="127.6" y2="362.6"/><line x1="121.9" y1="353.3" x2="119.2" y2="358.6"/><line x1="118.0" y1="342.0" x2="111.0" y2="354.2"/><line x1="106.3" y1="344.3" x2="103.1" y2="349.3"/><line x1="98.9" y1="339.2" x2="95.4" y2="344.0"/><line x1="91.8" y1="333.7" x2="88.0" y2="338.3"/><line x1="84.9" y1="327.8" x2="80.9" y2="332.3"/><line x1="78.4" y1="321.6" x2="74.1" y2="325.9"/><line x1="72.2" y1="315.1" x2="67.7" y2="319.1"/><line x1="66.3" y1="308.2" x2="61.7" y2="312.0"/><line x1="60.8" y1="301.1" x2="56.0" y2="304.6"/><line x1="55.7" y1="293.7" x2="50.7" y2="296.9"/><line x1="58.0" y1="282.0" x2="45.8" y2="289.0"/><line x1="46.7" y1="278.1" x2="41.4" y2="280.8"/><line x1="42.9" y1="270.0" x2="37.4" y2="272.4"/><line x1="39.4" y1="261.6" x2="33.8" y2="263.8"/><line x1="36.4" y1="253.2" x2="30.7" y2="255.0"/><line x1="33.9" y1="244.5" x2="28.1" y2="246.1"/><line x1="31.8" y1="235.8" x2="25.9" y2="237.0"/><line x1="30.1" y1="226.9" x2="24.2" y2="227.8"/><line x1="28.9" y1="218.0" x2="23.0" y2="218.6"/><line x1="28.2" y1="209.0" x2="22.2" y2="209.3"/><line x1="36.0" y1="200.0" x2="22.0" y2="200.0"/><line x1="28.2" y1="191.0" x2="22.2" y2="190.7"/><line x1="28.9" y1="182.0" x2="23.0" y2="181.4"/><line x1="30.1" y1="173.1" x2="24.2" y2="172.2"/><line x1="31.8" y1="164.2" x2="25.9" y2="163.0"/><line x1="33.9" y1="155.5" x2="28.1" y2="153.9"/><line x1="36.4" y1="146.8" x2="30.7" y2="145.0"/><line x1="39.4" y1="138.4" x2="33.8" y2="136.2"/><line x1="42.9" y1="130.0" x2="37.4" y2="127.6"/><line x1="46.7" y1="121.9" x2="41.4" y2="119.2"/><line x1="58.0" y1="118.0" x2="45.8" y2="111.0"/><line x1="55.7" y1="106.3" x2="50.7" y2="103.1"/><line x1="60.8" y1="98.9" x2="56.0" y2="95.4"/><line x1="66.3" y1="91.8" x2="61.7" y2="88.0"/><line x1="72.2" y1="84.9" x2="67.7" y2="80.9"/><line x1="78.4" y1="78.4" x2="74.1" y2="74.1"/><line x1="84.9" y1="72.2" x2="80.9" y2="67.7"/><line x1="91.8" y1="66.3" x2="88.0" y2="61.7"/><line x1="98.9" y1="60.8" x2="95.4" y2="56.0"/><line x1="106.3" y1="55.7" x2="103.1" y2="50.7"/><line x1="118.0" y1="58.0" x2="111.0" y2="45.8"/><line x1="121.9" y1="46.7" x2="119.2" y2="41.4"/><line x1="130.0" y1="42.9" x2="127.6" y2="37.4"/><line x1="138.4" y1="39.4" x2="136.2" y2="33.8"/><line x1="146.8" y1="36.4" x2="145.0" y2="30.7"/><line x1="155.5" y1="33.9" x2="153.9" y2="28.1"/><line x1="164.2" y1="31.8" x2="163.0" y2="25.9"/><line x1="173.1" y1="30.1" x2="172.2" y2="24.2"/><line x1="182.0" y1="28.9" x2="181.4" y2="23.0"/><line x1="191.0" y1="28.2" x2="190.7" y2="22.2"/><line x1="200.0" y1="36.0" x2="200.0" y2="22.0"/><line x1="209.0" y1="28.2" x2="209.3" y2="22.2"/><line x1="218.0" y1="28.9" x2="218.6" y2="23.0"/><line x1="226.9" y1="30.1" x2="227.8" y2="24.2"/><line x1="235.8" y1="31.8" x2="237.0" y2="25.9"/><line x1="244.5" y1="33.9" x2="246.1" y2="28.1"/><line x1="253.2" y1="36.4" x2="255.0" y2="30.7"/><line x1="261.6" y1="39.4" x2="263.8" y2="33.8"/><line x1="270.0" y1="42.9" x2="272.4" y2="37.4"/><line x1="278.1" y1="46.7" x2="280.8" y2="41.4"/><line x1="282.0" y1="58.0" x2="289.0" y2="45.8"/><line x1="293.7" y1="55.7" x2="296.9" y2="50.7"/><line x1="301.1" y1="60.8" x2="304.6" y2="56.0"/><line x1="308.2" y1="66.3" x2="312.0" y2="61.7"/><line x1="315.1" y1="72.2" x2="319.1" y2="67.7"/><line x1="321.6" y1="78.4" x2="325.9" y2="74.1"/><line x1="327.8" y1="84.9" x2="332.3" y2="80.9"/><line x1="333.7" y1="91.8" x2="338.3" y2="88.0"/><line x1="339.2" y1="98.9" x2="344.0" y2="95.4"/><line x1="344.3" y1="106.3" x2="349.3" y2="103.1"/><line x1="342.0" y1="118.0" x2="354.2" y2="111.0"/><line x1="353.3" y1="121.9" x2="358.6" y2="119.2"/><line x1="357.1" y1="130.0" x2="362.6" y2="127.6"/><line x1="360.6" y1="138.4" x2="366.2" y2="136.2"/><line x1="363.6" y1="146.8" x2="369.3" y2="145.0"/><line x1="366.1" y1="155.5" x2="371.9" y2="153.9"/><line x1="368.2" y1="164.2" x2="374.1" y2="163.0"/><line x1="369.9" y1="173.1" x2="375.8" y2="172.2"/><line x1="371.1" y1="182.0" x2="377.0" y2="181.4"/><line x1="371.8" y1="191.0" x2="377.8" y2="190.7"/></g>
-  <circle cx="200" cy="200" r="150" fill="none" stroke="#8fb4ff" stroke-opacity=".18" stroke-dasharray="2 6"/>
-  <circle cx="200" cy="200" r="124" fill="url(#g-body)" stroke="#c9d8f5" stroke-opacity=".55" stroke-width="1.4"/>
-  <circle cx="200" cy="200" r="98" fill="none" stroke="#c9d8f5" stroke-opacity=".25"/>
-  <g fill="#0a1222" stroke="#c9d8f5" stroke-opacity=".35"><circle cx="200" cy="96" r="6"/><circle cx="304" cy="200" r="6"/><circle cx="200" cy="304" r="6"/><circle cx="96" cy="200" r="6"/></g>
-  <circle cx="200" cy="200" r="62" fill="url(#g-lens)"/>
-  <circle cx="200" cy="200" r="62" fill="none" stroke="#bfe6ff" stroke-opacity=".7"/>
-  <ellipse cx="184" cy="180" rx="20" ry="11" fill="#ffffff" fill-opacity=".22" transform="rotate(-30 184 180)"/>
-  <g stroke="#e8edf6" stroke-opacity=".55" stroke-width="1"><line x1="200" y1="20" x2="200" y2="70"/><line x1="200" y1="330" x2="200" y2="380"/><line x1="20" y1="200" x2="70" y2="200"/><line x1="330" y1="200" x2="380" y2="200"/></g>
-  <g clip-path="url(#c-part)"><rect class="beam" x="70" y="40" width="260" height="46" fill="url(#g-beam)"/></g>
-  <circle cx="262" cy="150" r="2.6" fill="#ffb86b"/>
-  <g class="det">
-    <path d="M244 132 h8 M244 132 v8 M280 132 h-8 M280 132 v8 M244 168 h8 M244 168 v-8 M280 168 h-8 M280 168 v-8" stroke="#6fd3ff" stroke-width="2" fill="none"/>
-    <line x1="280" y1="132" x2="300" y2="112" stroke="#6fd3ff" stroke-width="1"/>
-    <rect x="300" y="98" width="92" height="28" rx="4" fill="#0a1222" stroke="#6fd3ff" stroke-opacity=".7"/>
-    <text x="308" y="110" class="t1">DEFECT · 12 µm</text><text x="308" y="121" class="t2">AI CONF 99.6%</text>
-  </g>
-  <g class="dim" stroke="#e8edf6" stroke-opacity=".6" fill="none">
-    <path d="M138 262 L262 262"/><path d="M138 256 v12 M262 256 v12"/><path d="M144 259 l-6 3 l6 3 M256 259 l6 3 l-6 3"/>
-  </g>
-  <text x="200" y="282" text-anchor="middle" class="t3">Ø 8.000 ± 0.003 mm</text>
-</svg>
-    </div>
-    <div class="swipe">SWIPE</div>
-  </section>
 
-  <section class="page" id="p2">
-    <div class="wrap">
-      <div class="eyebrow reveal">Proven at scale</div>
-      <div class="trusted reveal"><small>Trusted by global technology leaders</small><span>Apple</span><span>Meta</span><span>Amazon</span></div>
-      <div class="stats">
-        <div class="stat reveal"><b>98&ndash;99<small>%</small></b><span>OEE on delivered systems</span></div>
-        <div class="stat reveal"><b>&micro;m</b><span>Measurement precision</span></div>
-        <div class="stat reveal"><b>6<small> wks</small></b><span>Lead time, single machine</span></div>
-        <div class="stat reveal"><b>100<small>/wk</small></b><span>Machine build capacity</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="page" id="p3">
-    <div class="wrap">
-      <div class="eyebrow reveal">What we build</div>
-      <h2 class="reveal">Four series.<br><em>One line-ready system.</em></h2>
-      <div class="rail">
-          <article class="card reveal">
-            <span class="no">01</span><svg class="art" viewBox="0 0 160 110" role="img" aria-label="Telecentric camera measuring a machined part" xmlns="http://www.w3.org/2000/svg"><defs>
- <linearGradient id="me-mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6fa"/><stop offset="1" stop-color="#aeb8ca"/></linearGradient>
- <linearGradient id="me-ml" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa6bb"/><stop offset="1" stop-color="#6e7a91"/></linearGradient>
- <linearGradient id="me-mr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6880"/><stop offset="1" stop-color="#46516a"/></linearGradient>
- <linearGradient id="me-cam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3448"/><stop offset=".5" stop-color="#4a556c"/><stop offset="1" stop-color="#1a2236"/></linearGradient>
- <linearGradient id="me-lens" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6880"/><stop offset=".45" stop-color="#d5dbe6"/><stop offset="1" stop-color="#4a556c"/></linearGradient>
-
- <linearGradient id="me-beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6fd3ff" stop-opacity=".55"/><stop offset="1" stop-color="#6fd3ff" stop-opacity=".05"/></linearGradient>
-</defs>
-<ellipse cx="80" cy="104" rx="52" ry="4" fill="#000" opacity=".35"/>
-<path d="M80 50 L36 66 L36 82 L80 98 L124 82 L124 66 Z" fill="none"/>
-<path d="M36 66 L80 80 L80 96 L36 82 Z" fill="url(#me-ml)"/>
-<path d="M80 80 L124 66 L124 82 L80 96 Z" fill="url(#me-mr)"/>
-<path d="M80 52 L124 66 L80 80 L36 66 Z" fill="url(#me-mt)"/>
-<path d="M36 66 L80 80 L124 66" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width=".8"/>
-<ellipse cx="80" cy="66" rx="12" ry="5.6" fill="#2b3448"/>
-<ellipse cx="80" cy="67.2" rx="9" ry="3.8" fill="#11182a"/>
-<path d="M68 66 A12 5.6 0 0 1 92 66" fill="none" stroke="#e6ebf3" stroke-width=".8"/>
-<path d="M71 40 L59 66 L101 66 L89 40 Z" fill="url(#me-beam)"/>
-<g stroke="#6fd3ff" stroke-width="1.1" fill="none"><ellipse cx="80" cy="66" rx="14.5" ry="7"/><path d="M62 66 H98 M80 57 V75" stroke-dasharray="2 2"/></g>
-<g stroke="#e6ebf3" stroke-width=".9" fill="none"><path d="M30 70 L74 84.5"/><path d="M30 66.5 v7 M74 81 v7"/></g>
-<rect x="104" y="30" width="50" height="19" rx="4" fill="#0a1222" stroke="#6fd3ff" stroke-opacity=".8"/>
-<text x="129" y="38" text-anchor="middle" font-size="6.2" fill="#97a3ba" font-family="ui-monospace,Menlo,Consolas,monospace">&#216; 24.000</text>
-<text x="129" y="45.5" text-anchor="middle" font-size="7" font-weight="700" fill="#6fd3ff" font-family="ui-monospace,Menlo,Consolas,monospace">&#177;2 &#181;m</text>
-<path d="M104 44 L92 58" stroke="#6fd3ff" stroke-width=".8"/>
-<rect x="66" y="2" width="28" height="15" rx="2.5" fill="url(#me-cam)"/>
-<rect x="66" y="6" width="28" height="1.6" fill="#3a6fd8"/>
-<rect x="69" y="17" width="22" height="23" rx="1.5" fill="url(#me-lens)"/>
-<g fill="#4a556c"><rect x="69" y="22" width="22" height="1.4"/><rect x="69" y="28" width="22" height="1.4"/><rect x="69" y="34" width="22" height="1.4"/></g>
-<rect x="71" y="39" width="18" height="3" rx="1" fill="#2b3448"/>
-</svg>
-            <h3>Metrology</h3>
-            <p>Dimensions, flatness and position, measured to the micron.</p>
-          </article>
-          <article class="card reveal">
-            <span class="no">02</span><svg class="art" viewBox="0 0 160 110" role="img" aria-label="Camera and ring light inspecting a circuit board" xmlns="http://www.w3.org/2000/svg"><defs>
- <linearGradient id="in-mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6fa"/><stop offset="1" stop-color="#aeb8ca"/></linearGradient>
- <linearGradient id="in-ml" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa6bb"/><stop offset="1" stop-color="#6e7a91"/></linearGradient>
- <linearGradient id="in-mr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6880"/><stop offset="1" stop-color="#46516a"/></linearGradient>
- <linearGradient id="in-cam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3448"/><stop offset=".5" stop-color="#4a556c"/><stop offset="1" stop-color="#1a2236"/></linearGradient>
- <linearGradient id="in-lens" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6880"/><stop offset=".45" stop-color="#d5dbe6"/><stop offset="1" stop-color="#4a556c"/></linearGradient>
-
- <linearGradient id="in-cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9fe2ff" stop-opacity=".55"/><stop offset="1" stop-color="#6fd3ff" stop-opacity=".04"/></linearGradient>
- <linearGradient id="in-ring" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3448"/><stop offset=".5" stop-color="#5d6880"/><stop offset="1" stop-color="#1a2236"/></linearGradient>
- <linearGradient id="in-pcb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a5bc4"/><stop offset="1" stop-color="#173a86"/></linearGradient>
- <radialGradient id="in-spot" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#bff0ff" stop-opacity=".55"/><stop offset="1" stop-color="#6fd3ff" stop-opacity="0"/></radialGradient>
- <filter id="in-glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="1.6" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-</defs>
-<ellipse cx="80" cy="104" rx="52" ry="4" fill="#000" opacity=".35"/>
-<path d="M56 60 L104 60 L128 88 L32 88 Z" fill="url(#in-cone)"/>
-<path d="M80 72 L126 86 L80 100 L34 86 Z" fill="#0f1a33" transform="translate(0 2.5)"/>
-<path d="M80 72 L126 86 L80 100 L34 86 Z" fill="url(#in-pcb)" stroke="#6f93e0" stroke-width=".7"/>
-<ellipse cx="80" cy="86" rx="40" ry="11" fill="url(#in-spot)"/>
-<g fill="#11182a"><path d="M66 82 L76 85 L70 87 L60 84 Z"/><path d="M84 78 L96 81.6 L90 83.6 L78 80 Z"/><path d="M86 88 L94 90.4 L89 92 L81 89.6 Z"/></g>
-<g fill="#e3c27a"><circle cx="54" cy="88" r="1.1"/><circle cx="58" cy="89.2" r="1.1"/><circle cx="62" cy="90.4" r="1.1"/><circle cx="104" cy="88" r="1.1"/><circle cx="100" cy="89.2" r="1.1"/></g>
-<circle cx="99" cy="84" r="1.6" fill="#ffb86b"/>
-<path d="M93 80 h3 M93 80 v3 M105 80 h-3 M105 80 v3 M93 88 h3 M93 88 v-3 M105 88 h-3 M105 88 v-3" stroke="#ffb86b" stroke-width="1.2" fill="none"/>
-<rect x="110" y="66" width="22" height="10" rx="2.5" fill="#0a1222" stroke="#ffb86b" stroke-opacity=".9"/>
-<text x="121" y="73.4" text-anchor="middle" font-size="6.4" font-weight="700" fill="#ffb86b" font-family="ui-monospace,Menlo,Consolas,monospace">NG</text>
-<path d="M105 80 L110 76" stroke="#ffb86b" stroke-width=".8"/>
-<path d="M43 54 v5 A37 8.6 0 0 0 117 59 v-5" fill="#1a2236"/>
-<path fill-rule="evenodd" fill="url(#in-ring)" d="M43 54 A37 8.6 0 1 0 117 54 A37 8.6 0 1 0 43 54 Z M60 54 A20 4.6 0 1 0 100 54 A20 4.6 0 1 0 60 54 Z"/>
-<rect x="66" y="2" width="28" height="15" rx="2.5" fill="url(#in-cam)"/>
-<rect x="66" y="6" width="28" height="1.6" fill="#3a6fd8"/>
-<rect x="70" y="17" width="20" height="35" rx="1.5" fill="url(#in-lens)"/>
-<g fill="#4a556c"><rect x="70" y="24" width="20" height="1.4"/><rect x="70" y="32" width="20" height="1.4"/><rect x="70" y="40" width="20" height="1.4"/></g>
-<ellipse cx="80" cy="52" rx="10" ry="2.4" fill="#0a0f1c" stroke="#8d99b0" stroke-width=".6"/>
-<g fill="#cdf3ff" filter="url(#in-glow)"><circle cx="117.0" cy="54.0" r="1.6"/><circle cx="114.2" cy="57.3" r="1.6"/><circle cx="106.2" cy="60.1" r="1.6"/><circle cx="94.2" cy="61.9" r="1.6"/><circle cx="80.0" cy="62.6" r="1.6"/><circle cx="65.8" cy="61.9" r="1.6"/><circle cx="53.8" cy="60.1" r="1.6"/><circle cx="45.8" cy="57.3" r="1.6"/><circle cx="43.0" cy="54.0" r="1.6"/></g>
-<path d="M120 56 C132 56 138 48 146 40" stroke="#2b3448" stroke-width="2.6" fill="none" stroke-linecap="round"/>
-</svg>
-            <h3>Inspection</h3>
-            <p>AI finds cosmetic and assembly defects that people miss.</p>
-          </article>
-          <article class="card reveal">
-            <span class="no">03</span><svg class="art" viewBox="0 0 160 110" role="img" aria-label="Probe test fixture with waveform display" xmlns="http://www.w3.org/2000/svg"><defs>
- <linearGradient id="ft-mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6fa"/><stop offset="1" stop-color="#aeb8ca"/></linearGradient>
- <linearGradient id="ft-ml" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa6bb"/><stop offset="1" stop-color="#6e7a91"/></linearGradient>
- <linearGradient id="ft-mr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6880"/><stop offset="1" stop-color="#46516a"/></linearGradient>
- <linearGradient id="ft-cam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3448"/><stop offset=".5" stop-color="#4a556c"/><stop offset="1" stop-color="#1a2236"/></linearGradient>
- <linearGradient id="ft-lens" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6880"/><stop offset=".45" stop-color="#d5dbe6"/><stop offset="1" stop-color="#4a556c"/></linearGradient>
-
- <linearGradient id="ft-board" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1f7a5a"/><stop offset="1" stop-color="#0f4a37"/></linearGradient>
- <linearGradient id="ft-scr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1730"/><stop offset="1" stop-color="#070b14"/></linearGradient>
-</defs>
-<ellipse cx="72" cy="104" rx="56" ry="4" fill="#000" opacity=".35"/>
-<path d="M14 84 L62 70 L118 84 L70 98 Z" fill="url(#ft-mt)"/>
-<path d="M14 84 L70 98 L70 104 L14 90 Z" fill="url(#ft-ml)"/>
-<path d="M70 98 L118 84 L118 90 L70 104 Z" fill="url(#ft-mr)"/>
-<path d="M36 82 L64 74 L96 82 L68 90 Z" fill="url(#ft-board)" stroke="#3fb48a" stroke-width=".6"/>
-<g fill="#e3c27a"><circle cx="52" cy="81" r="1.3"/><circle cx="60" cy="79" r="1.3"/><circle cx="68" cy="81.2" r="1.3"/><circle cx="76" cy="83.4" r="1.3"/></g>
-<path d="M60 82 L70 79.4 L78 81.6 L68 84.2 Z" fill="#11182a"/>
-<g stroke="#e3c27a" stroke-width="1.3"><path d="M52 50 V79.5"/><path d="M60 48 V77.5"/><path d="M68 50 V79.7"/><path d="M76 52 V81.9"/></g>
-<path d="M38 46 L64 38 L94 46 L68 54 Z" fill="url(#ft-mt)"/>
-<path d="M38 46 L68 54 L68 58 L38 50 Z" fill="url(#ft-ml)"/>
-<path d="M68 54 L94 46 L94 50 L68 58 Z" fill="url(#ft-mr)"/>
-<rect x="60" y="14" width="12" height="28" rx="2" fill="url(#ft-lens)"/>
-<rect x="56" y="10" width="20" height="8" rx="2" fill="url(#ft-cam)"/>
-<g stroke="#8d99b0" stroke-width="2"><path d="M30 86 V28 M106 86 V28"/></g>
-<path d="M28 26 H108" stroke="#5d6880" stroke-width="4" stroke-linecap="round"/>
-<rect x="110" y="30" width="44" height="34" rx="4" fill="url(#ft-scr)" stroke="#4a5875"/>
-<path d="M114 50 L119 50 L121 40 L125 58 L129 36 L133 54 L136 47 L150 47" stroke="#6fd3ff" stroke-width="1.4" fill="none" stroke-linejoin="round"/>
-<rect x="114" y="34" width="16" height="6" rx="1.5" fill="#1d8f5f"/>
-<text x="122" y="38.8" text-anchor="middle" font-size="4.6" font-weight="700" fill="#fff" font-family="ui-monospace,Menlo,Consolas,monospace">PASS</text>
-<rect x="128" y="64" width="8" height="10" fill="#2b3448"/><rect x="120" y="73" width="24" height="3" rx="1.5" fill="#2b3448"/>
-</svg>
-            <h3>Function Test</h3>
-            <p>Electrical, optical and performance tests at line speed.</p>
-          </article>
-          <article class="card reveal">
-            <span class="no">04</span><svg class="art" viewBox="0 0 160 110" role="img" aria-label="Robot arm picking parts from a conveyor" xmlns="http://www.w3.org/2000/svg"><defs>
- <linearGradient id="au-mt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f6fa"/><stop offset="1" stop-color="#aeb8ca"/></linearGradient>
- <linearGradient id="au-ml" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9aa6bb"/><stop offset="1" stop-color="#6e7a91"/></linearGradient>
- <linearGradient id="au-mr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6880"/><stop offset="1" stop-color="#46516a"/></linearGradient>
- <linearGradient id="au-cam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3448"/><stop offset=".5" stop-color="#4a556c"/><stop offset="1" stop-color="#1a2236"/></linearGradient>
- <linearGradient id="au-lens" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d6880"/><stop offset=".45" stop-color="#d5dbe6"/><stop offset="1" stop-color="#4a556c"/></linearGradient>
-
- <linearGradient id="au-arm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#e3e8f1"/><stop offset="1" stop-color="#b9c3d4"/></linearGradient>
- <linearGradient id="au-belt" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b3448"/><stop offset="1" stop-color="#151c2c"/></linearGradient>
- <linearGradient id="au-accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f86ec"/><stop offset="1" stop-color="#3059a2"/></linearGradient>
-</defs>
-<ellipse cx="84" cy="104" rx="64" ry="4" fill="#000" opacity=".35"/>
-<path d="M50 92 L150 62 L156 66 L56 96 Z" fill="url(#au-belt)"/>
-<path d="M56 96 L156 66 L156 70 L56 100 Z" fill="#4a556c"/>
-<path d="M50 92 L56 96 L56 100 L50 96 Z" fill="#5d6880"/>
-<g stroke="#4a556c" stroke-width=".6"><path d="M70 86 L76 90"/><path d="M90 80 L96 84"/><path d="M110 74 L116 78"/><path d="M130 68 L136 72"/></g>
-<g transform="translate(70 80)"><path d="M0 -4 L8 -6.4 L16 -4 L8 -1.6 Z" fill="#dfe6f2"/><path d="M0 -4 L8 -1.6 L8 4 L0 1.6 Z" fill="#9fb3d8"/><path d="M8 -1.6 L16 -4 L16 1.6 L8 4 Z" fill="#6f8bc4"/></g><g transform="translate(96 73)"><path d="M0 -4 L8 -6.4 L16 -4 L8 -1.6 Z" fill="#dfe6f2"/><path d="M0 -4 L8 -1.6 L8 4 L0 1.6 Z" fill="#9fb3d8"/><path d="M8 -1.6 L16 -4 L16 1.6 L8 4 Z" fill="#6f8bc4"/></g><g transform="translate(122 66)"><path d="M0 -4 L8 -6.4 L16 -4 L8 -1.6 Z" fill="#dfe6f2"/><path d="M0 -4 L8 -1.6 L8 4 L0 1.6 Z" fill="#9fb3d8"/><path d="M8 -1.6 L16 -4 L16 1.6 L8 4 Z" fill="#6f8bc4"/></g>
-<ellipse cx="34" cy="94" rx="18" ry="6" fill="url(#au-mr)"/>
-<path d="M16 94 V88 A18 6 0 0 0 52 88 V94" fill="url(#au-ml)"/>
-<ellipse cx="34" cy="88" rx="18" ry="6" fill="url(#au-mt)"/>
-<path d="M24 86 V74 A10 4 0 0 0 44 74 V86 Z" fill="url(#au-arm)"/>
-<ellipse cx="34" cy="74" rx="10" ry="4" fill="#eef2f8"/>
-<rect x="28" y="70" width="12" height="4" rx="2" fill="url(#au-accent)"/>
-<circle cx="34" cy="64" r="8" fill="#2b3448"/><circle cx="34" cy="64" r="4" fill="url(#au-accent)"/>
-<path d="M28 60 L58 24 L68 30 L40 68 Z" fill="url(#au-arm)" stroke="#b3bdcf" stroke-width=".6"/>
-<circle cx="63" cy="27" r="7" fill="#2b3448"/><circle cx="63" cy="27" r="3.4" fill="url(#au-accent)"/>
-<path d="M60 22 L100 30 L98 38 L60 32 Z" fill="url(#au-arm)" stroke="#b3bdcf" stroke-width=".6"/>
-<circle cx="101" cy="34" r="5" fill="#2b3448"/>
-<rect x="98" y="38" width="7" height="12" rx="1.5" fill="url(#au-lens)"/>
-<path d="M95 50 H108 L108 54 H95 Z" fill="#4a556c"/>
-<path d="M96 54 V60 M107 54 V60" stroke="#8d99b0" stroke-width="2" stroke-linecap="round"/>
-<path d="M101 60 L101 66" stroke="#6fd3ff" stroke-width="1" stroke-dasharray="1.5 1.5"/>
-<circle cx="34" cy="88" r="1.6" fill="#1d8f5f"/>
-</svg>
-            <h3>Integrated Automation</h3>
-            <p>Assembly, dispensing, fastening and test, in one connected line.</p>
-          </article>
-      </div>
-      <div class="hint">SWIPE &rarr;</div>
-    </div>
-  </section>
-
-  <section class="page" id="p4">
-    <div class="grid-bg"></div>
-    <div class="wrap split">
-      <div>
-        <div class="eyebrow reveal">Designed in-house</div>
-        <h2 class="reveal">Optics, AI and motion,<br><em>built as one.</em></h2>
-        <div class="tags">
-          <div class="tag reveal"><b>01</b><div><span>In-house imaging</span><small>2D, 3D and multi-spectral optics</small></div></div>
-          <div class="tag reveal"><b>02</b><div><span>Industrial AI</span><small>Vision models trained on production data</small></div></div>
-          <div class="tag reveal"><b>03</b><div><span>Modular automation</span><small>Standard modules, connected to your MES</small></div></div>
+      <div class="proof-strip" aria-label="Production performance benchmarks">
+        <div class="proof-item">
+          <span class="proof-value">98&ndash;99%</span>
+          <span class="proof-label">Sustained OEE across delivered mass-production lines</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-value">&plusmn;2.0 &micro;m</span>
+          <span class="proof-label">Optical alignment and metrology repeatability (3&sigma;)</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-value">6 Weeks</span>
+          <span class="proof-label">Standard build lead time for single-station systems</span>
+        </div>
+        <div class="proof-item">
+          <span class="proof-value">100 Units/wk</span>
+          <span class="proof-label">Global equipment integration and factory build capacity</span>
         </div>
       </div>
-      <div class="machine reveal"><img src="assets/machine.webp" alt="Rongcheer automated optical inspection machine" width="820" height="660" loading="lazy" decoding="async"><div class="hud"><i></i></div></div>
     </div>
   </section>
 
-  <section class="page" id="p5">
-    <div class="wrap">
-      <div class="eyebrow reveal">Industries</div>
-      <h2 class="reveal">Where our machines run.</h2>
-      <ul class="inds">
-          <li class="reveal"><svg class="ill" viewBox="0 0 120 100" role="img" aria-label="Smartphone, smartwatch and earbuds case" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="94" rx="40" ry="4" fill="#0e1628" opacity=".12"/>
-<defs>
- <linearGradient id="ce-body" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2b3448"/><stop offset=".5" stop-color="#11182a"/><stop offset="1" stop-color="#232c40"/></linearGradient>
- <linearGradient id="ce-scr" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6fd3ff"/><stop offset=".45" stop-color="#3a6fd8"/><stop offset="1" stop-color="#16285a"/></linearGradient>
- <linearGradient id="ce-case" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d5dbe6"/></linearGradient>
- <linearGradient id="ce-glare" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
-</defs>
-<rect x="74" y="15" width="2" height="9" rx="1" fill="#4a556c"/>
-<rect x="38" y="6" width="38" height="82" rx="9" fill="url(#ce-body)"/>
-<rect x="38.6" y="6.6" width="36.8" height="80.8" rx="8.6" fill="none" stroke="#5d6a84" stroke-width="1"/>
-<rect x="41" y="9" width="32" height="76" rx="6.5" fill="url(#ce-scr)"/>
-<path d="M41 40 L73 18 L73 9 L49 9 Q41 9 41 16 Z" fill="url(#ce-glare)"/>
-<rect x="52" y="12" width="10" height="3.4" rx="1.7" fill="#0b1020"/>
-<g fill="#fff" opacity=".85"><rect x="45" y="56" width="11" height="11" rx="3"/><rect x="58" y="56" width="11" height="11" rx="3" opacity=".6"/><rect x="45" y="69" width="11" height="11" rx="3" opacity=".6"/><rect x="58" y="69" width="11" height="11" rx="3"/></g>
-<rect x="12" y="36" width="8" height="10" rx="2" fill="#2b3448"/><rect x="12" y="74" width="8" height="10" rx="2" fill="#2b3448"/>
-<rect x="5" y="44" width="22" height="32" rx="7" fill="url(#ce-body)"/>
-<rect x="8" y="47" width="16" height="26" rx="5" fill="#0b1020"/>
-<circle cx="16" cy="60" r="7" fill="none" stroke="#6fd3ff" stroke-width="2.2" stroke-dasharray="30 14" stroke-linecap="round"/>
-<rect x="27" y="56" width="2" height="6" rx="1" fill="#4a556c"/>
-<rect x="84" y="60" width="30" height="26" rx="11" fill="url(#ce-case)" stroke="#c3cad8"/>
-<path d="M84.5 70 H113.5" stroke="#b8c0cf" stroke-width="1"/>
-<circle cx="99" cy="76" r="1.4" fill="#3a6fd8"/>
-</svg><span>Consumer electronics</span></li>
-          <li class="reveal"><svg class="ill" viewBox="0 0 120 100" role="img" aria-label="Mixed-reality headset" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="94" rx="44" ry="4" fill="#0e1628" opacity=".12"/>
-<defs>
- <linearGradient id="vr-visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#34415e"/><stop offset=".55" stop-color="#121a2c"/><stop offset="1" stop-color="#0a0f1c"/></linearGradient>
- <linearGradient id="vr-shell" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f6fa"/><stop offset="1" stop-color="#c9d1df"/></linearGradient>
- <linearGradient id="vr-glare" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
- <linearGradient id="vr-led" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6fd3ff" stop-opacity="0"/><stop offset=".5" stop-color="#6fd3ff"/><stop offset="1" stop-color="#6fd3ff" stop-opacity="0"/></linearGradient>
-</defs>
-<path d="M10 52 Q4 30 30 24 L36 30 Q16 34 18 52 Z" fill="#3b465e"/>
-<path d="M110 52 Q116 30 90 24 L84 30 Q104 34 102 52 Z" fill="#2b3448"/>
-<path d="M38 22 Q60 12 82 22 L80 27 Q60 19 40 27 Z" fill="#4a556c"/>
-<rect x="12" y="30" width="96" height="46" rx="20" fill="url(#vr-shell)"/>
-<rect x="16" y="33" width="88" height="39" rx="17" fill="url(#vr-visor)"/>
-<path d="M20 52 Q22 36 40 35 L70 35 Q40 40 30 66 Q22 64 20 52 Z" fill="url(#vr-glare)"/>
-<rect x="30" y="64" width="60" height="2.2" rx="1.1" fill="url(#vr-led)"/>
-<g fill="#0a0f1c" stroke="#4a5875" stroke-width="1"><circle cx="26" cy="42" r="3"/><circle cx="94" cy="42" r="3"/><circle cx="26" cy="62" r="2.4"/><circle cx="94" cy="62" r="2.4"/></g>
-<circle cx="26" cy="42" r="1" fill="#6fd3ff"/><circle cx="94" cy="42" r="1" fill="#6fd3ff"/>
-<path d="M50 76 Q60 82 70 76" fill="none" stroke="#9aa5ba" stroke-width="2"/>
-</svg><span>AR / VR</span></li>
-          <li class="reveal"><svg class="ill" viewBox="0 0 120 100" role="img" aria-label="EV battery module" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="94" rx="44" ry="4" fill="#0e1628" opacity=".12"/>
-<defs>
- <linearGradient id="bt-l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#4f86ec"/><stop offset="1" stop-color="#3059a2"/></linearGradient>
- <linearGradient id="bt-r" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22437f"/><stop offset="1" stop-color="#18305c"/></linearGradient>
- <linearGradient id="bt-top" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f3f6fb"/><stop offset="1" stop-color="#cfd8e8"/></linearGradient>
- <radialGradient id="bt-cell" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#aab5c9"/></radialGradient>
-</defs>
-<path d="M14 39 L60 62 L60 90 L14 67 Z" fill="url(#bt-l)"/>
-<path d="M60 62 L106 39 L106 67 L60 90 Z" fill="url(#bt-r)"/>
-<path d="M60 16 L106 39 L60 62 L14 39 Z" fill="url(#bt-top)" stroke="#b7c2d6" stroke-width=".8"/>
-<path d="M14 39 L60 62 L106 39" fill="none" stroke="#ffffff" stroke-opacity=".7" stroke-width="1"/>
-<ellipse cx="58.1" cy="22.7" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="58.1" cy="22.3" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="42.8" cy="30.4" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="42.8" cy="30.0" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="27.4" cy="38.0" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="27.4" cy="37.6" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="69.6" cy="28.5" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="69.6" cy="28.1" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="54.2" cy="36.1" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="54.2" cy="35.7" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="38.9" cy="43.8" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="38.9" cy="43.4" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="81.1" cy="34.2" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="81.1" cy="33.8" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="65.8" cy="41.9" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="65.8" cy="41.5" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="50.4" cy="49.5" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="50.4" cy="49.1" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="92.6" cy="40.0" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="92.6" cy="39.6" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="77.2" cy="47.6" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="77.2" cy="47.2" rx="2.4" ry="1.3" fill="#ffffff"/><ellipse cx="61.9" cy="55.3" rx="6.2" ry="3.3" fill="url(#bt-cell)" stroke="#8d99b0" stroke-width=".6"/><ellipse cx="61.9" cy="54.9" rx="2.4" ry="1.3" fill="#ffffff"/>
-<path d="M38 60 L31 72 H37 L33 82 L44 68 H38 L42 60 Z" fill="#ffffff" opacity=".95"/>
-<g stroke="#6fd3ff" stroke-width="1.2" opacity=".8"><path d="M66 72 L98 56"/><path d="M66 77 L98 61" opacity=".5"/></g>
-</svg><span>EV battery</span></li>
-          <li class="reveal"><svg class="ill" viewBox="0 0 120 100" role="img" aria-label="Humanoid robot" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="94" rx="26" ry="4" fill="#0e1628" opacity=".12"/>
-<defs>
- <linearGradient id="rb-shell" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#e3e8f1"/><stop offset="1" stop-color="#b9c3d4"/></linearGradient>
- <linearGradient id="rb-dark" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b465e"/><stop offset="1" stop-color="#1a2236"/></linearGradient>
- <linearGradient id="rb-visor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a47"/><stop offset="1" stop-color="#070b14"/></linearGradient>
-</defs>
-<rect x="49" y="66" width="22" height="9" rx="3" fill="url(#rb-dark)"/>
-<rect x="49" y="74" width="9" height="12" rx="3.5" fill="url(#rb-shell)" stroke="#b3bdcf" stroke-width=".6"/>
-<rect x="62" y="74" width="9" height="12" rx="3.5" fill="url(#rb-shell)" stroke="#b3bdcf" stroke-width=".6"/>
-<circle cx="53.5" cy="86.5" r="2.6" fill="#2b3448"/><circle cx="66.5" cy="86.5" r="2.6" fill="#2b3448"/>
-<rect x="50" y="87" width="7" height="5" rx="2" fill="url(#rb-shell)"/><rect x="63" y="87" width="7" height="5" rx="2" fill="url(#rb-shell)"/>
-<rect x="48" y="91" width="11" height="3.4" rx="1.7" fill="#2b3448"/><rect x="61" y="91" width="11" height="3.4" rx="1.7" fill="#2b3448"/>
-<rect x="56.5" y="27" width="7" height="6" rx="2" fill="url(#rb-dark)"/>
-<path d="M42 35 Q60 30 78 35 L75 56 Q60 62 45 56 Z" fill="url(#rb-shell)" stroke="#b3bdcf" stroke-width=".7"/>
-<path d="M48 40 Q60 37 72 40 L70.5 50 Q60 53 49.5 50 Z" fill="none" stroke="#c4ccda" stroke-width=".8"/>
-<rect x="56" y="42" width="8" height="3" rx="1.5" fill="#6fd3ff"/>
-<path d="M46 56 Q60 61 74 56 L72 66 H48 Z" fill="url(#rb-dark)"/>
-<circle cx="40" cy="38" r="5" fill="url(#rb-dark)"/><circle cx="80" cy="38" r="5" fill="url(#rb-dark)"/>
-<rect x="34" y="41" width="8" height="15" rx="4" fill="url(#rb-shell)" stroke="#b3bdcf" stroke-width=".6" transform="rotate(8 38 48)"/>
-<rect x="78" y="41" width="8" height="15" rx="4" fill="url(#rb-shell)" stroke="#b3bdcf" stroke-width=".6" transform="rotate(-8 82 48)"/>
-<circle cx="35.6" cy="57" r="2.6" fill="#2b3448"/><circle cx="84.4" cy="57" r="2.6" fill="#2b3448"/>
-<rect x="31" y="58" width="7.5" height="12" rx="3.5" fill="url(#rb-shell)" stroke="#b3bdcf" stroke-width=".6" transform="rotate(4 35 64)"/>
-<rect x="81.5" y="58" width="7.5" height="12" rx="3.5" fill="url(#rb-shell)" stroke="#b3bdcf" stroke-width=".6" transform="rotate(-4 85 64)"/>
-<path d="M31.5 70 q2 5 6 1 M82.5 70 q2 5 6 0" fill="#2b3448" stroke="#2b3448" stroke-width="2.4" stroke-linecap="round"/>
-<rect x="47" y="5" width="26" height="23" rx="10" fill="url(#rb-shell)" stroke="#b3bdcf" stroke-width=".7"/>
-<rect x="50" y="11" width="20" height="10" rx="5" fill="url(#rb-visor)"/>
-<rect x="53" y="15" width="5" height="2.2" rx="1.1" fill="#6fd3ff"/><rect x="62" y="15" width="5" height="2.2" rx="1.1" fill="#6fd3ff"/>
-<path d="M51 12.5 Q55 11 60 11" stroke="#fff" stroke-opacity=".35" stroke-width="1" fill="none"/>
-</svg><span>Robotics</span></li>
-          <li class="reveal"><svg class="ill" viewBox="0 0 120 100" role="img" aria-label="Silicon wafer and chip" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="94" rx="40" ry="4" fill="#0e1628" opacity=".12"/>
-<defs>
- <linearGradient id="sc-w" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9c9ff"/><stop offset=".3" stop-color="#8d7ff0"/><stop offset=".55" stop-color="#4f86ec"/><stop offset=".8" stop-color="#6fd3ff"/><stop offset="1" stop-color="#2b4fa8"/></linearGradient>
- <radialGradient id="sc-sheen" cx=".35" cy=".3" r=".55"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
- <clipPath id="sc-clip"><path d="M48 88 A40 40 0 1 1 72 88 Z"/></clipPath>
- <linearGradient id="sc-chip" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b465e"/><stop offset="1" stop-color="#121a2c"/></linearGradient>
-</defs>
-<path d="M48 88 A40 40 0 1 1 72 88 Z" fill="url(#sc-w)"/>
-<g clip-path="url(#sc-clip)" stroke="#ffffff" stroke-opacity=".38" stroke-width=".7" fill="none"><path d="M20 6 V92"/><path d="M28 6 V92"/><path d="M36 6 V92"/><path d="M44 6 V92"/><path d="M52 6 V92"/><path d="M60 6 V92"/><path d="M68 6 V92"/><path d="M76 6 V92"/><path d="M84 6 V92"/><path d="M92 6 V92"/><path d="M100 6 V92"/><path d="M14 12 H106"/><path d="M14 20 H106"/><path d="M14 28 H106"/><path d="M14 36 H106"/><path d="M14 44 H106"/><path d="M14 52 H106"/><path d="M14 60 H106"/><path d="M14 68 H106"/><path d="M14 76 H106"/><path d="M14 84 H106"/></g>
-<path d="M48 88 A40 40 0 1 1 72 88 Z" fill="url(#sc-sheen)"/>
-<path d="M48 88 A40 40 0 1 1 72 88 Z" fill="none" stroke="#e6ecff" stroke-width="1.2"/>
-<g transform="translate(80 62)">
- <g fill="#d9b25a"><rect x="-3" y="4" width="3" height="2"/><rect x="-3" y="9" width="3" height="2"/><rect x="-3" y="14" width="3" height="2"/><rect x="-3" y="19" width="3" height="2"/>
- <rect x="26" y="4" width="3" height="2"/><rect x="26" y="9" width="3" height="2"/><rect x="26" y="14" width="3" height="2"/><rect x="26" y="19" width="3" height="2"/>
- <rect x="4" y="-3" width="2" height="3"/><rect x="9" y="-3" width="2" height="3"/><rect x="14" y="-3" width="2" height="3"/><rect x="19" y="-3" width="2" height="3"/>
- <rect x="4" y="26" width="2" height="3"/><rect x="9" y="26" width="2" height="3"/><rect x="14" y="26" width="2" height="3"/><rect x="19" y="26" width="2" height="3"/></g>
- <rect x="0" y="0" width="26" height="26" rx="3" fill="url(#sc-chip)" stroke="#5d6a84"/>
- <rect x="7" y="7" width="12" height="12" rx="1.5" fill="none" stroke="#6fd3ff" stroke-width="1.2"/>
- <circle cx="4" cy="4" r="1.2" fill="#9aa5ba"/>
-</g>
-</svg><span>Semiconductor</span></li>
-          <li class="reveal"><svg class="ill" viewBox="0 0 120 100" role="img" aria-label="Solar panel" xmlns="http://www.w3.org/2000/svg"><ellipse cx="60" cy="94" rx="46" ry="4" fill="#0e1628" opacity=".12"/>
-<defs>
- <radialGradient id="so-sun" cx=".4" cy=".4" r=".6"><stop offset="0" stop-color="#fff3c4"/><stop offset=".6" stop-color="#ffc24a"/><stop offset="1" stop-color="#ff9d2e"/></radialGradient>
- <linearGradient id="so-p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f86ec"/><stop offset=".55" stop-color="#22437f"/><stop offset="1" stop-color="#132a57"/></linearGradient>
- <linearGradient id="so-glare" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/></linearGradient>
-</defs>
-<g stroke="#ffb340" stroke-width="2" stroke-linecap="round"><path d="M112.0 18.0 L117.0 18.0"/><path d="M107.6 28.6 L111.1 32.1"/><path d="M97.0 33.0 L97.0 38.0"/><path d="M86.4 28.6 L82.9 32.1"/><path d="M82.0 18.0 L77.0 18.0"/><path d="M86.4 7.4 L82.9 3.9"/><path d="M97.0 3.0 L97.0 -2.0"/><path d="M107.6 7.4 L111.1 3.9"/></g>
-<circle cx="97" cy="18" r="10" fill="url(#so-sun)"/>
-<path d="M44 82 L42 93 M88 70 L90 92" stroke="#8d99b0" stroke-width="3" stroke-linecap="round"/>
-<path d="M12 52 L82 34 L108 66 L30 88 Z" fill="#c9d1df" transform="translate(0 2.5)"/>
-<path d="M12 52 L82 34 L108 66 L30 88 Z" fill="url(#so-p)" stroke="#dfe6f2" stroke-width="1.6" stroke-linejoin="round"/>
-<g stroke="#cfe0ff" stroke-opacity=".55" stroke-width=".8" fill="none"><path d="M23.7 49.0 L43.0 84.3"/><path d="M35.3 46.0 L56.0 80.7"/><path d="M47.0 43.0 L69.0 77.0"/><path d="M58.7 40.0 L82.0 73.3"/><path d="M70.3 37.0 L95.0 69.7"/><path d="M16.5 61.0 L88.5 42.0"/><path d="M21.0 70.0 L95.0 50.0"/><path d="M25.5 79.0 L101.5 58.0"/></g>
-<path d="M12 52 L82 34 L90 44 L22 64 Z" fill="url(#so-glare)"/>
-</svg><span>Solar</span></li>
-      </ul>
+  <!-- Scenario 01: Smart Glasses & AR/VR Assembly -->
+  <section id="smart-glasses" class="brochure-band brochure-band--paper" aria-labelledby="heading-glasses">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-kicker">
+          <span class="chapter-num">01.</span>
+          <span>Smart Glasses &amp; AR/VR Assembly</span>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span>Automated Dispensing</span>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span>Optical Alignment</span>
+        </div>
+        <h2 id="heading-glasses" class="chapter-title">Micron-level dispensing and optical module assembly for wearable eyewear.</h2>
+        <p class="chapter-summary">Proven across multi-million-unit ramps for tier-1 smart eyewear brands, our cleanroom stations combine non-contact micro-dispensing with 6-DOF optical alignment to maintain sub-micron bond stability on lightweight wearable frames.</p>
+      </div>
+
+      <div class="spread">
+        <figure class="figure-block spread-media">
+          <div class="media-frame media-frame--4-3">
+            <img
+              src="assets/smart-glasses-dispensing.jpg"
+              alt="Precision piezo micro-jet dispensing valve and coaxial machine vision lens aligned over a smart glasses frame fixture"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              decoding="async"
+              onerror="this.parentElement.classList.add('is-fallback')">
+            <div class="media-fallback">
+              <strong>Smart Glasses Automated Dispensing Cell</strong>
+              <span>Non-contact jet valve and coaxial optical alignment gantry</span>
+            </div>
+          </div>
+          <figcaption class="figure-caption">Fig. 01 &mdash; Piezo micro-jet dispensing valve paired with coaxial machine vision alignment over a smart glasses frame tooling fixture.</figcaption>
+        </figure>
+
+        <div class="spread-details">
+          <ul class="capability-list">
+            <li>
+              <h3>High-Precision Automated Dispensing</h3>
+              <p>Non-contact piezo jetting and volumetric micro-dispensing for optical-grade UV adhesives, moisture seals, and narrow frame channels. Closed-loop gravimetric calibration and inline laser height tracking compensate for part-to-part warpage.</p>
+            </li>
+            <li>
+              <h3>Micron-Level Optical Module Alignment</h3>
+              <p>Active and passive 6-DOF alignment for waveguide combiners, micro-display projectors, and precision lens barrels. Coaxial machine vision locks fiducial geometry prior to UV tack-curing.</p>
+            </li>
+            <li>
+              <h3>Cleanroom-Ready Compact Footprints</h3>
+              <p>Low-particulate stainless and anodized enclosures engineered for ISO Class 6 and 7 assembly environments, integrating seamless tray handling and inline pre/post-cure bond verification.</p>
+            </li>
+          </ul>
+
+          <div class="spec-panel">
+            <div class="spec-panel-title">Mass-Production Process Specifications</div>
+            <div class="spec-grid">
+              <div class="spec-cell">
+                <span class="spec-key">Dispensing Repeatability</span>
+                <span class="spec-val">&plusmn;1.5% by weight</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Optical Alignment Accuracy</span>
+                <span class="spec-val">&plusmn;2.0 &micro;m (3&sigma;)</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Minimum Bead Width</span>
+                <span class="spec-val">0.15 mm</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Cleanroom Standard</span>
+                <span class="spec-val">ISO Class 6 / 7</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section class="page" id="p6">
-    <div class="grid-bg"></div>
-    <div class="wrap">
-      <div class="eyebrow reveal">US team</div>
-      <h2 class="reveal">From first sample<br><em>to full production.</em></h2>
-      <div class="flow reveal">
-        <div><b>Sample</b>Test your parts</div>
-        <div><b>Pilot</b>Build &amp; tune</div>
-        <div><b>Install</b>Ramp on site</div>
-        <div><b>Service</b>Local support</div>
+  <!-- Scenario 02: Smartphone Component AOI -->
+  <section id="smartphone-aoi" class="brochure-band brochure-band--white" aria-labelledby="heading-aoi">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-kicker">
+          <span class="chapter-num">02.</span>
+          <span>Smartphone Component AOI</span>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span>Machine Vision</span>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span>Optical Inspection Algorithms</span>
+        </div>
+        <h2 id="heading-aoi" class="chapter-title">High-speed optical quality inspection for structural frames, cover glass, and camera modules.</h2>
+        <p class="chapter-summary">Deployed at scale for leading global smartphone manufacturers, our Automated Optical Inspection (AOI) systems execute full-surface cosmetic defect screening and micron-grade 2D/3D dimensional verification at production takt speed.</p>
       </div>
-      <div class="sites">
-        <div class="site reveal"><b>California</b><span>Sales &amp; engineering</span></div>
-        <div class="site reveal"><b>Arizona</b><span>Sales</span></div>
-        <div class="site reveal"><b>Michigan</b><span>Field service</span></div>
+
+      <div class="spread spread--reversed">
+        <figure class="figure-block spread-media">
+          <div class="media-frame media-frame--4-3">
+            <img
+              src="assets/smartphone-aoi.jpg"
+              alt="Multi-camera Automated Optical Inspection station with telecentric lenses inspecting CNC smartphone enclosures and camera modules"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              decoding="async"
+              onerror="this.parentElement.classList.add('is-fallback')">
+            <div class="media-fallback">
+              <strong>Smartphone Component AOI Station</strong>
+              <span>Multi-angle industrial machine vision and telecentric metrology</span>
+            </div>
+          </div>
+          <figcaption class="figure-caption">Fig. 02 &mdash; Multi-camera AOI station with coaxial dome and angled LED bars inspecting CNC-machined smartphone housings and camera modules.</figcaption>
+        </figure>
+
+        <div class="spread-details">
+          <ul class="capability-list">
+            <li>
+              <h3>Multi-Spectral Cosmetic Defect Screening</h3>
+              <p>Custom optical engineering combines coaxial, dark-field, low-angle bar, and structured dome lighting to reveal micro-scratches, dents, anodizing streaks, adhesive overflow, and edge chipping across anodized aluminum, titanium, and glass.</p>
+            </li>
+            <li>
+              <h3>Deterministic Optical Inspection Algorithms</h3>
+              <p>In-house machine vision pipelines and sub-pixel measurement routines separate genuine structural defects from harmless surface grain, sustaining ultra-low false-call rates without sacrificing escape protection.</p>
+            </li>
+            <li>
+              <h3>2D/3D Dimensional Metrology &amp; MES Binning</h3>
+              <p>Telecentric lenses and laser confocal sensors verify flatness, step height, camera aperture concentricity, and datum tolerances inline—automatically routing OK/NG trays with full unit-level MES serialization.</p>
+            </li>
+          </ul>
+
+          <div class="spec-panel">
+            <div class="spec-panel-title">Mass-Production Inspection Specifications</div>
+            <div class="spec-grid">
+              <div class="spec-cell">
+                <span class="spec-key">Detectable Defect Size</span>
+                <span class="spec-val">&ge; 10 &micro;m surface</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Metrology Repeatability</span>
+                <span class="spec-val">&plusmn;1.5 &micro;m (GR&amp;R &lt; 10%)</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Inline Takt Time</span>
+                <span class="spec-val">1.2 &ndash; 2.5 s / unit</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Production False-Call Rate</span>
+                <span class="spec-val">&lt; 0.5% validated</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
-      <p class="global reveal">Plus support teams in Vietnam, Hong Kong and India.</p>
     </div>
   </section>
 
-  <section class="page" id="p7">
-    <div class="wrap">
-      <div class="eyebrow reveal">Contact</div>
-      <h2 class="reveal">Bring us your<br>toughest part.</h2>
-      <p class="lead reveal">We&rsquo;ll show you how AI inspection handles it, on your own samples.</p>
-      <div class="contact-btns reveal">
-        <a class="btn btn-white" href="mailto:Sales@rongcheerusa.com?subject=Inquiry%20from%20rongcheerusa.com">Email our sales team <span>&rarr;</span></a>
-        <a class="btn btn-line" href="mailto:Recruit@rongcheerusa.com?subject=Careers">Careers <span>&rarr;</span></a>
+  <!-- Scenario 03: Automated Screwdriving & Precision Fastening -->
+  <section id="fastening" class="brochure-band brochure-band--paper" aria-labelledby="heading-fastening">
+    <div class="container">
+      <div class="chapter-header">
+        <div class="chapter-kicker">
+          <span class="chapter-num">03.</span>
+          <span>Automated Screwdriving &amp; Fastening</span>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span>Servo Torque Control</span>
+          <span class="meta-sep" aria-hidden="true">&middot;</span>
+          <span>Line Integration</span>
+        </div>
+        <h2 id="heading-fastening" class="chapter-title">Multi-axis automated screwdriving and closed-loop precision fastening lines.</h2>
+        <p class="chapter-summary">Engineered for high-volume consumer electronics OEMs assembling compact internal modules, EMI shields, and rigid device enclosures—pairing multi-spindle servo screwdrivers with complete torque-angle traceability and inline automation.</p>
+      </div>
+
+      <div class="spread">
+        <figure class="figure-block spread-media">
+          <div class="media-frame media-frame--4-3">
+            <img
+              src="assets/automated-screwdriving.jpg"
+              alt="Dual-spindle servo automated screwdriving gantry with vacuum micro-fastener feeders fastening consumer electronics housings on an inline conveyor"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+              decoding="async"
+              onerror="this.parentElement.classList.add('is-fallback')">
+            <div class="media-fallback">
+              <strong>Multi-Axis Automated Screwdriving Cell</strong>
+              <span>Servo torque control spindles and vacuum micro-fastener feeding</span>
+            </div>
+          </div>
+          <figcaption class="figure-caption">Fig. 03 &mdash; Dual-spindle servo screwdriving gantry with automated vacuum fastener delivery integrated over an inline pallet conveyor.</figcaption>
+        </figure>
+
+        <div class="spread-details">
+          <ul class="capability-list">
+            <li>
+              <h3>Multi-Axis Micro-Fastener Delivery</h3>
+              <p>Dual- and quad-spindle Cartesian gantries and articulated robotic cells drive M0.8 to M3.0 micro-fasteners via vacuum pick or blow-feed modules, guided by inline machine vision hole-offset compensation.</p>
+            </li>
+            <li>
+              <h3>Closed-Loop Servo Torque &amp; Angle Control</h3>
+              <p>Real-time torque-versus-angle signature verification catches cross-threading, stripped bosses, floating heads, and missing screws instantaneously—preventing latent field failures in high-density assemblies.</p>
+            </li>
+            <li>
+              <h3>Turnkey Assembly Line Integration</h3>
+              <p>Standardized modular frames link upstream dispensing, robotic pick-and-place, fastening, laser serialization, and downstream electrical function testing into a single MES-connected production line.</p>
+            </li>
+          </ul>
+
+          <div class="spec-panel">
+            <div class="spec-panel-title">Mass-Production Fastening Specifications</div>
+            <div class="spec-grid">
+              <div class="spec-cell">
+                <span class="spec-key">Fastener Range</span>
+                <span class="spec-val">M0.8 &ndash; M3.0 micro</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Torque Accuracy</span>
+                <span class="spec-val">&plusmn;3.0% closed-loop</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Cycle Time per Screw</span>
+                <span class="spec-val">1.0 &ndash; 1.5 s / fastener</span>
+              </div>
+              <div class="spec-cell">
+                <span class="spec-key">Process Traceability</span>
+                <span class="spec-val">100% curve to MES</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="foot"><span>&copy; 2026 Rongcheer LLC</span><span>Sales@rongcheerusa.com</span></div>
+  </section>
+
+  <!-- Process Specification Comparison Matrix -->
+  <section class="brochure-band brochure-band--white" aria-labelledby="heading-matrix">
+    <div class="container">
+      <div class="matrix-header">
+        <div>
+          <div class="chapter-kicker">
+            <span class="chapter-num">04.</span>
+            <span>Technical Reference Matrix</span>
+          </div>
+          <h2 id="heading-matrix" class="chapter-title">Line-ready equipment platforms at a glance.</h2>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter equipment specifications by manufacturing scenario">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Platforms</button>
+          <button type="button" class="filter-btn" data-filter="glasses" aria-pressed="false">Smart Glasses</button>
+          <button type="button" class="filter-btn" data-filter="aoi" aria-pressed="false">Smartphone AOI</button>
+          <button type="button" class="filter-btn" data-filter="fastening" aria-pressed="false">Fastening</button>
+        </div>
+      </div>
+
+      <div class="table-scroll">
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Platform Module</th>
+              <th>Target Application</th>
+              <th>Core Process Technology</th>
+              <th>Precision / Tolerance</th>
+              <th>Typical Takt</th>
+            </tr>
+          </thead>
+          <tbody id="spec-matrix-body">
+            <tr data-category="glasses">
+              <td class="col-name">Micro-Jet Dispensing Station</td>
+              <td>Smart eyewear frames &amp; optical seals</td>
+              <td>Piezo jetting, gravimetric weight loop, UV cure</td>
+              <td class="col-mono">&plusmn;1.5% wt / 0.15 mm bead</td>
+              <td class="col-mono">3.0 &ndash; 6.0 s</td>
+            </tr>
+            <tr data-category="glasses">
+              <td class="col-name">6-DOF Optical Alignment Cell</td>
+              <td>AR/VR waveguides &amp; micro-display modules</td>
+              <td>Coaxial machine vision, active/passive 6-axis stage</td>
+              <td class="col-mono">&plusmn;2.0 &micro;m (3&sigma;)</td>
+              <td class="col-mono">4.5 &ndash; 8.0 s</td>
+            </tr>
+            <tr data-category="aoi">
+              <td class="col-name">Multi-Angle Cosmetic AOI</td>
+              <td>Smartphone CNC enclosures &amp; cover glass</td>
+              <td>Coaxial, dark-field &amp; dome optics + inspection algorithms</td>
+              <td class="col-mono">&ge; 10 &micro;m defect size</td>
+              <td class="col-mono">1.2 &ndash; 2.5 s</td>
+            </tr>
+            <tr data-category="aoi">
+              <td class="col-name">2D/3D Inline Metrology Station</td>
+              <td>Camera modules, mid-frames &amp; chassis datums</td>
+              <td>Telecentric imaging &amp; confocal laser profiling</td>
+              <td class="col-mono">&plusmn;1.5 &micro;m (GR&amp;R &lt; 10%)</td>
+              <td class="col-mono">1.5 &ndash; 2.8 s</td>
+            </tr>
+            <tr data-category="fastening">
+              <td class="col-name">Multi-Spindle Servo Fastening</td>
+              <td>Enclosures, EMI shields &amp; battery brackets</td>
+              <td>Vacuum/blow-feed M0.8&ndash;M3.0, vision offset lock</td>
+              <td class="col-mono">&plusmn;3.0% torque accuracy</td>
+              <td class="col-mono">1.0 &ndash; 1.5 s / screw</td>
+            </tr>
+            <tr data-category="fastening">
+              <td class="col-name">Integrated Assembly &amp; Test Line</td>
+              <td>Turnkey consumer electronics sub-assemblies</td>
+              <td>Dispensing, fastening, pick-and-place &amp; inline MES</td>
+              <td class="col-mono">98&ndash;99% line OEE</td>
+              <td class="col-mono">Line balanced</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- US Engineering Delivery & Modular Hardware Band -->
+  <section id="delivery" class="brochure-band brochure-band--paper" aria-labelledby="heading-delivery">
+    <div class="container">
+      <div class="delivery-grid">
+        <div class="hardware-showcase">
+          <div class="hardware-img-wrap">
+            <img
+              src="assets/machine.webp"
+              alt="Rongcheer modular automated optical inspection and precision assembly station"
+              width="820"
+              height="660"
+              loading="lazy"
+              decoding="async">
+          </div>
+          <p class="figure-caption">Standardized modular Rongcheer equipment frame engineered for rapid factory commissioning, safety compliance, and direct MES integration.</p>
+        </div>
+
+        <div>
+          <div class="chapter-kicker">
+            <span class="chapter-num">05.</span>
+            <span>North American Engineering &amp; Service</span>
+          </div>
+          <h2 id="heading-delivery" class="chapter-title">From initial part evaluation to full-scale factory ramp.</h2>
+          <p class="chapter-summary" style="margin-top:12px;">Every program is supported by dedicated US-based sales, application engineering, and on-site field service teams—backed by global manufacturing capacity for rapid multi-line replication.</p>
+
+          <div class="workflow-steps">
+            <div class="workflow-step">
+              <span>Step 01</span>
+              <strong>Sample Evaluation</strong>
+              <p>Feasibility trials and GR&amp;R studies on your actual parts.</p>
+            </div>
+            <div class="workflow-step">
+              <span>Step 02</span>
+              <strong>Pilot Build</strong>
+              <p>Optical tuning, tooling validation, and factory acceptance.</p>
+            </div>
+            <div class="workflow-step">
+              <span>Step 03</span>
+              <strong>On-Site Ramp</strong>
+              <p>Installation, MES handoff, and line-speed qualification.</p>
+            </div>
+            <div class="workflow-step">
+              <span>Step 04</span>
+              <strong>Local Support</strong>
+              <p>US field service, spare parts, and preventative maintenance.</p>
+            </div>
+          </div>
+
+          <ul class="region-list" aria-label="United States regional offices">
+            <li>
+              <strong>California</strong>
+              <span>Sales &amp; Application Engineering</span>
+            </li>
+            <li>
+              <strong>Arizona</strong>
+              <span>Regional Sales &amp; Program Support</span>
+            </li>
+            <li>
+              <strong>Michigan</strong>
+              <span>Field Service &amp; Line Commissioning</span>
+            </li>
+          </ul>
+          <p class="global-note">Additional manufacturing and field support centers operate in Vietnam, Hong Kong, and India to support cross-regional production programs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Engineering Consultation Band -->
+  <section id="contact" class="contact-band" aria-labelledby="heading-contact">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-copy">
+          <div class="meta-line">
+            <span>Technical Consultation</span>
+            <span class="meta-sep" aria-hidden="true">&middot;</span>
+            <span>Sample Evaluation</span>
+          </div>
+          <h2 id="heading-contact" class="contact-title">Review your part tolerances and cycle targets with our engineers.</h2>
+          <p class="contact-lead">Share your assembly drawings, inspection defect criteria, or fastening specifications. Our US application engineering team will prepare a feasibility review and cycle-time estimate.</p>
+
+          <div class="direct-channels">
+            <div class="channel-row">
+              <span class="channel-label">Sales &amp; Engineering RFQs</span>
+              <a class="channel-link" href="mailto:Sales@rongcheerusa.com?subject=Technical%20Inquiry%20-%20Rongcheer%20USA">Sales@rongcheerusa.com</a>
+            </div>
+            <div class="channel-row">
+              <span class="channel-label">US Engineering Careers</span>
+              <a class="channel-link" href="mailto:Recruit@rongcheerusa.com?subject=Engineering%20Careers%20-%20Rongcheer%20USA">Recruit@rongcheerusa.com</a>
+            </div>
+          </div>
+
+          <button type="button" class="btn-print-dark" id="print-brochure-bottom">Print / Save Digital Brochure PDF</button>
+        </div>
+
+        <div class="inquiry-card">
+          <h3>Request an Engineering Feasibility Review</h3>
+          <p>Direct routing to our California, Arizona, and Michigan application engineering desks.</p>
+
+          <form id="inquiry-form" novalidate>
+            <div class="form-grid">
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="inq-name">Full Name</label>
+                  <input id="inq-name" name="name" type="text" autocomplete="name" required placeholder="Alex Morgan">
+                  <span class="field-error" id="err-name" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="inq-email">Work Email</label>
+                  <input id="inq-email" name="email" type="email" autocomplete="email" required placeholder="alex.morgan@company.com">
+                  <span class="field-error" id="err-email" role="alert"></span>
+                </div>
+              </div>
+
+              <div class="form-grid-2">
+                <div class="field">
+                  <label for="inq-company">Company / Manufacturing Site</label>
+                  <input id="inq-company" name="company" type="text" autocomplete="organization" required placeholder="Company name and location">
+                  <span class="field-error" id="err-company" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="inq-scenario">Target Manufacturing Scenario</label>
+                  <select id="inq-scenario" name="scenario">
+                    <option value="Smart Glasses Automated Dispensing & Optical Assembly">Smart Glasses Dispensing &amp; Optical Assembly</option>
+                    <option value="Smartphone Component AOI Inspection">Smartphone Component AOI Inspection</option>
+                    <option value="Automated Screwdriving & Precision Fastening">Automated Screwdriving &amp; Precision Fastening</option>
+                    <option value="Turnkey Multi-Station Line Integration">Turnkey Multi-Station Line Integration</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="inq-details">Project Scope &amp; Target Takt Time</label>
+                <textarea id="inq-details" name="details" required placeholder="Describe part materials, required tolerances, target cycle time, and expected ramp timeline."></textarea>
+                <span class="field-error" id="err-details" role="alert"></span>
+              </div>
+
+              <div class="form-actions">
+                <span class="form-note">Typical engineering response within 1 business day.</span>
+                <button type="submit" class="btn-primary">Submit Engineering Inquiry</button>
+              </div>
+            </div>
+          </form>
+
+          <div class="form-confirmation" id="inquiry-confirmation" aria-live="polite">
+            <h4>Inquiry prepared for Rongcheer USA Engineering</h4>
+            <p id="confirmation-summary"></p>
+            <div class="confirmation-actions">
+              <a class="btn-primary" id="mailto-dispatch" href="mailto:Sales@rongcheerusa.com">Open in Email Client</a>
+              <button type="button" class="btn-print-dark" id="reset-inquiry" style="margin-top:0;">Edit Inquiry</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 </main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; 2026 Rongcheer LLC &middot; Precision Automation &amp; Machine Vision Equipment</span>
+    <div class="footer-links">
+      <a href="#smart-glasses">Smart Glasses</a>
+      <a href="#smartphone-aoi">Smartphone AOI</a>
+      <a href="#fastening">Fastening</a>
+      <a href="#delivery">US Delivery</a>
+      <a href="mailto:Sales@rongcheerusa.com">Sales@rongcheerusa.com</a>
+    </div>
+  </div>
+</footer>
+
 <script>
-document.documentElement.classList.add('js');
-(function(){
-  var pages=[].slice.call(document.querySelectorAll('.page')),dots=[].slice.call(document.querySelectorAll('.dots a')),
-      num=document.getElementById('num'),light={p2:1,p5:1};
-  if(!('IntersectionObserver' in window)){pages.forEach(function(p){p.classList.add('in')});return;}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){
-    if(e.isIntersecting){var i=pages.indexOf(e.target);e.target.classList.add('in');
-      dots.forEach(function(d,k){d.classList.toggle('on',k===i)});
-      num.textContent=('0'+(i+1)).slice(-2);
-      document.body.classList.toggle('on-light',!!light[e.target.id]);}
-  })},{threshold:.55});
-  pages.forEach(function(p){io.observe(p)});
+(function () {
+  // Print / Save PDF brochure handlers
+  function handlePrint() {
+    window.print();
+  }
+  var printTop = document.getElementById('print-brochure-top');
+  var printBottom = document.getElementById('print-brochure-bottom');
+  if (printTop) printTop.addEventListener('click', handlePrint);
+  if (printBottom) printBottom.addEventListener('click', handlePrint);
+
+  // Specification Matrix Filter Controls
+  var filterButtons = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var matrixRows = Array.prototype.slice.call(document.querySelectorAll('#spec-matrix-body tr'));
+
+  filterButtons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var selected = btn.getAttribute('data-filter');
+      filterButtons.forEach(function (other) {
+        other.setAttribute('aria-pressed', other === btn ? 'true' : 'false');
+      });
+      matrixRows.forEach(function (row) {
+        var cat = row.getAttribute('data-category');
+        var show = selected === 'all' || cat === selected;
+        row.classList.toggle('is-hidden', !show);
+      });
+    });
+  });
+
+  // Quiet active navigation highlight on continuous scroll
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.primary-nav a'));
+  var trackedSections = navLinks
+    .map(function (link) {
+      var id = link.getAttribute('href').replace('#', '');
+      return { link: link, el: document.getElementById(id) };
+    })
+    .filter(function (item) { return Boolean(item.el); });
+
+  if ('IntersectionObserver' in window && trackedSections.length) {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        trackedSections.forEach(function (item) {
+          if (item.el === entry.target) {
+            item.link.setAttribute('aria-current', 'true');
+          } else {
+            item.link.removeAttribute('aria-current');
+          }
+        });
+      });
+    }, { rootMargin: '-25% 0px -60% 0px', threshold: 0 });
+
+    trackedSections.forEach(function (item) { observer.observe(item.el); });
+  }
+
+  // Inquiry Form Validation & Confirmation
+  var form = document.getElementById('inquiry-form');
+  var confirmation = document.getElementById('inquiry-confirmation');
+  var confirmationSummary = document.getElementById('confirmation-summary');
+  var mailtoDispatch = document.getElementById('mailto-dispatch');
+  var resetBtn = document.getElementById('reset-inquiry');
+
+  function setError(id, msg) {
+    var el = document.getElementById(id);
+    if (el) el.textContent = msg;
+  }
+
+  if (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var name = document.getElementById('inq-name').value.trim();
+      var email = document.getElementById('inq-email').value.trim();
+      var company = document.getElementById('inq-company').value.trim();
+      var scenario = document.getElementById('inq-scenario').value;
+      var details = document.getElementById('inq-details').value.trim();
+
+      var valid = true;
+      setError('err-name', '');
+      setError('err-email', '');
+      setError('err-company', '');
+      setError('err-details', '');
+
+      if (!name) {
+        setError('err-name', 'Please enter your name.');
+        valid = false;
+      }
+      if (!email || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        setError('err-email', 'Please enter a valid work email address.');
+        valid = false;
+      }
+      if (!company) {
+        setError('err-company', 'Please enter your company or manufacturing site.');
+        valid = false;
+      }
+      if (details.length < 10) {
+        setError('err-details', 'Please share a brief overview of your project requirements.');
+        valid = false;
+      }
+
+      if (!valid) return;
+
+      var subject = encodeURIComponent('Engineering Inquiry: ' + scenario + ' (' + company + ')');
+      var body = encodeURIComponent(
+        'Name: ' + name + '\n' +
+        'Work Email: ' + email + '\n' +
+        'Company: ' + company + '\n' +
+        'Manufacturing Scenario: ' + scenario + '\n\n' +
+        'Project Scope:\n' + details
+      );
+      mailtoDispatch.setAttribute('href', 'mailto:Sales@rongcheerusa.com?subject=' + subject + '&body=' + body);
+      confirmationSummary.textContent =
+        'Thank you, ' + name + '. Your technical request regarding ' + scenario +
+        ' for ' + company + ' is ready to dispatch to Sales@rongcheerusa.com.';
+
+      form.style.display = 'none';
+      confirmation.classList.add('is-visible');
+    });
+  }
+
+  if (resetBtn) {
+    resetBtn.addEventListener('click', function () {
+      confirmation.classList.remove('is-visible');
+      form.style.display = 'block';
+    });
+  }
 })();
 </script>
 </body>
