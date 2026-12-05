@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Rongcheer USA | Precision Automation &amp; Machine Vision Equipment</title>
-<meta name="description" content="Rongcheer USA delivers precision automation, machine vision inspection, automated dispensing, and fastening lines for global consumer electronics manufacturers.">
-<meta name="theme-color" content="#0a1935">
+<title>Rongcheer USA | Precision Automation &amp; Machine Vision for 3C &amp; Personal Computing</title>
+<meta name="description" content="Rongcheer USA delivers precision automation, optical inspection, dispensing, and turnkey assembly lines for smart wearables, smartphones, and personal computing manufacturers.">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Rongcheer USA | Precision Automation &amp; Machine Vision Equipment">
-<meta property="og:description" content="Field-proven automated dispensing, optical inspection, and assembly lines for global consumer electronics manufacturing.">
+<meta property="og:description" content="Field-proven automated dispensing, optical inspection, and turnkey assembly lines for smart wearables, smartphones, and personal computing.">
 <meta property="og:image" content="https://cxsunny525.github.io/RongcheerUSA/og.jpg">
 <meta property="og:url" content="https://cxsunny525.github.io/RongcheerUSA/">
 <meta name="twitter:card" content="summary_large_image">
@@ -19,25 +19,18 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root {
-  /* Brand Palette Anchored to Rongcheer USA Royal Blue (#3059A2) */
+  /* Crisp White Editorial Palette + Rongcheer USA Royal Blue (#3059A2) */
+  --bg: #ffffff;
+  --bg-soft: #f7f9fc;
+  --bg-stage: #f3f6fb;
   --brand: #3059a2;
-  --brand-bright: #3e7be8;
-  --brand-sky: #7cc0ff;
-  --navy-deep: #061022;
-  --navy-mid: #0d2146;
-  --navy-royal: #163468;
-
-  /* Light Mist-Blue Text & Surfaces (Zero Stark White) */
-  --ink-light-band: #0a1935;
-  --body-light-band: #283c5e;
-  --muted-light-band: #4f6487;
-  --line-light-band: rgba(48, 89, 162, 0.18);
-
-  /* Dark Cobalt-Blue Text & Surfaces */
-  --ink-dark-band: #f4f8ff;
-  --body-dark-band: #cddcf2;
-  --muted-dark-band: #94b0d8;
-  --line-dark-band: rgba(124, 192, 255, 0.18);
+  --brand-hover: #234582;
+  --brand-tint: rgba(48, 89, 162, 0.08);
+  --ink: #0f172a;
+  --body: #475569;
+  --muted: #64748b;
+  --line: #e2e8f0;
+  --line-strong: #cbd5e1;
 
   --display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --sans: "Public Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
@@ -55,8 +48,8 @@
 
 html {
   scroll-behavior: smooth;
-  background: var(--navy-deep);
-  color: var(--ink-dark-band);
+  background: var(--bg);
+  color: var(--ink);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -64,8 +57,8 @@ body {
   font-family: var(--sans);
   font-size: 16px;
   line-height: 1.6;
-  color: var(--body-dark-band);
-  background: var(--navy-deep);
+  color: var(--body);
+  background: var(--bg);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -86,7 +79,7 @@ button, input, select, textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--brand-sky);
+  outline: 2px solid var(--brand);
   outline-offset: 2px;
 }
 
@@ -97,15 +90,15 @@ button, input, select, textarea {
   padding: 0 24px;
 }
 
-/* Top Navigation — Strict 3-Zone Contract */
+/* Sticky Top Bar — Strict 3-Zone Contract on Crisp White */
 .site-header {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: linear-gradient(90deg, rgba(6, 16, 34, 0.90) 0%, rgba(14, 34, 70, 0.88) 100%);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border-bottom: 1px solid var(--line-dark-band);
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
 }
 
 .header-inner {
@@ -113,7 +106,7 @@ button, input, select, textarea {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 32px;
+  gap: 28px;
 }
 
 .brand-link {
@@ -124,7 +117,7 @@ button, input, select, textarea {
   font-size: 18px;
   font-weight: 700;
   letter-spacing: -0.02em;
-  color: #ffffff;
+  color: var(--ink);
   white-space: nowrap;
   flex-shrink: 0;
 }
@@ -133,21 +126,18 @@ button, input, select, textarea {
   width: 28px;
   height: 28px;
   object-fit: contain;
-  border-radius: 50%;
-  background: rgba(255, 255, 255, 0.96);
-  padding: 2px;
 }
 
 .primary-nav {
   display: none;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
 }
 
 .primary-nav a {
   font-size: 14px;
   font-weight: 500;
-  color: var(--body-dark-band);
+  color: var(--body);
   white-space: nowrap;
   flex-shrink: 0;
   padding: 6px 0;
@@ -157,8 +147,8 @@ button, input, select, textarea {
 
 .primary-nav a:hover,
 .primary-nav a[aria-current="true"] {
-  color: #ffffff;
-  border-bottom-color: var(--brand-sky);
+  color: var(--brand);
+  border-bottom-color: var(--brand);
 }
 
 .header-action {
@@ -167,33 +157,29 @@ button, input, select, textarea {
   justify-content: center;
   padding: 9px 18px;
   min-height: 40px;
-  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-bright) 100%);
+  background: var(--brand);
   color: #ffffff;
   font-size: 13.5px;
   font-weight: 600;
   border-radius: var(--radius-md);
   white-space: nowrap;
   flex-shrink: 0;
-  box-shadow: 0 2px 12px rgba(48, 89, 162, 0.35);
-  transition: filter 180ms var(--ease), transform 180ms var(--ease);
+  transition: background-color 180ms var(--ease), transform 180ms var(--ease);
 }
 
 .header-action:hover {
-  filter: brightness(1.1);
+  background: var(--brand-hover);
 }
 
 .header-action:active {
   transform: translateY(1px);
 }
 
-/* Executive Cover Band — Deep Royal Blue Gradient */
+/* Executive Cover Band — Crisp Pure White */
 .cover-band {
-  background:
-    radial-gradient(ellipse 75% 65% at 78% 22%, rgba(62, 123, 232, 0.34) 0%, transparent 62%),
-    radial-gradient(ellipse 55% 50% at 10% 85%, rgba(48, 89, 162, 0.28) 0%, transparent 64%),
-    linear-gradient(155deg, #061022 0%, #0d2042 52%, #153264 100%);
+  background: var(--bg);
   padding: 40px 0 44px;
-  border-bottom: 1px solid var(--line-dark-band);
+  border-bottom: 1px solid var(--line);
 }
 
 .cover-grid {
@@ -215,41 +201,48 @@ button, input, select, textarea {
   align-items: center;
   gap: 8px;
   font-size: 13px;
-  font-weight: 500;
-  color: var(--brand-sky);
+  font-weight: 600;
+  color: var(--brand);
   margin-bottom: 14px;
 }
 
 .meta-sep {
-  opacity: 0.55;
+  opacity: 0.45;
 }
 
 .cover-title {
   font-family: var(--display);
-  font-size: clamp(2.15rem, 3.8vw, 3.25rem);
+  font-size: clamp(2.1rem, 3.7vw, 3.15rem);
   font-weight: 700;
-  line-height: 1.09;
+  line-height: 1.1;
   letter-spacing: -0.03em;
-  color: #ffffff;
+  color: var(--ink);
   text-wrap: balance;
   max-width: 17ch;
 }
 
-.cover-title em {
+.cover-title em,
+.chapter-title em,
+.contact-title em {
   font-style: normal;
-  background: linear-gradient(95deg, #9ad0ff 0%, #e4f2ff 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+  color: var(--brand);
 }
 
 .cover-lead {
   margin-top: 16px;
   font-size: 16px;
-  line-height: 1.65;
-  color: var(--body-dark-band);
-  letter-spacing: 0.005em;
+  line-height: 1.62;
+  color: var(--body);
   max-width: 48ch;
+}
+
+/* Tasteful Text Highlight */
+.hl {
+  font-weight: 600;
+  color: var(--brand);
+  background: var(--brand-tint);
+  padding: 1px 5px;
+  border-radius: 4px;
 }
 
 .cover-actions {
@@ -257,7 +250,7 @@ button, input, select, textarea {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 16px 24px;
+  gap: 14px 22px;
 }
 
 .btn-primary {
@@ -266,47 +259,75 @@ button, input, select, textarea {
   justify-content: center;
   min-height: 44px;
   padding: 11px 22px;
-  background: linear-gradient(135deg, var(--brand) 0%, var(--brand-bright) 100%);
+  background: var(--brand);
   color: #ffffff;
   font-size: 14.5px;
   font-weight: 600;
   border-radius: var(--radius-md);
-  border: 1px solid rgba(154, 208, 255, 0.24);
+  border: 1px solid var(--brand);
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
-  box-shadow: 0 6px 20px rgba(10, 26, 56, 0.35);
-  transition: filter 180ms var(--ease), transform 180ms var(--ease);
+  transition: background-color 180ms var(--ease), transform 180ms var(--ease);
 }
 
 .btn-primary:hover {
-  filter: brightness(1.1);
+  background: var(--brand-hover);
+  border-color: var(--brand-hover);
 }
 
 .btn-primary:active {
   transform: translateY(1px);
 }
 
-.btn-link-dark {
+.btn-link {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
   padding: 8px 2px;
   background: transparent;
   border: 0;
-  color: #e6f0ff;
+  color: var(--ink);
   font-size: 14px;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
   flex-shrink: 0;
-  border-bottom: 1px solid rgba(124, 192, 255, 0.36);
+  border-bottom: 1.5px solid var(--line-strong);
   transition: color 180ms var(--ease), border-color 180ms var(--ease);
 }
 
-.btn-link-dark:hover {
-  color: #ffffff;
-  border-bottom-color: var(--brand-sky);
+.btn-link:hover {
+  color: var(--brand);
+  border-bottom-color: var(--brand);
+}
+
+.btn-outline {
+  margin-top: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: border-color 180ms var(--ease), color 180ms var(--ease), background-color 180ms var(--ease);
+}
+
+.btn-outline:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+  background: var(--bg-soft);
+}
+
+.mt-0 {
+  margin-top: 0;
 }
 
 /* Media Frames */
@@ -321,19 +342,10 @@ button, input, select, textarea {
   width: 100%;
   overflow: hidden;
   border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: var(--bg-stage);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
   flex: 1 1 auto;
-}
-
-.media-frame--dark {
-  border: 1px solid rgba(124, 192, 255, 0.22);
-  background: linear-gradient(135deg, #0d2146 0%, #17366d 100%);
-  box-shadow: 0 18px 40px rgba(4, 11, 24, 0.42);
-}
-
-.media-frame--light {
-  border: 1px solid rgba(48, 89, 162, 0.22);
-  background: linear-gradient(135deg, #c7dbf6 0%, #deebfc 100%);
-  box-shadow: 0 16px 36px rgba(15, 40, 86, 0.12);
 }
 
 .media-frame--16-9 {
@@ -366,34 +378,20 @@ button, input, select, textarea {
   text-align: center;
   gap: 6px;
   font-size: 14px;
+  color: var(--muted);
 }
 
 .media-frame.is-fallback .media-fallback {
   display: flex;
 }
 
-.figure-caption {
-  margin-top: 10px;
-  font-size: 12.5px;
-  line-height: 1.45;
-}
-
-.band-dark .figure-caption,
-.cover-band .figure-caption {
-  color: var(--muted-dark-band);
-}
-
-.band-mist .figure-caption {
-  color: var(--muted-light-band);
-}
-
-/* Full-Width Cover Executive Strip */
+/* Cover Executive Proof Strip */
 .proof-strip {
   margin-top: 32px;
   padding: 22px 24px;
   border-radius: var(--radius-lg);
-  border: 1px solid var(--line-dark-band);
-  background: linear-gradient(135deg, rgba(48, 89, 162, 0.26) 0%, rgba(12, 29, 60, 0.62) 100%);
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px 24px;
@@ -402,72 +400,45 @@ button, input, select, textarea {
 .proof-item {
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 3px;
 }
 
 .proof-value {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
-  font-size: clamp(1.25rem, 2vw, 1.7rem);
+  font-size: clamp(1.2rem, 1.9vw, 1.55rem);
   font-weight: 600;
   letter-spacing: -0.02em;
-  line-height: 1.15;
-  color: #ffffff;
+  line-height: 1.2;
+  color: var(--brand);
 }
 
 .proof-label {
   font-size: 13px;
   line-height: 1.4;
-  color: var(--body-dark-band);
+  color: var(--body);
 }
 
-/* Brochure Bands — Alternating Mist-Blue & Deep Cobalt Gradients */
+/* Alternating Pure White & Ultra-Light Off-White Bands */
 .brochure-band {
-  padding: 60px 0;
-  scroll-margin-top: 70px;
+  padding: 64px 0;
+  scroll-margin-top: 68px;
+  border-bottom: 1px solid var(--line);
 }
 
-.band-mist {
-  background:
-    radial-gradient(ellipse 72% 58% at 88% 16%, rgba(48, 89, 162, 0.15) 0%, transparent 62%),
-    radial-gradient(ellipse 55% 48% at 8% 90%, rgba(62, 123, 232, 0.10) 0%, transparent 60%),
-    linear-gradient(158deg, #e3edf9 0%, #d2e2f7 50%, #eaf2fc 100%);
-  color: var(--body-light-band);
-  border-bottom: 1px solid var(--line-light-band);
+.band-white {
+  background: var(--bg);
 }
 
-.band-mist-alt {
-  background:
-    radial-gradient(ellipse 70% 56% at 12% 20%, rgba(48, 89, 162, 0.15) 0%, transparent 60%),
-    radial-gradient(ellipse 55% 50% at 90% 85%, rgba(62, 123, 232, 0.11) 0%, transparent 62%),
-    linear-gradient(152deg, #dfeafa 0%, #cfe0f6 52%, #e6effb 100%);
-  color: var(--body-light-band);
-  border-bottom: 1px solid var(--line-light-band);
-}
-
-.band-dark {
-  background:
-    radial-gradient(ellipse 68% 60% at 14% 24%, rgba(62, 123, 232, 0.28) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 50% at 88% 82%, rgba(48, 89, 162, 0.26) 0%, transparent 62%),
-    linear-gradient(164deg, #08152c 0%, #102750 54%, #0b1b38 100%);
-  color: var(--body-dark-band);
-  border-bottom: 1px solid var(--line-dark-band);
-}
-
-.band-royal {
-  background:
-    radial-gradient(ellipse 74% 60% at 84% 22%, rgba(62, 123, 232, 0.34) 0%, transparent 60%),
-    radial-gradient(ellipse 60% 55% at 14% 85%, rgba(48, 89, 162, 0.30) 0%, transparent 62%),
-    linear-gradient(155deg, #0a1a36 0%, #163469 52%, #0c1f40 100%);
-  color: var(--body-dark-band);
-  border-bottom: 1px solid var(--line-dark-band);
+.band-soft {
+  background: var(--bg-soft);
 }
 
 /* Chapter Header */
 .chapter-header {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 8px;
   margin-bottom: 32px;
   max-width: 72ch;
 }
@@ -479,56 +450,30 @@ button, input, select, textarea {
   gap: 8px;
   font-size: 13px;
   font-weight: 600;
-}
-
-.band-mist .chapter-kicker,
-.band-mist-alt .chapter-kicker {
-  color: var(--muted-light-band);
-}
-
-.band-dark .chapter-kicker,
-.band-royal .chapter-kicker {
-  color: var(--muted-dark-band);
+  color: var(--muted);
 }
 
 .chapter-num {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
   font-weight: 600;
-}
-
-.band-mist .chapter-num,
-.band-mist-alt .chapter-num {
   color: var(--brand);
-}
-
-.band-dark .chapter-num,
-.band-royal .chapter-num {
-  color: var(--brand-sky);
 }
 
 .chapter-title {
   font-family: var(--display);
-  font-size: clamp(1.7rem, 2.8vw, 2.4rem);
+  font-size: clamp(1.65rem, 2.7vw, 2.35rem);
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.025em;
+  color: var(--ink);
   text-wrap: balance;
 }
 
-.band-mist .chapter-title,
-.band-mist-alt .chapter-title {
-  color: var(--ink-light-band);
-}
-
-.band-dark .chapter-title,
-.band-royal .chapter-title {
-  color: #ffffff;
-}
-
 .chapter-summary {
-  font-size: 16px;
-  line-height: 1.62;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--body);
   max-width: 60ch;
 }
 
@@ -549,50 +494,27 @@ button, input, select, textarea {
 
 .capability-list {
   list-style: none;
-}
-
-.band-mist .capability-list,
-.band-mist-alt .capability-list {
-  border-top: 1px solid var(--line-light-band);
-}
-
-.band-dark .capability-list {
-  border-top: 1px solid var(--line-dark-band);
+  border-top: 1px solid var(--line);
 }
 
 .capability-list li {
-  padding: 16px 0;
-}
-
-.band-mist .capability-list li,
-.band-mist-alt .capability-list li {
-  border-bottom: 1px solid var(--line-light-band);
-}
-
-.band-dark .capability-list li {
-  border-bottom: 1px solid var(--line-dark-band);
+  padding: 15px 0;
+  border-bottom: 1px solid var(--line);
 }
 
 .capability-list h3 {
   font-family: var(--display);
-  font-size: 16.5px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1.35;
+  color: var(--ink);
   margin-bottom: 4px;
-}
-
-.band-mist .capability-list h3,
-.band-mist-alt .capability-list h3 {
-  color: var(--ink-light-band);
-}
-
-.band-dark .capability-list h3 {
-  color: #ffffff;
 }
 
 .capability-list p {
   font-size: 14.5px;
-  line-height: 1.58;
+  line-height: 1.56;
+  color: var(--body);
 }
 
 /* Concise 2-Metric Highlight Bar */
@@ -602,17 +524,12 @@ button, input, select, textarea {
   gap: 16px;
   padding: 18px 20px;
   border-radius: var(--radius-lg);
+  background: var(--bg);
+  border: 1px solid var(--line);
 }
 
-.band-mist .metric-pair,
-.band-mist-alt .metric-pair {
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.56) 0%, rgba(206, 226, 251, 0.56) 100%);
-  border: 1px solid rgba(48, 89, 162, 0.22);
-}
-
-.band-dark .metric-pair {
-  background: linear-gradient(135deg, rgba(48, 89, 162, 0.26) 0%, rgba(12, 28, 58, 0.58) 100%);
-  border: 1px solid var(--line-dark-band);
+.band-white .metric-pair {
+  background: var(--bg-soft);
 }
 
 .metric-cell {
@@ -627,32 +544,271 @@ button, input, select, textarea {
   font-size: 1.25rem;
   font-weight: 600;
   letter-spacing: -0.02em;
-}
-
-.band-mist .metric-val,
-.band-mist-alt .metric-val {
   color: var(--brand);
-}
-
-.band-dark .metric-val {
-  color: #ffffff;
 }
 
 .metric-key {
   font-size: 12.5px;
   line-height: 1.4;
+  color: var(--muted);
 }
 
-.band-mist .metric-key,
-.band-mist-alt .metric-key {
-  color: var(--muted-light-band);
+/* Chapter 04: Real Optical Inspection Gallery (Visual-First) */
+.gallery-top {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 28px;
 }
 
-.band-dark .metric-key {
-  color: var(--muted-dark-band);
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
 }
 
-/* Band 04: Global Scale & Silicon Valley Presence */
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding: 7px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--body);
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 160ms var(--ease), color 160ms var(--ease), border-color 160ms var(--ease);
+}
+
+.filter-btn:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.filter-btn[aria-pressed="true"] {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #ffffff;
+}
+
+.cases-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 22px;
+}
+
+.case-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: border-color 180ms var(--ease), box-shadow 180ms var(--ease);
+}
+
+.case-card[hidden] {
+  display: none;
+}
+
+.case-card:hover {
+  border-color: rgba(48, 89, 162, 0.42);
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
+}
+
+.case-stage-btn {
+  display: block;
+  width: 100%;
+  border: 0;
+  padding: 12px;
+  background: var(--bg-stage);
+  border-bottom: 1px solid var(--line);
+  cursor: zoom-in;
+  position: relative;
+}
+
+.case-stage-inner {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.case-stage-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.case-body {
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.case-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.case-zoom-hint {
+  font-family: var(--sans);
+  font-size: 11.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.case-body h3 {
+  font-family: var(--display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.case-body p {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--body);
+}
+
+.gallery-bench {
+  margin-top: 26px;
+  padding: 18px 22px;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  background: var(--bg);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 28px;
+}
+
+.gallery-bench-title {
+  font-family: var(--display);
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.gallery-bench-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 28px;
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+/* Lightbox Modal for Full-Resolution Inspection View */
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(15, 23, 42, 0.78);
+  backdrop-filter: blur(4px);
+}
+
+.lightbox.is-open {
+  display: flex;
+}
+
+.lightbox-panel {
+  width: 100%;
+  max-width: 1040px;
+  max-height: 92vh;
+  background: #ffffff;
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--line);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 24px 64px rgba(15, 23, 42, 0.35);
+}
+
+.lightbox-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 20px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.lightbox-title {
+  font-family: var(--display);
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.lightbox-close {
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  border-color: var(--brand);
+  color: var(--brand);
+}
+
+.lightbox-stage {
+  padding: 20px;
+  background: var(--bg-stage);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: auto;
+}
+
+.lightbox-stage img {
+  max-width: 100%;
+  max-height: 70vh;
+  width: auto;
+  height: auto;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.lightbox-caption {
+  padding: 12px 20px 16px;
+  font-size: 14px;
+  color: var(--body);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+}
+
+/* Chapter 05: Global Scale & Cupertino Presence */
 .delivery-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -662,8 +818,8 @@ button, input, select, textarea {
 
 .hardware-showcase {
   border-radius: var(--radius-lg);
-  border: 1px solid var(--line-dark-band);
-  background: linear-gradient(145deg, rgba(48, 89, 162, 0.26) 0%, rgba(10, 24, 52, 0.62) 100%);
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
   padding: 22px;
   display: flex;
   flex-direction: column;
@@ -671,7 +827,8 @@ button, input, select, textarea {
 }
 
 .hardware-stage {
-  background: radial-gradient(circle at 50% 45%, #edf4fd 0%, #c8dcf6 62%, #9ebee8 100%);
+  background: #ffffff;
+  border: 1px solid var(--line);
   border-radius: var(--radius-md);
   padding: 24px;
   display: flex;
@@ -681,7 +838,7 @@ button, input, select, textarea {
 
 .hardware-stage img {
   width: 100%;
-  max-width: 420px;
+  max-width: 400px;
   height: auto;
   object-fit: contain;
 }
@@ -691,13 +848,13 @@ button, input, select, textarea {
   font-variant-numeric: tabular-nums;
   font-size: 12px;
   line-height: 1.6;
-  color: var(--body-dark-band);
+  color: var(--body);
   padding-top: 12px;
-  border-top: 1px solid var(--line-dark-band);
+  border-top: 1px solid var(--line);
 }
 
 .cert-line strong {
-  color: var(--brand-sky);
+  color: var(--brand);
   font-family: var(--sans);
   font-weight: 600;
   margin-right: 8px;
@@ -707,10 +864,10 @@ button, input, select, textarea {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 16px 24px;
-  margin-top: 24px;
+  margin-top: 22px;
   padding: 20px 0;
-  border-top: 1px solid var(--line-dark-band);
-  border-bottom: 1px solid var(--line-dark-band);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
 }
 
 .scale-item {
@@ -724,13 +881,13 @@ button, input, select, textarea {
   font-variant-numeric: tabular-nums;
   font-size: 1.35rem;
   font-weight: 600;
-  color: #ffffff;
+  color: var(--brand);
 }
 
 .scale-label {
   font-size: 13px;
   line-height: 1.4;
-  color: var(--muted-dark-band);
+  color: var(--muted);
 }
 
 .office-list {
@@ -751,20 +908,20 @@ button, input, select, textarea {
 }
 
 .office-list strong {
-  color: #ffffff;
+  color: var(--ink);
   font-family: var(--display);
   font-weight: 600;
 }
 
 .office-list span {
-  color: var(--body-dark-band);
+  color: var(--body);
 }
 
-/* Concise 4-Sector Strip */
+/* Core Industries Strip */
 .sector-strip {
   margin-top: 40px;
   padding-top: 28px;
-  border-top: 1px solid var(--line-dark-band);
+  border-top: 1px solid var(--line);
 }
 
 .sector-head {
@@ -780,12 +937,13 @@ button, input, select, textarea {
   font-family: var(--display);
   font-size: 15.5px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--ink);
 }
 
 .sector-head span {
   font-size: 13px;
-  color: var(--brand-sky);
+  font-weight: 500;
+  color: var(--brand);
 }
 
 .sector-grid {
@@ -797,8 +955,8 @@ button, input, select, textarea {
 .sector-item {
   padding: 16px 18px;
   border-radius: var(--radius-md);
-  border: 1px solid var(--line-dark-band);
-  background: linear-gradient(145deg, rgba(48, 89, 162, 0.22) 0%, rgba(10, 24, 52, 0.44) 100%);
+  border: 1px solid var(--line);
+  background: var(--bg-soft);
 }
 
 .sector-item strong {
@@ -806,23 +964,20 @@ button, input, select, textarea {
   font-family: var(--display);
   font-size: 14.5px;
   font-weight: 700;
-  color: #ffffff;
+  color: var(--ink);
   margin-bottom: 4px;
 }
 
 .sector-item p {
   font-size: 13.5px;
   line-height: 1.48;
-  color: var(--body-dark-band);
+  color: var(--body);
 }
 
-/* Contact & Consultation Back Cover */
+/* Contact Section — Crisp Light Surface */
 .contact-band {
-  background:
-    radial-gradient(ellipse 68% 58% at 22% 18%, rgba(48, 89, 162, 0.34) 0%, transparent 62%),
-    linear-gradient(175deg, #061022 0%, #0d2248 56%, #15346a 100%);
-  color: var(--ink-dark-band);
-  padding: 64px 0 52px;
+  background: var(--bg-soft);
+  padding: 64px 0 56px;
   scroll-margin-top: 64px;
 }
 
@@ -835,25 +990,25 @@ button, input, select, textarea {
 
 .contact-title {
   font-family: var(--display);
-  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-size: clamp(1.75rem, 2.9vw, 2.45rem);
   font-weight: 700;
   line-height: 1.15;
   letter-spacing: -0.02em;
-  color: #ffffff;
+  color: var(--ink);
   text-wrap: balance;
 }
 
 .contact-lead {
-  margin-top: 14px;
+  margin-top: 12px;
   font-size: 16px;
-  line-height: 1.62;
-  color: var(--body-dark-band);
+  line-height: 1.6;
+  color: var(--body);
   max-width: 44ch;
 }
 
 .direct-channels {
   margin-top: 26px;
-  border-top: 1px solid var(--line-dark-band);
+  border-top: 1px solid var(--line);
 }
 
 .channel-row {
@@ -862,12 +1017,12 @@ button, input, select, textarea {
   align-items: baseline;
   gap: 16px;
   padding: 14px 0;
-  border-bottom: 1px solid var(--line-dark-band);
+  border-bottom: 1px solid var(--line);
 }
 
 .channel-label {
   font-size: 13px;
-  color: var(--muted-dark-band);
+  color: var(--muted);
   white-space: nowrap;
 }
 
@@ -875,73 +1030,40 @@ button, input, select, textarea {
   font-family: var(--mono);
   font-size: 13.5px;
   font-weight: 500;
-  color: #ffffff;
-  border-bottom: 1px solid rgba(124, 192, 255, 0.38);
+  color: var(--brand);
+  border-bottom: 1px solid rgba(48, 89, 162, 0.35);
   padding-bottom: 2px;
   transition: border-color 180ms var(--ease);
 }
 
 .channel-link:hover {
-  border-bottom-color: #ffffff;
+  border-bottom-color: var(--brand);
 }
 
 .channel-text {
   font-family: var(--mono);
   font-size: 13px;
   font-weight: 500;
-  color: #eef5ff;
+  color: var(--ink);
   text-align: right;
   line-height: 1.45;
 }
 
-.btn-outline-dark {
-  margin-top: 24px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 44px;
-  padding: 10px 18px;
-  border-radius: var(--radius-md);
-  border: 1px solid rgba(124, 192, 255, 0.35);
-  background: rgba(48, 89, 162, 0.16);
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 600;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: background-color 180ms var(--ease), border-color 180ms var(--ease);
-}
-
-.btn-outline-dark:hover {
-  background: rgba(62, 123, 232, 0.28);
-  border-color: rgba(154, 208, 255, 0.65);
-}
-
-.mt-0 {
-  margin-top: 0;
-}
-
-/* Validated Inquiry Card */
+/* Validated Inquiry Card — Pure White */
 .inquiry-card {
-  background: linear-gradient(155deg, rgba(16, 38, 78, 0.82) 0%, rgba(8, 20, 44, 0.90) 100%);
-  border: 1px solid rgba(124, 192, 255, 0.22);
+  background: var(--bg);
+  border: 1px solid var(--line);
   border-radius: var(--radius-lg);
   padding: 28px;
-  box-shadow: 0 20px 44px rgba(4, 11, 24, 0.36);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.05);
 }
 
 .inquiry-card h3 {
   font-family: var(--display);
   font-size: 19px;
   font-weight: 700;
-  color: #ffffff;
-  margin-bottom: 6px;
-}
-
-.inquiry-card > p {
-  font-size: 14px;
-  color: var(--muted-dark-band);
-  margin-bottom: 20px;
+  color: var(--ink);
+  margin-bottom: 18px;
 }
 
 .form-grid {
@@ -964,8 +1086,8 @@ button, input, select, textarea {
 
 .field label {
   font-size: 13px;
-  font-weight: 500;
-  color: #dbeafe;
+  font-weight: 600;
+  color: var(--ink);
 }
 
 .field input,
@@ -974,12 +1096,12 @@ button, input, select, textarea {
   width: 100%;
   min-height: 42px;
   padding: 10px 12px;
-  background: rgba(6, 16, 34, 0.78);
-  border: 1px solid rgba(124, 192, 255, 0.24);
+  background: var(--bg);
+  border: 1px solid var(--line-strong);
   border-radius: var(--radius-md);
-  color: #ffffff;
+  color: var(--ink);
   font-size: 14.5px;
-  transition: border-color 160ms var(--ease);
+  transition: border-color 160ms var(--ease), box-shadow 160ms var(--ease);
 }
 
 .field textarea {
@@ -991,12 +1113,13 @@ button, input, select, textarea {
 .field select:focus,
 .field textarea:focus {
   outline: none;
-  border-color: var(--brand-sky);
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(48, 89, 162, 0.12);
 }
 
 .field-error {
   font-size: 12.5px;
-  color: #fca5a5;
+  color: #dc2626;
   min-height: 16px;
 }
 
@@ -1011,16 +1134,16 @@ button, input, select, textarea {
 
 .form-note {
   font-size: 12.5px;
-  color: var(--muted-dark-band);
+  color: var(--muted);
 }
 
 .form-confirmation {
   display: none;
   padding: 20px;
   border-radius: var(--radius-md);
-  background: rgba(48, 89, 162, 0.28);
-  border: 1px solid rgba(124, 192, 255, 0.42);
-  color: #ffffff;
+  background: var(--bg-soft);
+  border: 1px solid rgba(48, 89, 162, 0.3);
+  color: var(--ink);
 }
 
 .form-confirmation.is-visible {
@@ -1031,12 +1154,13 @@ button, input, select, textarea {
   font-family: var(--display);
   font-size: 16px;
   font-weight: 700;
+  color: var(--brand);
   margin-bottom: 8px;
 }
 
 .form-confirmation p {
   font-size: 14px;
-  color: #dbeafe;
+  color: var(--body);
   line-height: 1.55;
   margin-bottom: 14px;
 }
@@ -1047,12 +1171,12 @@ button, input, select, textarea {
   gap: 12px;
 }
 
-/* Quiet Footer */
+/* Quiet White Footer */
 .site-footer {
-  background: #040b18;
-  border-top: 1px solid var(--line-dark-band);
+  background: var(--bg);
+  border-top: 1px solid var(--line);
   padding: 24px 0;
-  color: var(--muted-dark-band);
+  color: var(--muted);
   font-size: 13px;
 }
 
@@ -1071,11 +1195,14 @@ button, input, select, textarea {
 }
 
 .footer-links a:hover {
-  color: #ffffff;
+  color: var(--brand);
 }
 
 /* Responsive Desktop Layout */
 @media (min-width: 700px) {
+  .cases-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
   .sector-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1087,7 +1214,7 @@ button, input, select, textarea {
   }
 
   .cover-band {
-    padding: 46px 0 44px;
+    padding: 48px 0 44px;
   }
 
   .cover-grid {
@@ -1104,7 +1231,7 @@ button, input, select, textarea {
 
   .proof-item {
     padding: 0 22px;
-    border-right: 1px solid var(--line-dark-band);
+    border-right: 1px solid var(--line);
   }
 
   .proof-item:first-child {
@@ -1135,6 +1262,16 @@ button, input, select, textarea {
 
   .spread--reversed .spread-details {
     order: 1;
+  }
+
+  .gallery-top {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  .gallery-top .chapter-header {
+    margin-bottom: 0;
   }
 
   .delivery-grid {
@@ -1170,15 +1307,21 @@ button, input, select, textarea {
 @media print {
   .site-header,
   .cover-actions,
-  .btn-outline-dark,
-  .inquiry-card {
+  .btn-outline,
+  .filter-bar,
+  .case-zoom-hint,
+  .inquiry-card,
+  .lightbox {
     display: none !important;
   }
   .brochure-band,
   .cover-band,
   .contact-band {
-    padding: 28px 0 !important;
+    padding: 24px 0 !important;
     break-inside: avoid;
+  }
+  .case-card[hidden] {
+    display: flex !important;
   }
 }
 </style>
@@ -1192,9 +1335,10 @@ button, input, select, textarea {
     </a>
 
     <nav class="primary-nav" aria-label="Primary sections">
-      <a href="#smart-glasses">Smart Glasses</a>
-      <a href="#smartphone-aoi">Smartphone AOI</a>
-      <a href="#fastening">Fastening</a>
+      <a href="#wearables">Wearables</a>
+      <a href="#smartphone-aoi">Smartphones</a>
+      <a href="#personal-computing">Personal Computing</a>
+      <a href="#inspection-cases">Inspection Cases</a>
       <a href="#global-scale">Global Scale</a>
     </nav>
 
@@ -1211,113 +1355,109 @@ button, input, select, textarea {
           <div class="meta-line">
             <span>Precision Automation</span>
             <span class="meta-sep" aria-hidden="true">&middot;</span>
-            <span>Machine Vision</span>
+            <span>Optical Inspection</span>
             <span class="meta-sep" aria-hidden="true">&middot;</span>
             <span>Cupertino, CA</span>
           </div>
-          <h1 id="cover-heading" class="cover-title">Precision automation built for global <em>consumer electronics</em>.</h1>
-          <p class="cover-lead">Rongcheer USA delivers field-proven automated dispensing, optical inspection, and precision assembly lines—backed by Silicon Valley engineering and public-company manufacturing scale.</p>
+          <h1 id="cover-heading" class="cover-title">Precision automation for <em>wearables, smartphones &amp; personal computing</em>.</h1>
+          <p class="cover-lead">Automated dispensing, optical inspection, and assembly lines for <span class="hl">3C mass production</span>.</p>
           <div class="cover-actions">
             <a class="btn-primary" href="#contact">Schedule Consultation</a>
-            <button type="button" class="btn-link-dark" id="print-brochure-top">Save Brochure PDF</button>
+            <button type="button" class="btn-link" id="print-brochure-top">Save Brochure PDF</button>
           </div>
         </div>
 
         <figure class="figure-block">
-          <div class="media-frame media-frame--16-9 media-frame--dark">
+          <div class="media-frame media-frame--16-9">
             <img
               src="assets/hero-manufacturing-line.jpg"
-              alt="Automated consumer electronics manufacturing line with modular robotic assembly cells"
+              alt="Automated consumer electronics and personal computing manufacturing line with modular robotic cells"
               referrerpolicy="no-referrer"
               loading="eager"
               decoding="async"
               onerror="this.parentElement.classList.add('is-fallback')">
             <div class="media-fallback">
               <strong>Automated Production Line</strong>
-              <span>Modular robotics and inline optical inspection architecture</span>
+              <span>Modular robotics and inline optical inspection</span>
             </div>
           </div>
-          <figcaption class="figure-caption">High-volume inline automation engineered for continuous 24/7 production ramp.</figcaption>
         </figure>
       </div>
 
       <div class="proof-strip" aria-label="Company highlights">
         <div class="proof-item">
           <span class="proof-value">SZSE: 301360</span>
-          <span class="proof-label">Publicly listed parent company (Est. 2011)</span>
+          <span class="proof-label">China-Listed Parent Group</span>
         </div>
         <div class="proof-item">
           <span class="proof-value">98&ndash;99.5%</span>
-          <span class="proof-label">Sustained OEE across mass-production lines</span>
+          <span class="proof-label">Production OEE</span>
         </div>
         <div class="proof-item">
           <span class="proof-value">100 Units/wk</span>
-          <span class="proof-label">Single-machine &amp; multi-station build capacity</span>
+          <span class="proof-label">Global Build Capacity</span>
         </div>
         <div class="proof-item">
           <span class="proof-value">Cupertino, CA</span>
-          <span class="proof-label">Dedicated US engineering &amp; customer hub</span>
+          <span class="proof-label">US Engineering Hub</span>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Chapter 01: Smart Glasses & AR/VR Assembly -->
-  <section id="smart-glasses" class="brochure-band band-mist" aria-labelledby="heading-glasses">
+  <!-- Chapter 01: Smart Wearables -->
+  <section id="wearables" class="brochure-band band-soft" aria-labelledby="heading-wearables">
     <div class="container">
       <div class="chapter-header">
         <div class="chapter-kicker">
           <span class="chapter-num">01.</span>
-          <span>Smart Glasses &amp; AR/VR Assembly</span>
-          <span class="meta-sep" aria-hidden="true">&middot;</span>
-          <span>Automated Dispensing</span>
+          <span>Smart Wearables</span>
         </div>
-        <h2 id="heading-glasses" class="chapter-title">Ultra-precision dispensing and optical assembly for smart eyewear.</h2>
-        <p class="chapter-summary">Proven in mass production for tier-1 smart eyewear brands—combining 5-axis vision-guided dispensing with inline optical verification.</p>
+        <h2 id="heading-wearables" class="chapter-title">Micro-dispensing &amp; assembly for <em>smart wearables</em>.</h2>
+        <p class="chapter-summary">Built for <span class="hl">smartwatches, smart rings, wristbands, wireless earphones, and AR eyewear</span>.</p>
       </div>
 
       <div class="spread">
         <figure class="figure-block spread-media">
-          <div class="media-frame media-frame--4-3 media-frame--light">
+          <div class="media-frame media-frame--4-3">
             <img
               src="assets/smart-glasses-dispensing.jpg"
-              alt="High-precision 5-axis automated dispensing head with coaxial vision ring light applying an ultra-fine optical adhesive trace along the inner rim of a smart glasses frame in a dark anodized CNC fixture"
+              alt="High-precision 5-axis automated dispensing head with coaxial vision ring light applying an ultra-fine optical adhesive trace on a wearable device frame in a dark anodized CNC fixture"
               referrerpolicy="no-referrer"
               loading="lazy"
               decoding="async"
               onerror="this.parentElement.classList.add('is-fallback')">
             <div class="media-fallback">
-              <strong>Smart Glasses 5-Axis Dispensing</strong>
-              <span>Precision vision-guided micro-dispensing workcell</span>
+              <strong>5-Axis Wearable Micro-Dispensing</strong>
+              <span>Precision vision-guided dispensing and alignment</span>
             </div>
           </div>
-          <figcaption class="figure-caption">5-axis vision-guided micro-dispensing along the inner lens rim of a smart glasses frame.</figcaption>
         </figure>
 
         <div class="spread-details">
           <ul class="capability-list">
             <li>
-              <h3>5-Axis Vision Dispensing</h3>
-              <p>Automated micro-dispensing along curved eyewear rims with built-in vision guidance, weighing calibration, and nozzle wiping for spotless, uniform bond lines.</p>
+              <h3>5-Axis Precision Dispensing</h3>
+              <p><span class="hl">Spotless, uniform sealing</span> along curved watch cases, rings, earbuds, and frames.</p>
             </li>
             <li>
-              <h3>Optical Alignment &amp; Wearable Testing</h3>
-              <p>Precision module assembly paired with dedicated AR/VR/MR pose testing and optical display inspection prior to final pack-out.</p>
+              <h3>Optical Alignment &amp; Seal Check</h3>
+              <p>Inline glue-seam verification and <span class="hl">sub-millimeter assembly</span> for waterproof wearables.</p>
             </li>
             <li>
-              <h3>Compact Enclosed Workcells</h3>
-              <p>Clean, modular footprints engineered to drop directly into high-volume wearable assembly lines with automated tray handling.</p>
+              <h3>Compact Modular Workcells</h3>
+              <p>Enclosed clean stations built for <span class="hl">24/7 high-volume lines</span>.</p>
             </li>
           </ul>
 
-          <div class="metric-pair" aria-label="Smart glasses dispensing benchmarks">
+          <div class="metric-pair" aria-label="Smart wearables benchmarks">
             <div class="metric-cell">
               <span class="metric-val">&plusmn;0.03 mm</span>
-              <span class="metric-key">5-axis dispensing repeatability</span>
+              <span class="metric-key">Dispensing Repeatability</span>
             </div>
             <div class="metric-cell">
               <span class="metric-val">99.5%</span>
-              <span class="metric-key">Sustained production OEE</span>
+              <span class="metric-key">Production OEE</span>
             </div>
           </div>
         </div>
@@ -1326,61 +1466,57 @@ button, input, select, textarea {
   </section>
 
   <!-- Chapter 02: Smartphone Component AOI -->
-  <section id="smartphone-aoi" class="brochure-band band-dark" aria-labelledby="heading-aoi">
+  <section id="smartphone-aoi" class="brochure-band band-white" aria-labelledby="heading-aoi">
     <div class="container">
       <div class="chapter-header">
         <div class="chapter-kicker">
           <span class="chapter-num">02.</span>
           <span>Smartphone Component AOI</span>
-          <span class="meta-sep" aria-hidden="true">&middot;</span>
-          <span>Machine Vision &amp; Metrology</span>
         </div>
-        <h2 id="heading-aoi" class="chapter-title">High-speed optical inspection built for flagship smartphone scale.</h2>
-        <p class="chapter-summary">Trusted by leading global smartphone manufacturers to inspect structural enclosures, cover glass, camera modules, and flexible circuits at full line speed.</p>
+        <h2 id="heading-aoi" class="chapter-title">High-speed optical inspection at <em>flagship scale</em>.</h2>
       </div>
 
       <div class="spread spread--reversed">
         <figure class="figure-block spread-media">
-          <div class="media-frame media-frame--4-3 media-frame--dark">
+          <div class="media-frame media-frame--4-3">
             <img
               src="assets/smartphone-aoi.jpg"
-              alt="Multi-camera Automated Optical Inspection station inspecting CNC smartphone enclosures and camera modules"
+              alt="Compact multi-camera Automated Optical Inspection station inspecting an unbranded smartphone enclosure on a motorized precision stage"
               referrerpolicy="no-referrer"
               loading="lazy"
               decoding="async"
               onerror="this.parentElement.classList.add('is-fallback')">
             <div class="media-fallback">
               <strong>Smartphone Component AOI</strong>
-              <span>Multi-angle industrial machine vision and metrology</span>
+              <span>Multi-angle machine vision and metrology</span>
             </div>
           </div>
-          <figcaption class="figure-caption">Multi-angle automated optical inspection for precision housings, glass, and camera modules.</figcaption>
         </figure>
 
         <div class="spread-details">
           <ul class="capability-list">
             <li>
-              <h3>Proprietary Optical Imaging</h3>
-              <p>In-house multi-wavelength, multi-angle lighting and 3D imaging expose subtle surface and edge defects across anodized metal, glass, and mirror finishes.</p>
+              <h3>Multi-Angle Optical Imaging</h3>
+              <p>Catches micro-scratches, pits, and dents on <span class="hl">metal, glass, and camera modules</span>.</p>
             </li>
             <li>
-              <h3>Deterministic Inspection Algorithms</h3>
-              <p>In-house machine vision software distinguishes genuine structural flaws from benign surface grain to maintain high yield at mass-production speed.</p>
+              <h3>2.5D Photometric &amp; Deflectometry</h3>
+              <p>Separates true surface flaws from dust with <span class="hl">ultra-low false rejects</span>.</p>
             </li>
             <li>
-              <h3>Inline 2D/3D Dimensional Metrology</h3>
-              <p>High-resolution cameras and laser profiling verify critical tolerances inline while automatically sorting trays with full unit traceability.</p>
+              <h3>Inline Metrology &amp; Sorting</h3>
+              <p>High-speed tolerance checks and <span class="hl">automated tray sorting</span> at line speed.</p>
             </li>
           </ul>
 
           <div class="metric-pair" aria-label="AOI production benchmarks">
             <div class="metric-cell">
               <span class="metric-val">Up to 2,000 UPH</span>
-              <span class="metric-key">Verified high-speed inspection throughput</span>
+              <span class="metric-key">Inspection Throughput</span>
             </div>
             <div class="metric-cell">
               <span class="metric-val">98&ndash;99%</span>
-              <span class="metric-key">Sustained AOI &amp; AVI line OEE</span>
+              <span class="metric-key">Sustained OEE</span>
             </div>
           </div>
         </div>
@@ -1388,62 +1524,59 @@ button, input, select, textarea {
     </div>
   </section>
 
-  <!-- Chapter 03: Automated Screwdriving & Integrated Lines -->
-  <section id="fastening" class="brochure-band band-mist-alt" aria-labelledby="heading-fastening">
+  <!-- Chapter 03: Personal Computing & 3C Turnkey Assembly -->
+  <section id="personal-computing" class="brochure-band band-soft" aria-labelledby="heading-pc">
     <div class="container">
       <div class="chapter-header">
         <div class="chapter-kicker">
           <span class="chapter-num">03.</span>
-          <span>Automated Screwdriving &amp; Line Integration</span>
-          <span class="meta-sep" aria-hidden="true">&middot;</span>
-          <span>Turnkey Assembly</span>
+          <span>Personal Computing &amp; 3C Electronics</span>
         </div>
-        <h2 id="heading-fastening" class="chapter-title">Multi-axis automated fastening and turnkey assembly line integration.</h2>
-        <p class="chapter-summary">Standardized modular lines for high-volume consumer electronics—uniting precision fastening, sub-assembly, and inline function testing.</p>
+        <h2 id="heading-pc" class="chapter-title">Turnkey assembly for <em>laptops, tablets &amp; peripherals</em>.</h2>
+        <p class="chapter-summary">Dedicated fastening, inspection, and test lines for <span class="hl">Personal Computing &amp; 3C OEMs</span>.</p>
       </div>
 
       <div class="spread">
         <figure class="figure-block spread-media">
-          <div class="media-frame media-frame--4-3 media-frame--light">
+          <div class="media-frame media-frame--4-3">
             <img
               src="assets/automated-screwdriving.jpg"
-              alt="Multi-axis automated screwdriving gantry with vacuum fastener delivery over an inline consumer electronics assembly conveyor"
+              alt="Multi-axis automated screwdriving gantry over an inline personal computing and electronics assembly conveyor"
               referrerpolicy="no-referrer"
               loading="lazy"
               decoding="async"
               onerror="this.parentElement.classList.add('is-fallback')">
             <div class="media-fallback">
-              <strong>Automated Screwdriving Cell</strong>
-              <span>Multi-axis servo fastening and inline line integration</span>
+              <strong>Personal Computing Assembly Cell</strong>
+              <span>Multi-axis servo fastening and line integration</span>
             </div>
           </div>
-          <figcaption class="figure-caption">Dual-spindle automated screwdriving integrated directly over a continuous pallet assembly line.</figcaption>
         </figure>
 
         <div class="spread-details">
           <ul class="capability-list">
             <li>
               <h3>Multi-Axis Precision Fastening</h3>
-              <p>Vision-guided multi-spindle fastening with closed-loop torque control, tailored to each assembly&rsquo;s fastener geometry and quality window.</p>
+              <p>Vision-guided torque control for <span class="hl">laptop chassis, tablets, PCs, and keyboards</span>.</p>
             </li>
             <li>
-              <h3>Modular Turnkey Line Architecture</h3>
-              <p>Unified automation frames connect dispensing, robotic sub-assembly, fastening, and automated material handling into one balanced line.</p>
+              <h3>PCBA &amp; Metal Enclosure Vision</h3>
+              <p>Inline cosmetic and solder checks across <span class="hl">anodized shells and mainboards</span>.</p>
             </li>
             <li>
-              <h3>Inline Function Testing &amp; Traceability</h3>
-              <p>Integrated electrical and mechanical testing verifies finished sub-assemblies inline while logging unit-level factory production data.</p>
+              <h3>Turnkey Line Integration</h3>
+              <p>Connects dispensing, assembly, fastening, and <span class="hl">inline function test</span>.</p>
             </li>
           </ul>
 
           <div class="metric-pair" aria-label="Integrated line benchmarks">
             <div class="metric-cell">
               <span class="metric-val">8 Lines / wk</span>
-              <span class="metric-key">Multi-station automated line capacity</span>
+              <span class="metric-key">Line Build Capacity</span>
             </div>
             <div class="metric-cell">
               <span class="metric-val">99%</span>
-              <span class="metric-key">Integrated assembly line OEE</span>
+              <span class="metric-key">Integrated Line OEE</span>
             </div>
           </div>
         </div>
@@ -1451,8 +1584,179 @@ button, input, select, textarea {
     </div>
   </section>
 
-  <!-- Chapter 04: Brand Scale & Silicon Valley Presence -->
-  <section id="global-scale" class="brochure-band band-royal" aria-labelledby="heading-scale">
+  <!-- Chapter 04: Real-World Optical Inspection Gallery -->
+  <section id="inspection-cases" class="brochure-band band-white" aria-labelledby="heading-cases">
+    <div class="container">
+      <div class="gallery-top">
+        <div class="chapter-header">
+          <div class="chapter-kicker">
+            <span class="chapter-num">04.</span>
+            <span>Real Inspection Results</span>
+          </div>
+          <h2 id="heading-cases" class="chapter-title">See what our <em>optical vision catches</em>.</h2>
+          <p class="chapter-summary">Actual production captures using <span class="hl">2.5D Photometric Stereo</span> and <span class="hl">Phase Deflectometry</span>. Click any image to zoom.</p>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filter inspection cases">
+          <button type="button" class="filter-btn" data-filter="all" aria-pressed="true">All Cases</button>
+          <button type="button" class="filter-btn" data-filter="wearables" aria-pressed="false">Wearables</button>
+          <button type="button" class="filter-btn" data-filter="smartphones" aria-pressed="false">Smartphones</button>
+          <button type="button" class="filter-btn" data-filter="computing" aria-pressed="false">Personal Computing</button>
+          <button type="button" class="filter-btn" data-filter="battery" aria-pressed="false">Battery &amp; Semi</button>
+        </div>
+      </div>
+
+      <div class="cases-grid" id="cases-grid">
+        <!-- Case 1: Smartwatch Deflectometry -->
+        <article class="case-card" data-category="wearables">
+          <button type="button" class="case-stage-btn" data-zoom-src="assets/case-watch-deflectometry.jpg" data-zoom-title="Smartwatch Mirror Glass — Phase Deflectometry vs. 2D" data-zoom-caption="Left: Phase deflectometry clearly exposes hairline scratches on curved glossy glass. Right: Standard 2D grayscale misses them.">
+            <div class="case-stage-inner">
+              <img src="assets/case-watch-deflectometry.jpg" alt="Side-by-side comparison of smartwatch glossy display glass under phase deflectometry versus traditional 2D grayscale imaging" loading="lazy" decoding="async">
+            </div>
+          </button>
+          <div class="case-body">
+            <div class="case-meta">
+              <span>WEARABLES &middot; PHASE DEFLECTOMETRY</span>
+              <span class="case-zoom-hint">Click to zoom</span>
+            </div>
+            <h3>Smartwatch Mirror Glass</h3>
+            <p><span class="hl">Left: Deflectometry</span> reveals fine scratches invisible in <span class="hl">Right: 2D camera</span>.</p>
+          </div>
+        </article>
+
+        <!-- Case 2: Wearable Glue Seal OK vs NG -->
+        <article class="case-card" data-category="wearables">
+          <button type="button" class="case-stage-btn" data-zoom-src="assets/case-wearable-glue.jpg" data-zoom-title="Wearable Cover-Glass Glue Seal — OK vs. NG" data-zoom-caption="Top: Uniform waterproof adhesive bead (OK). Bottom: Missing glue dimple automatically flagged around the watch crown (NG).">
+            <div class="case-stage-inner">
+              <img src="assets/case-wearable-glue.jpg" alt="Macro optical inspection comparing OK uniform smartwatch cover-glass glue seal against NG missing glue dimple" loading="lazy" decoding="async">
+            </div>
+          </button>
+          <div class="case-body">
+            <div class="case-meta">
+              <span>WEARABLES &middot; GLUE SEAM AOI</span>
+              <span class="case-zoom-hint">Click to zoom</span>
+            </div>
+            <h3>Waterproof Glue Seal (OK vs. NG)</h3>
+            <p>Flags <span class="hl">missing glue, cuts, and shifts</span> along curved watch rims.</p>
+          </div>
+        </article>
+
+        <!-- Case 3: TWS Earphone Mesh -->
+        <article class="case-card" data-category="wearables">
+          <button type="button" class="case-stage-btn" data-zoom-src="assets/case-earphone-scratch.jpg" data-zoom-title="Wireless Earphone Mesh — Scratch &amp; Pit Detection" data-zoom-caption="Single-station 2.5D photometric stereo captures micro-scratches and pits across curved glossy plastic and metal mesh simultaneously.">
+            <div class="case-stage-inner">
+              <img src="assets/case-earphone-scratch.jpg" alt="Photometric stereo inspection highlighting scratches and micro-pits beside a wireless earphone acoustic mesh" loading="lazy" decoding="async">
+            </div>
+          </button>
+          <div class="case-body">
+            <div class="case-meta">
+              <span>WEARABLES &middot; 2.5D PHOTOMETRIC</span>
+              <span class="case-zoom-hint">Click to zoom</span>
+            </div>
+            <h3>Wireless Earphone Mesh</h3>
+            <p>Detects <span class="hl">scratches &amp; micro-pits</span> across curved mixed materials in one shot.</p>
+          </div>
+        </article>
+
+        <!-- Case 4: Smartphone Backplane Micro-Pit -->
+        <article class="case-card" data-category="smartphones">
+          <button type="button" class="case-stage-btn" data-zoom-src="assets/case-smartphone-backplane.jpg" data-zoom-title="Smartphone Backplane — 2D Glare vs. 2.5D Micro-Pit" data-zoom-caption="Left: Standard 2D image overwhelmed by specular glare and dust. Right: 2.5D NormMix normal map isolates the true micro-pit cleanly.">
+            <div class="case-stage-inner">
+              <img src="assets/case-smartphone-backplane.jpg" alt="Side-by-side smartphone backplane inspection comparing standard 2D glare against 2.5D false-color normal map isolating a micro-pit" loading="lazy" decoding="async">
+            </div>
+          </button>
+          <div class="case-body">
+            <div class="case-meta">
+              <span>SMARTPHONES &middot; 2.5D NORMMIX</span>
+              <span class="case-zoom-hint">Click to zoom</span>
+            </div>
+            <h3>Smartphone Backplane Micro-Pit</h3>
+            <p>Cuts through surface glare to <span class="hl">isolate true pits from dust</span>.</p>
+          </div>
+        </article>
+
+        <!-- Case 5: Personal Computing PCBA -->
+        <article class="case-card" data-category="computing">
+          <button type="button" class="case-stage-btn" data-zoom-src="assets/case-pcba-normmix.jpg" data-zoom-title="Personal Computing PCBA — 2.5D Surface Inspection" data-zoom-caption="False-color 2.5D normal mapping suppresses reflectivity differences across connectors, solder joints, and board traces to expose fine scratches.">
+            <div class="case-stage-inner">
+              <img src="assets/case-pcba-normmix.jpg" alt="False-color 2.5D photometric stereo normal map of a PCBA highlighting fine surface scratches across connectors and traces" loading="lazy" decoding="async">
+            </div>
+          </button>
+          <div class="case-body">
+            <div class="case-meta">
+              <span>PERSONAL COMPUTING &middot; PCBA 2.5D</span>
+              <span class="case-zoom-hint">Click to zoom</span>
+            </div>
+            <h3>PCBA Board &amp; Connector Surface</h3>
+            <p>Inspects <span class="hl">mixed-reflectivity boards</span> and connectors in a single pass.</p>
+          </div>
+        </article>
+
+        <!-- Case 6: Brushed Metal Enclosure -->
+        <article class="case-card" data-category="computing">
+          <button type="button" class="case-stage-btn" data-zoom-src="assets/case-brushed-metal.jpg" data-zoom-title="Brushed Metal Housing — Glue Residue, Pits &amp; Bumps" data-zoom-caption="Left: Raw brushed aluminum texture obscures small flaws. Right: Gradient surface imaging cleanly isolates glue residue, pits, and bumps.">
+            <div class="case-stage-inner">
+              <img src="assets/case-brushed-metal.jpg" alt="Comparison of raw brushed metal housing against gradient optical inspection revealing glue residue, pits, and bumps" loading="lazy" decoding="async">
+            </div>
+          </button>
+          <div class="case-body">
+            <div class="case-meta">
+              <span>PERSONAL COMPUTING &middot; METAL SHELL</span>
+              <span class="case-zoom-hint">Click to zoom</span>
+            </div>
+            <h3>Brushed Metal Enclosure</h3>
+            <p>Exposes <span class="hl">glue residue, pits &amp; bumps</span> hidden by brushed laptop textures.</p>
+          </div>
+        </article>
+
+        <!-- Case 7: Semiconductor BGA Topography -->
+        <article class="case-card" data-category="battery">
+          <button type="button" class="case-stage-btn" data-zoom-src="assets/case-bga-topography.jpg" data-zoom-title="Semiconductor BGA Topography (~3 µm Resolution)" data-zoom-caption="High-resolution photometric stereo topography maps dense BGA solder-ball arrays at ~3 µm resolution, pinpointing individual defective balls.">
+            <div class="case-stage-inner">
+              <img src="assets/case-bga-topography.jpg" alt="Photometric stereo surface topography of a BGA solder-ball array at approximately 3 micron resolution with defect circled" loading="lazy" decoding="async">
+            </div>
+          </button>
+          <div class="case-body">
+            <div class="case-meta">
+              <span>SEMICONDUCTOR &middot; ~3 &mu;m TOPOGRAPHY</span>
+              <span class="case-zoom-hint">Click to zoom</span>
+            </div>
+            <h3>BGA Solder-Ball Array</h3>
+            <p>Pinpoints single-ball flaws at <span class="hl">~3 &mu;m surface resolution</span>.</p>
+          </div>
+        </article>
+
+        <!-- Case 8: New Energy Pouch Battery Cell -->
+        <article class="case-card" data-category="battery">
+          <button type="button" class="case-stage-btn" data-zoom-src="assets/case-battery-pouch.jpg" data-zoom-title="Lithium-Ion Pouch Cell — 2.5D Surface &amp; Edge Dents" data-zoom-caption="Dual-channel NormMix (left) and UniMax (right) photometric stereo reveal subtle body dents and edge impressions on reflective pouch cells.">
+            <div class="case-stage-inner">
+              <img src="assets/case-battery-pouch.jpg" alt="Dual-channel NormMix and UniMax photometric stereo inspection showing surface and edge dents on a lithium-ion pouch battery cell" loading="lazy" decoding="async">
+            </div>
+          </button>
+          <div class="case-body">
+            <div class="case-meta">
+              <span>NEW ENERGY &middot; POUCH CELL 2.5D</span>
+              <span class="case-zoom-hint">Click to zoom</span>
+            </div>
+            <h3>Lithium-Ion Pouch Battery Cell</h3>
+            <p>Captures subtle <span class="hl">body &amp; edge dents</span> across reflective aluminum laminate.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="gallery-bench" aria-label="Verified optical inspection accuracy">
+        <span class="gallery-bench-title">Field-Verified Volume Production Optical Accuracy</span>
+        <div class="gallery-bench-metrics">
+          <span>Escape &lt; 0.2%</span>
+          <span>Overkill &lt; 1.8%</span>
+          <span>35+ Defect Types / Module</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Chapter 05: Global Scale & Cupertino Engineering -->
+  <section id="global-scale" class="brochure-band band-soft" aria-labelledby="heading-scale">
     <div class="container">
       <div class="delivery-grid">
         <div class="hardware-showcase">
@@ -1466,45 +1770,45 @@ button, input, select, textarea {
               decoding="async">
           </div>
           <div class="cert-line">
-            <strong>Certified Quality:</strong> ISO 9001 &middot; ISO 14001 &middot; ISO 45001 &middot; ISO 27001 &middot; SA8000
+            <strong>Certified:</strong> ISO 9001 &middot; 14001 &middot; 45001 &middot; 27001 &middot; SA8000
           </div>
         </div>
 
         <div>
           <div class="chapter-kicker">
-            <span class="chapter-num">04.</span>
-            <span>Silicon Valley Hub &amp; Global Scale</span>
+            <span class="chapter-num">05.</span>
+            <span>Global Scale</span>
           </div>
-          <h2 id="heading-scale" class="chapter-title">Local Cupertino engineering backed by public-company scale.</h2>
-          <p class="chapter-summary">Founded in 2019 in Cupertino, California, Rongcheer LLC is the wholly owned US subsidiary of Rongcheer Industrial Technology (SZSE: 301360) and the official US general agent for WeSpectra—supporting programs from feasibility trials through global ramp.</p>
+          <h2 id="heading-scale" class="chapter-title">Cupertino engineering. <em>Public-group backing.</em></h2>
+          <p class="chapter-summary">Wholly owned US subsidiary of China&rsquo;s publicly listed <span class="hl">Rongcheer Industrial Technology (SZSE: 301360)</span>, backed by a <span class="hl">proven, dependable industrial group</span>.</p>
 
           <div class="scale-grid" aria-label="Corporate scale metrics">
             <div class="scale-item">
               <span class="scale-val">35,000 m&sup2;</span>
-              <span class="scale-label">Manufacturing &amp; assembly campus</span>
+              <span class="scale-label">Manufacturing Campus</span>
             </div>
             <div class="scale-item">
               <span class="scale-val">837 Staff</span>
-              <span class="scale-label">Global team (~15% revenue in R&amp;D)</span>
+              <span class="scale-label">~15% Revenue in R&amp;D</span>
             </div>
             <div class="scale-item">
               <span class="scale-val">240 Patents</span>
-              <span class="scale-label">Plus 126 registered software copyrights</span>
+              <span class="scale-label">&amp; 126 Software Copyrights</span>
             </div>
             <div class="scale-item">
               <span class="scale-val">6&ndash;8 Weeks</span>
-              <span class="scale-label">Standard machine &amp; line delivery</span>
+              <span class="scale-label">Standard Delivery</span>
             </div>
           </div>
 
           <ul class="office-list" aria-label="US and global footprint">
             <li>
-              <strong>US Headquarters</strong>
-              <span>20863 Stevens Creek Blvd, Suite 450, Cupertino, CA 95014</span>
+              <strong>US HQ</strong>
+              <span>Cupertino, California (Est. 2019)</span>
             </li>
             <li>
-              <strong>Global Network</strong>
-              <span>Suzhou HQ &middot; Shenzhen &middot; Chengdu &middot; Hong Kong &middot; Vietnam &middot; India</span>
+              <strong>Global Hubs</strong>
+              <span>Suzhou &middot; Shenzhen &middot; Chengdu &middot; Hong Kong &middot; Vietnam &middot; India</span>
             </li>
           </ul>
         </div>
@@ -1512,43 +1816,41 @@ button, input, select, textarea {
 
       <div class="sector-strip" aria-labelledby="heading-sectors">
         <div class="sector-head">
-          <h3 id="heading-sectors">Four Core Industries Worldwide</h3>
+          <h3 id="heading-sectors">Four Core Industries</h3>
           <span>Metrology &middot; Inspection &middot; Function Test &middot; Automation</span>
         </div>
         <div class="sector-grid">
           <div class="sector-item">
-            <strong>Consumer Electronics</strong>
-            <p>Smart glasses, smartphone components, camera modules, and wireless charging.</p>
+            <strong>3C &amp; Personal Computing</strong>
+            <p>Wearables, smartphones, laptops, tablets &amp; peripherals</p>
           </div>
           <div class="sector-item">
             <strong>New Energy</strong>
-            <p>High-speed inspection and test systems for lithium-ion battery lines.</p>
+            <p>Lithium-ion battery cell &amp; module inspection</p>
           </div>
           <div class="sector-item">
             <strong>Semiconductor</strong>
-            <p>Precision automated production, metrology, and inline test equipment.</p>
+            <p>BGA topography, die &amp; precision test</p>
           </div>
           <div class="sector-item">
-            <strong>Solar &amp; Photovoltaics</strong>
-            <p>Optical inspection platforms for PV panels, silicon wafers, and perovskite.</p>
+            <strong>Solar &amp; PV</strong>
+            <p>Panels, wafers &amp; perovskite cells</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Chapter 05: Executive Consultation & Contact -->
-  <section id="contact" class="contact-band" aria-labelledby="heading-contact">
+  <!-- Chapter 06: Contact & Consultation -->
+  <section id="contact" class="contact-band band-white" aria-labelledby="heading-contact">
     <div class="container">
       <div class="contact-grid">
         <div>
           <div class="meta-line">
             <span>Cupertino, California</span>
-            <span class="meta-sep" aria-hidden="true">&middot;</span>
-            <span>Engineering Consultation</span>
           </div>
-          <h2 id="heading-contact" class="contact-title">Discuss your next production program with our US team.</h2>
-          <p class="contact-lead">Connect directly with our Cupertino office for part feasibility trials, equipment demonstrations, or multi-line ramp planning.</p>
+          <h2 id="heading-contact" class="contact-title">Talk to our <em>US engineering team</em>.</h2>
+          <p class="contact-lead">Sample evaluations, optical trials, and <span class="hl">multi-line ramp planning</span>.</p>
 
           <div class="direct-channels">
             <div class="channel-row">
@@ -1565,24 +1867,23 @@ button, input, select, textarea {
             </div>
           </div>
 
-          <button type="button" class="btn-outline-dark" id="print-brochure-bottom">Print / Save Digital Brochure PDF</button>
+          <button type="button" class="btn-outline" id="print-brochure-bottom">Save Digital Brochure PDF</button>
         </div>
 
         <div class="inquiry-card">
-          <h3>Request a Technical Consultation</h3>
-          <p>Routed directly to our Cupertino application engineering desk.</p>
+          <h3>Request a Consultation</h3>
 
           <form id="inquiry-form" novalidate>
             <div class="form-grid">
               <div class="form-grid-2">
                 <div class="field">
-                  <label for="inq-name">Full Name</label>
+                  <label for="inq-name">Name</label>
                   <input id="inq-name" name="name" type="text" autocomplete="name" required placeholder="Alex Morgan">
                   <span class="field-error" id="err-name" role="alert"></span>
                 </div>
                 <div class="field">
                   <label for="inq-email">Work Email</label>
-                  <input id="inq-email" name="email" type="email" autocomplete="email" required placeholder="alex.morgan@company.com">
+                  <input id="inq-email" name="email" type="email" autocomplete="email" required placeholder="alex@company.com">
                   <span class="field-error" id="err-email" role="alert"></span>
                 </div>
               </div>
@@ -1594,24 +1895,25 @@ button, input, select, textarea {
                   <span class="field-error" id="err-company" role="alert"></span>
                 </div>
                 <div class="field">
-                  <label for="inq-scenario">Application Focus</label>
+                  <label for="inq-scenario">Application</label>
                   <select id="inq-scenario" name="scenario">
-                    <option value="Smart Glasses Dispensing & Optical Assembly">Smart Glasses Dispensing &amp; Assembly</option>
-                    <option value="Smartphone Component AOI">Smartphone Component AOI</option>
-                    <option value="Automated Screwdriving & Fastening">Automated Screwdriving &amp; Fastening</option>
-                    <option value="Turnkey Assembly & Test Line">Turnkey Assembly &amp; Test Line</option>
+                    <option value="Smart Wearables Dispensing & Assembly">Smart Wearables</option>
+                    <option value="Smartphone Component AOI">Smartphone AOI</option>
+                    <option value="Personal Computing & 3C Assembly">Personal Computing &amp; 3C</option>
+                    <option value="2.5D Photometric / Deflectometry Vision">Optical Inspection Systems</option>
+                    <option value="Turnkey Assembly & Test Line">Turnkey Line Integration</option>
                   </select>
                 </div>
               </div>
 
               <div class="field">
-                <label for="inq-details">Project Overview</label>
-                <textarea id="inq-details" name="details" required placeholder="Share your target application, volume, or timeline."></textarea>
+                <label for="inq-details">Project Brief</label>
+                <textarea id="inq-details" name="details" required placeholder="Product category, target volume, or sample evaluation request."></textarea>
                 <span class="field-error" id="err-details" role="alert"></span>
               </div>
 
               <div class="form-actions">
-                <span class="form-note">Typical response within 1 business day.</span>
+                <span class="form-note">Response within 1 business day.</span>
                 <button type="submit" class="btn-primary">Send Inquiry</button>
               </div>
             </div>
@@ -1622,7 +1924,7 @@ button, input, select, textarea {
             <p id="confirmation-summary"></p>
             <div class="confirmation-actions">
               <a class="btn-primary" id="mailto-dispatch" href="mailto:Sales@rongcheerusa.com">Open in Email Client</a>
-              <button type="button" class="btn-outline-dark mt-0" id="reset-inquiry">Edit Inquiry</button>
+              <button type="button" class="btn-outline mt-0" id="reset-inquiry">Edit Inquiry</button>
             </div>
           </div>
         </div>
@@ -1633,16 +1935,30 @@ button, input, select, textarea {
 
 <footer class="site-footer">
   <div class="container footer-inner">
-    <span>&copy; 2026 Rongcheer LLC &middot; Subsidiary of Rongcheer Industrial Technology (SZSE: 301360) &middot; Cupertino, CA</span>
+    <span>&copy; 2026 Rongcheer LLC &middot; SZSE: 301360 &middot; Cupertino, CA</span>
     <div class="footer-links">
-      <a href="#smart-glasses">Smart Glasses</a>
-      <a href="#smartphone-aoi">Smartphone AOI</a>
-      <a href="#fastening">Fastening</a>
-      <a href="#global-scale">Global Scale</a>
+      <a href="#wearables">Wearables</a>
+      <a href="#smartphone-aoi">Smartphones</a>
+      <a href="#personal-computing">Personal Computing</a>
+      <a href="#inspection-cases">Inspection Cases</a>
       <a href="mailto:Sales@rongcheerusa.com">Sales@rongcheerusa.com</a>
     </div>
   </div>
 </footer>
+
+<!-- Inspection Image Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" aria-hidden="true">
+  <div class="lightbox-panel">
+    <div class="lightbox-bar">
+      <span class="lightbox-title" id="lightbox-title">Inspection Detail</span>
+      <button type="button" class="lightbox-close" id="lightbox-close">Close</button>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <div class="lightbox-caption" id="lightbox-caption"></div>
+  </div>
+</div>
 
 <script>
 (function () {
@@ -1654,7 +1970,7 @@ button, input, select, textarea {
   if (printTop) printTop.addEventListener('click', handlePrint);
   if (printBottom) printBottom.addEventListener('click', handlePrint);
 
-  // Subtle active navigation indicator on continuous scroll
+  // Active navigation indicator on scroll
   var navLinks = Array.prototype.slice.call(document.querySelectorAll('.primary-nav a'));
   var trackedSections = navLinks
     .map(function (link) {
@@ -1679,6 +1995,74 @@ button, input, select, textarea {
 
     trackedSections.forEach(function (item) { observer.observe(item.el); });
   }
+
+  // Real Inspection Gallery Filter Tabs
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var caseCards = Array.prototype.slice.call(document.querySelectorAll('.case-card'));
+
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var target = btn.getAttribute('data-filter');
+      filterBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      caseCards.forEach(function (card) {
+        var cat = card.getAttribute('data-category');
+        card.hidden = target !== 'all' && cat !== target;
+      });
+    });
+  });
+
+  // Inspection Image Zoom Lightbox
+  var lightbox = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightbox-img');
+  var lightboxTitle = document.getElementById('lightbox-title');
+  var lightboxCaption = document.getElementById('lightbox-caption');
+  var lightboxClose = document.getElementById('lightbox-close');
+  var lastFocused = null;
+
+  function openLightbox(src, title, caption) {
+    if (!lightbox) return;
+    lastFocused = document.activeElement;
+    lightboxImg.src = src;
+    lightboxImg.alt = title;
+    lightboxTitle.textContent = title;
+    lightboxCaption.textContent = caption;
+    lightbox.classList.add('is-open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    if (lightboxClose) lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    if (!lightbox) return;
+    lightbox.classList.remove('is-open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+  }
+
+  Array.prototype.slice.call(document.querySelectorAll('.case-stage-btn')).forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      openLightbox(
+        btn.getAttribute('data-zoom-src'),
+        btn.getAttribute('data-zoom-title'),
+        btn.getAttribute('data-zoom-caption')
+      );
+    });
+  });
+
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightbox) {
+    lightbox.addEventListener('click', function (e) {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && lightbox && lightbox.classList.contains('is-open')) {
+      closeLightbox();
+    }
+  });
 
   // Validated Engineering Consultation Form
   var form = document.getElementById('inquiry-form');
