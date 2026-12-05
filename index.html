@@ -87,7 +87,7 @@ button, input, select, textarea {
   width: 100%;
   max-width: 1180px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 20px;
 }
 
 /* Sticky Top Bar — Strict 3-Zone Contract on Crisp White */
@@ -95,26 +95,26 @@ button, input, select, textarea {
   position: sticky;
   top: 0;
   z-index: 40;
-  background: rgba(255, 255, 255, 0.94);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--line);
 }
 
 .header-inner {
-  height: 64px;
+  height: 56px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 28px;
+  gap: 20px;
 }
 
 .brand-link {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-family: var(--display);
-  font-size: 18px;
+  font-size: 16.5px;
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -123,8 +123,8 @@ button, input, select, textarea {
 }
 
 .brand-link img {
-  width: 28px;
-  height: 28px;
+  width: 24px;
+  height: 24px;
   object-fit: contain;
 }
 
@@ -155,11 +155,11 @@ button, input, select, textarea {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 9px 18px;
-  min-height: 40px;
+  padding: 7px 14px;
+  min-height: 36px;
   background: var(--brand);
   color: #ffffff;
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 600;
   border-radius: var(--radius-md);
   white-space: nowrap;
@@ -175,17 +175,17 @@ button, input, select, textarea {
   transform: translateY(1px);
 }
 
-/* Executive Cover Band — Crisp Pure White */
+/* Executive Cover Band — Mobile-First Crisp Pure White */
 .cover-band {
   background: var(--bg);
-  padding: 40px 0 44px;
+  padding: 24px 0 32px;
   border-bottom: 1px solid var(--line);
 }
 
 .cover-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 32px;
+  gap: 20px;
   align-items: stretch;
 }
 
@@ -199,26 +199,27 @@ button, input, select, textarea {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 8px;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--brand);
-  margin-bottom: 14px;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--muted);
+  margin-bottom: 10px;
 }
 
 .meta-sep {
-  opacity: 0.45;
+  opacity: 0.55;
 }
 
 .cover-title {
   font-family: var(--display);
-  font-size: clamp(2.1rem, 3.7vw, 3.15rem);
+  font-size: clamp(1.85rem, 6.8vw, 3.05rem);
   font-weight: 700;
-  line-height: 1.1;
+  line-height: 1.12;
   letter-spacing: -0.03em;
   color: var(--ink);
   text-wrap: balance;
-  max-width: 17ch;
+  max-width: 15ch;
 }
 
 .cover-title em,
@@ -229,28 +230,29 @@ button, input, select, textarea {
 }
 
 .cover-lead {
-  margin-top: 16px;
-  font-size: 16px;
-  line-height: 1.62;
+  margin-top: 10px;
+  font-size: 14.5px;
+  line-height: 1.5;
   color: var(--body);
-  max-width: 48ch;
+  max-width: 44ch;
 }
 
-/* Tasteful Text Highlight */
+/* Crisp Editorial Text Highlight — Zero Boxy Background */
 .hl {
   font-weight: 600;
   color: var(--brand);
-  background: var(--brand-tint);
-  padding: 1px 5px;
-  border-radius: 4px;
 }
 
 .cover-actions {
-  margin-top: 26px;
+  margin-top: 16px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 14px 22px;
+  gap: 12px 20px;
+}
+
+.cover-cta-desktop {
+  display: none;
 }
 
 .btn-primary {
@@ -341,10 +343,9 @@ button, input, select, textarea {
   position: relative;
   width: 100%;
   overflow: hidden;
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--line);
-  background: var(--bg-stage);
-  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.06);
+  border-radius: 10px;
+  background: var(--bg);
+  box-shadow: 0 2px 16px rgba(15, 23, 42, 0.06);
   flex: 1 1 auto;
 }
 
@@ -385,28 +386,27 @@ button, input, select, textarea {
   display: flex;
 }
 
-/* Cover Executive Proof Strip */
+/* Cover Executive Proof Strip — Clean Hairline on Pure White */
 .proof-strip {
-  margin-top: 32px;
-  padding: 22px 24px;
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--line);
-  background: var(--bg-soft);
+  margin-top: 22px;
+  padding: 18px 0 0;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 20px 24px;
+  gap: 16px 20px;
 }
 
 .proof-item {
   display: flex;
   flex-direction: column;
-  gap: 3px;
+  gap: 2px;
 }
 
 .proof-value {
   font-family: var(--mono);
   font-variant-numeric: tabular-nums;
-  font-size: clamp(1.2rem, 1.9vw, 1.55rem);
+  font-size: clamp(1.05rem, 4.2vw, 1.45rem);
   font-weight: 600;
   letter-spacing: -0.02em;
   line-height: 1.2;
@@ -414,15 +414,15 @@ button, input, select, textarea {
 }
 
 .proof-label {
-  font-size: 13px;
-  line-height: 1.4;
-  color: var(--body);
+  font-size: 12.5px;
+  line-height: 1.35;
+  color: var(--muted);
 }
 
 /* Unified Crisp White Bands with Hairline Dividers */
 .brochure-band {
-  padding: 64px 0;
-  scroll-margin-top: 68px;
+  padding: 44px 0;
+  scroll-margin-top: 60px;
   background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
@@ -557,24 +557,33 @@ button, input, select, textarea {
 
 .filter-bar {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
   gap: 8px;
+  padding-bottom: 2px;
+}
+
+.filter-bar::-webkit-scrollbar {
+  display: none;
 }
 
 .filter-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  min-height: 38px;
-  padding: 7px 14px;
+  min-height: 36px;
+  padding: 6px 13px;
   border-radius: var(--radius-md);
   border: 1px solid var(--line-strong);
   background: var(--bg);
   color: var(--body);
-  font-size: 13.5px;
+  font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
+  flex-shrink: 0;
   transition: background-color 160ms var(--ease), color 160ms var(--ease), border-color 160ms var(--ease);
 }
 
@@ -592,61 +601,63 @@ button, input, select, textarea {
 .cases-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 22px;
+  gap: 28px;
+  align-items: start;
 }
 
+/* Seamless Gallery Cards — Zero Gray/Blue Outer Mat */
 .case-card {
   display: flex;
   flex-direction: column;
   background: var(--bg);
-  border: 1px solid var(--line);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  transition: border-color 180ms var(--ease), box-shadow 180ms var(--ease);
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
 }
 
 .case-card[hidden] {
   display: none;
 }
 
-.case-card:hover {
-  border-color: rgba(48, 89, 162, 0.42);
-  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.07);
-}
-
 .case-stage-btn {
   display: block;
   width: 100%;
   border: 0;
-  padding: 12px;
-  background: var(--bg-stage);
-  border-bottom: 1px solid var(--line);
+  padding: 0;
+  background: var(--bg);
   cursor: zoom-in;
   position: relative;
+  border-radius: 8px;
+  overflow: hidden;
 }
 
 .case-stage-inner {
   width: 100%;
-  aspect-ratio: 16 / 10;
   display: flex;
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  border-radius: 6px;
-  background: #ffffff;
+  border-radius: 8px;
+  background: var(--bg);
 }
 
 .case-stage-inner img {
   width: 100%;
-  height: 100%;
+  height: auto;
+  max-height: 340px;
   object-fit: contain;
+  border-radius: 8px;
+  transition: transform 240ms var(--ease);
+}
+
+.case-stage-btn:hover img {
+  transform: scale(1.015);
 }
 
 .case-body {
-  padding: 16px 18px 18px;
+  padding: 12px 2px 0;
   display: flex;
   flex-direction: column;
-  gap: 5px;
+  gap: 4px;
 }
 
 .case-meta {
@@ -655,7 +666,7 @@ button, input, select, textarea {
   justify-content: space-between;
   gap: 12px;
   font-family: var(--mono);
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 600;
   color: var(--brand);
 }
@@ -777,8 +788,8 @@ button, input, select, textarea {
 }
 
 .lightbox-stage {
-  padding: 20px;
-  background: var(--bg-stage);
+  padding: 16px;
+  background: var(--bg);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -806,25 +817,20 @@ button, input, select, textarea {
 .delivery-grid {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 36px;
+  gap: 28px;
   align-items: center;
 }
 
 .hardware-showcase {
-  border-radius: var(--radius-lg);
-  border: 1px solid var(--line);
-  background: var(--bg-soft);
-  padding: 22px;
+  background: var(--bg);
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 12px;
 }
 
 .hardware-stage {
-  background: #ffffff;
-  border: 1px solid var(--line);
-  border-radius: var(--radius-md);
-  padding: 24px;
+  background: var(--bg);
+  padding: 8px 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1007,15 +1013,15 @@ button, input, select, textarea {
 
 .channel-row {
   display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 16px;
-  padding: 14px 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 13px 0;
   border-bottom: 1px solid var(--line);
 }
 
 .channel-label {
-  font-size: 13px;
+  font-size: 12.5px;
   color: var(--muted);
   white-space: nowrap;
 }
@@ -1039,7 +1045,7 @@ button, input, select, textarea {
   font-size: 13px;
   font-weight: 500;
   color: var(--ink);
-  text-align: right;
+  text-align: left;
   line-height: 1.45;
 }
 
@@ -1192,9 +1198,36 @@ button, input, select, textarea {
 }
 
 /* Responsive Desktop Layout */
+@media (min-width: 600px) {
+  .channel-row {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 16px;
+  }
+  .channel-text {
+    text-align: right;
+  }
+}
+
 @media (min-width: 700px) {
+  .container {
+    padding: 0 24px;
+  }
+  .filter-bar {
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
   .cases-grid {
     grid-template-columns: repeat(2, 1fr);
+    gap: 32px 28px;
+  }
+  .case-stage-inner {
+    aspect-ratio: 16 / 10;
+  }
+  .case-stage-inner img {
+    height: 100%;
+    max-height: none;
   }
   .sector-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1202,8 +1235,27 @@ button, input, select, textarea {
 }
 
 @media (min-width: 900px) {
+  .header-inner {
+    height: 64px;
+  }
+  .brand-link {
+    font-size: 18px;
+    gap: 10px;
+  }
+  .brand-link img {
+    width: 28px;
+    height: 28px;
+  }
+  .header-action {
+    padding: 9px 18px;
+    min-height: 40px;
+    font-size: 13.5px;
+  }
   .primary-nav {
     display: flex;
+  }
+  .cover-cta-desktop {
+    display: inline-flex;
   }
 
   .cover-band {
@@ -1217,9 +1269,10 @@ button, input, select, textarea {
   }
 
   .proof-strip {
+    margin-top: 32px;
+    padding: 22px 0 0;
     grid-template-columns: repeat(4, 1fr);
     gap: 0;
-    padding: 22px 28px;
   }
 
   .proof-item {
@@ -1346,17 +1399,15 @@ button, input, select, textarea {
       <div class="cover-grid">
         <div class="cover-copy">
           <div class="meta-line">
-            <span>Precision Automation</span>
-            <span class="meta-sep" aria-hidden="true">&middot;</span>
-            <span>Optical Inspection</span>
-            <span class="meta-sep" aria-hidden="true">&middot;</span>
             <span>Cupertino, CA</span>
+            <span class="meta-sep" aria-hidden="true">&middot;</span>
+            <span>SZSE: 301360</span>
           </div>
-          <h1 id="cover-heading" class="cover-title">Precision automation for <em>wearables, smartphones &amp; personal computing</em>.</h1>
-          <p class="cover-lead">Automated dispensing, optical inspection, and assembly lines for <span class="hl">3C mass production</span>.</p>
+          <h1 id="cover-heading" class="cover-title">Precision automation for <em>3C &amp; smart devices.</em></h1>
+          <p class="cover-lead">Wearables &middot; Smartphones &middot; Personal Computing</p>
           <div class="cover-actions">
-            <a class="btn-primary" href="#contact">Schedule Consultation</a>
-            <button type="button" class="btn-link" id="print-brochure-top">Save Brochure PDF</button>
+            <a class="btn-primary cover-cta-desktop" href="#contact">Schedule Consultation</a>
+            <a class="btn-link" href="#inspection-cases">Explore Real Cases &rarr;</a>
           </div>
         </div>
 
@@ -1380,7 +1431,7 @@ button, input, select, textarea {
       <div class="proof-strip" aria-label="Company highlights">
         <div class="proof-item">
           <span class="proof-value">SZSE: 301360</span>
-          <span class="proof-label">China-Listed Parent Group</span>
+          <span class="proof-label">China-Listed Parent</span>
         </div>
         <div class="proof-item">
           <span class="proof-value">98&ndash;99.5%</span>
@@ -1388,11 +1439,11 @@ button, input, select, textarea {
         </div>
         <div class="proof-item">
           <span class="proof-value">Since 2011</span>
-          <span class="proof-label">Precision Automation</span>
+          <span class="proof-label">Automation Expert</span>
         </div>
         <div class="proof-item">
           <span class="proof-value">Cupertino, CA</span>
-          <span class="proof-label">US Engineering Hub</span>
+          <span class="proof-label">US Engineering</span>
         </div>
       </div>
     </div>
