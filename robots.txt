@@ -22,4 +22,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://rongcheerusa.com/sitemap.xml
+Sitemap: https://www.rongcheerusa.com/sitemap.xml
