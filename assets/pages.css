@@ -55,8 +55,6 @@
 .compare-table td a:hover{text-decoration:underline}
 .sub-band .two-col+.spec-note,.sub-band .table-wrap+.spec-note{margin-top:16px}
 .sub-band .plain-list+.table-wrap{margin-top:22px}
-/* STAGING ONLY: items engineering must confirm before release */
-.tbc{background:#fff1a8;color:#5c4a00;border:1px solid #e6d27a;border-radius:4px;padding:0 5px;font-size:12px;font-weight:600;letter-spacing:.04em;font-family:var(--mono,monospace)}
 .solutions-band .solutions-sub{margin-top:30px}
 @media (max-width:640px){
 .compare-table{min-width:0}
