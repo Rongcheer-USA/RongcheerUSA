@@ -1,0 +1,28 @@
+# Rongcheer USA
+
+> Rongcheer USA (Rongcheer LLC) is the wholly owned US subsidiary of Rongcheer Industrial Technology (Suzhou) Co., Ltd., listed on the Shenzhen Stock Exchange (SZSE: 301360). It builds precision automation, machine vision inspection (AOI), automated dispensing, and servo fastening equipment, plus turnkey assembly and test lines, for manufacturers of smart wearables, smartphones, and personal computing devices.
+
+## Company facts
+- Name: Rongcheer USA (legal entity: Rongcheer LLC), US office established 2019
+- Parent company: Rongcheer Industrial Technology (Suzhou) Co., Ltd. (SZSE: 301360), automation specialist since 2011
+- Group scale: 35,000 m² manufacturing campus, 837 staff, about 15% of revenue invested in R&D, 240 patents and 126 software copyrights
+- Certifications: ISO 9001, ISO 14001, ISO 45001, ISO 27001, SA8000
+- US office: 20863 Stevens Creek Blvd, Ste 450, Cupertino, CA 95014
+- Website: https://www.rongcheerusa.com
+- Sales and RFQs: Sales@rongcheerusa.com
+- Standard delivery: 6–8 weeks
+
+## Capabilities
+- Automated optical inspection (AOI): multi-angle optical imaging, 2.5D photometric stereo and deflectometry, inline metrology and sorting; in volume production, defect escape below 0.2% and overkill below 1.8%
+- Automated precision dispensing: 5-axis micro-dispensing with vision-guided alignment and glue-seam verification
+- Servo screw fastening: multi-axis servo fastening with vision-guided torque control and inline traceability, for laptops, tablets, PCs and keyboards
+- Turnkey assembly and test lines: modular robotic cells with inline optical inspection
+
+## Industries served
+- Smart wearables: smartwatches, smart rings, wristbands, wireless earphones, AR eyewear
+- Smartphones and smartphone components
+- Personal computing and 3C electronics: laptops, tablets, PCs, keyboards
+- The parent group also serves new energy, semiconductor, and solar/PV manufacturing
+
+## Contact
+- Request a quote or engineering consultation: https://www.rongcheerusa.com/#contact
