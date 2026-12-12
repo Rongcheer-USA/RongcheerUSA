@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Screw Float Detection: Catching Raised and Unseated Screws | Rongcheer USA</title>
+<meta name="description" content="What screw float is, why screws float, and how to detect raised or unseated screws inline: torque-angle analysis, servo seating depth, laser height and 3D vision compared, from Rongcheer USA.">
+<!-- STAGING ONLY (phase2test): remove the robots tag below before merging to main -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://www.rongcheerusa.com/screw-float-detection">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Rongcheer USA">
+<meta property="og:title" content="Screw Float Detection: Catching Raised and Unseated Screws | Rongcheer USA">
+<meta property="og:description" content="What screw float is, why screws float, and how to detect raised or unseated screws inline: torque-angle analysis, servo seating depth, laser height and 3D vision compared, from Rongcheer USA.">
+<meta property="og:image" content="https://www.rongcheerusa.com/og.jpg">
+<meta property="og:url" content="https://www.rongcheerusa.com/screw-float-detection">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/assets/favicon.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/pages.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TechArticle",
+  "headline": "Screw float detection: catching raised and unseated screws before they leave the line",
+  "description": "What screw float is, why screws float, and how to detect raised or unseated screws inline: torque-angle analysis, servo seating depth, laser height and 3D vision compared, from Rongcheer USA.",
+  "url": "https://www.rongcheerusa.com/screw-float-detection",
+  "image": "https://www.rongcheerusa.com/assets/automated-screwdriving.jpg",
+  "about": "Screw float detection in automated screw fastening",
+  "author": {
+    "@type": "Organization",
+    "@id": "https://www.rongcheerusa.com/#organization",
+    "name": "Rongcheer USA",
+    "url": "https://www.rongcheerusa.com/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "@id": "https://www.rongcheerusa.com/#organization",
+    "name": "Rongcheer USA",
+    "url": "https://www.rongcheerusa.com/"
+  },
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "inLanguage": "en"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What counts as a floating screw?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A screw whose head is not fully seated against the part after fastening. The acceptance limit comes from the product drawing and is usually stated as a maximum head height above the surface or a maximum gap under the head."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can torque monitoring alone detect screw float?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not reliably. A torque window passes any screw that reaches target torque, and most floating screws do reach it early. Torque-angle analysis catches many of the causes, such as cross-threading, but a direct seating-depth or height measurement is the dependable confirmation."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it better to check in the fastening station or after it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Both have a place. In-process depth and torque-angle checks cost no extra cycle time and stop a bad screw immediately. A post-fastening laser or 3D vision check sees every screw on the finished part, including missing or tilted screws, and keeps an image record."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can float detection be added to an existing line?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually. A post-fastening height or 3D vision station can be added as a separate step. In-process depth monitoring needs servo screwdrivers with position feedback. Send drawings and sample parts and our US engineering team will evaluate the options."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://www.rongcheerusa.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Screw Float Detection",
+      "item": "https://www.rongcheerusa.com/screw-float-detection"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-link" href="/">
+      <img src="/assets/mark.png" alt="Rongcheer USA logo" width="28" height="28">
+      <span>Rongcheer USA</span>
+    </a>
+    <nav class="primary-nav" aria-label="Primary">
+      <div class="nav-group"><button type="button" aria-expanded="false" aria-haspopup="true">Solutions</button>
+          <div class="nav-menu">
+          <span class="nav-label">Inspection</span>
+          <a href="/3d-aoi-inspection-usa">3D AOI Inspection Systems</a>
+          <a href="/avi-cosmetic-inspection">AVI Cosmetic &amp; Surface Defect Inspection</a>
+          <a href="/photometric-stereo-vision">Photometric Stereo Vision Solutions</a>
+          <span class="nav-label">Assembly, fastening &amp; dispensing</span>
+          <a href="/automated-screw-fastening">Automated Screw Fastening Systems</a>
+          <a href="/screw-float-detection">Screw Float Detection</a>
+          <a href="/precision-dispensing-bonding">Precision Dispensing &amp; Adhesive Bonding</a>
+          <a href="/vision-guided-alignment">Vision-Guided Alignment Assembly</a>
+          <a href="/robotic-assembly-cells">Robotic Assembly Cells &amp; Turnkey Lines</a>
+          <a href="/smart-glasses-manufacturing">Smart Glasses &amp; AR Eyewear Manufacturing</a>
+          </div></div>
+      <a href="/#wearables">Wearables</a>
+      <a href="/#smartphone-aoi">Smartphones</a>
+      <a href="/#inspection-cases">Inspection Cases</a>
+      <a href="/#global-scale">Global Scale</a>
+    </nav>
+    <a class="header-action" href="/#contact">Contact Us</a>
+  </div>
+</header>
+<main id="top">
+  <section class="sub-hero" aria-labelledby="h1">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><span>Solutions</span></li><li aria-current="page">Screw Float Detection</li></ol></nav>
+      <div class="cover-grid">
+        <div class="cover-copy">
+          <div class="meta-line"><span>Screw fastening</span><span class="meta-sep" aria-hidden="true">&middot;</span><span>Inline quality</span><span class="meta-sep" aria-hidden="true">&middot;</span><span>US engineering support</span></div>
+          <h1 id="h1" class="cover-title">Screw float detection: catching raised and unseated screws before they leave the line</h1>
+          <p class="cover-lead">A floating screw (also called a raised, high or unseated screw) reaches its target torque but stops short of full seating, leaving a gap under the screw head. Torque alone often cannot see it. Reliable inline detection also checks how deep each screw went: by tracking the screwdriver&rsquo;s seating depth, by analyzing the torque-angle curve, or by measuring head height after fastening with a laser or 3D vision sensor.</p>
+          <div class="cover-actions">
+            <a class="btn-primary" href="/#contact">Request a Quote / Engineering Consultation</a>
+            <a class="btn-link" href="#faq">Engineering FAQ</a>
+          </div>
+        </div>
+        <figure class="figure-block"><div class="media-frame media-frame--16-9"><img src="/assets/automated-screwdriving.jpg" alt="Automated screwdriving station with servo screwdrivers fastening electronics enclosures on a conveyor" loading="eager" decoding="async"></div></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="sub-band band-soft" aria-labelledby="h-why">
+    <div class="container">
+      <h2 id="h-why">Why screws float</h2>
+      <p class="band-intro">A screwdriver stops when it reaches target torque. Anything that makes torque rise before the head is seated produces a screw that passes a torque check but is not tight against the part.</p>
+      <div class="two-col">
+        <div><h3>Common causes</h3><ul class="plain-list"><li>Cross-threading from a hole offset or a tilted bit at the start of the run</li><li>Debris, burrs or plating build-up in the threaded hole or insert</li><li>Wrong screw length or mixed screws in the feeder</li><li>Damaged threads on the screw or in the boss</li><li>Parts not fully clamped, or a cable, gasket or label trapped under the head</li><li>Friction variation from thread-locking patches or coatings</li></ul></div>
+        <div><h3>What a floating screw causes downstream</h3><ul class="plain-list"><li>Loose or rattling parts and failed drop or vibration tests</li><li>Poor electrical grounding through the fastener</li><li>Visible gaps and cosmetic rejects on enclosures</li><li>Screws that back out in the field</li><li>Rework that damages threads or finished surfaces</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sub-band" aria-labelledby="h-methods">
+    <div class="container">
+      <h2 id="h-methods">Screw float detection methods compared</h2>
+      <p class="band-intro">There are five common ways to catch a floating screw. They differ in what they actually measure, and in whether they add a station to the line.</p>
+      <div class="table-wrap">
+        <table class="spec-table compare-table">
+          <thead><tr><th scope="col">Method</th><th scope="col">How it works</th><th scope="col">Strengths</th><th scope="col">Limits</th></tr></thead>
+          <tbody>
+          <tr><th scope="row">Torque window only</th><td data-label="How it works">Checks that final torque falls inside limits</td><td data-label="Strengths">No extra hardware</td><td data-label="Limits">Misses float whenever torque rises early, which is the usual cause</td></tr>
+          <tr><th scope="row">Torque-angle curve analysis</th><td data-label="How it works">Compares the torque-versus-rotation curve of each screw with a reference curve</td><td data-label="Strengths">No extra sensor; flags cross-threading, stripping and too few turns</td><td data-label="Limits">Indirect: it infers seating rather than measuring it</td></tr>
+          <tr><th scope="row">Servo seating depth</th><td data-label="How it works">Records the driver&rsquo;s axial position when final torque is reached and compares it with the expected seated depth</td><td data-label="Strengths">Direct per-screw depth in the same station, with no added cycle time</td><td data-label="Limits">Needs a stable part datum and a calibrated Z reference</td></tr>
+          <tr><th scope="row">Laser height after fastening</th><td data-label="How it works">A displacement sensor measures head height relative to the surrounding surface</td><td data-label="Strengths">Accurate and simple</td><td data-label="Limits">One point per reading; adds a move or a station</td></tr>
+          <tr><th scope="row">3D vision after fastening</th><td data-label="How it works">A 3D sensor measures height and tilt of every screw head in one capture</td><td data-label="Strengths">Full-part coverage; also finds missing, tilted or wrong screws; images are kept</td><td data-label="Limits">Extra station and cost; deep counterbores can be shadowed</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="spec-note">For high-volume electronics, the dependable pattern is in-process monitoring at every screw (torque-angle plus seating depth), followed by a post-fastening height check where a floating screw would become a field failure or a cosmetic reject.</p>
+    </div>
+  </section>
+
+  <section class="sub-band band-soft" aria-labelledby="h-rc">
+    <div class="container">
+      <h2 id="h-rc">How Rongcheer approaches screw float</h2>
+      <ul class="capability-list"><li><h3>Servo fastening with vision guidance</h3><p>Rongcheer fastening cells use multi-axis servo screwdrivers with vision-guided positioning and torque control, which removes the hole offset that starts most cross-threaded screws.</p></li><li><h3>Every screw recorded</h3><p>Fastening lines run with 100% inline torque and test traceability, so each result can be traced to the unit it was driven into.</p></li><li><h3>Height checked optically where it matters</h3><p>Where a raised screw is a cosmetic or functional risk, a post-fastening height check can be added using the same optical inspection technology as our 3D AOI systems. <mark class="tbc" title="Engineering to confirm before this page goes live">TBC</mark></p></li></ul>
+      <p class="spec-note">Engineering note for this draft: confirm which float detection methods (torque-angle, servo depth, laser, 3D vision) Rongcheer&rsquo;s standard fastening cell uses. <mark class="tbc" title="Engineering to confirm before this page goes live">TBC</mark></p>
+    </div>
+  </section>
+
+  <section class="sub-band" aria-labelledby="h-spec">
+    <div class="container">
+      <h2 id="h-spec">Typical specifications</h2>
+      <p class="band-intro">Final values are confirmed on your parts during a sample evaluation.</p>
+      <div class="table-wrap">
+        <table class="spec-table">
+          <tbody>
+          <tr><th scope="row">Float detection threshold</th><td><mark class="tbc" title="Engineering to confirm before this page goes live">TBC</mark></td></tr>
+          <tr><th scope="row">Seating depth resolution</th><td><mark class="tbc" title="Engineering to confirm before this page goes live">TBC</mark></td></tr>
+          <tr><th scope="row">Screw sizes supported</th><td><mark class="tbc" title="Engineering to confirm before this page goes live">TBC</mark></td></tr>
+          <tr><th scope="row">Cycle time per screw</th><td><mark class="tbc" title="Engineering to confirm before this page goes live">TBC</mark></td></tr>
+          <tr><th scope="row">Traceability</th><td>100% inline torque and test records per unit</td></tr>
+          <tr><th scope="row">Integrated line OEE</th><td>99% on integrated personal-computing lines</td></tr>
+          <tr><th scope="row">Standard delivery</th><td>6&ndash;8 weeks</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sub-band" id="faq" aria-labelledby="h-faq">
+    <div class="container">
+      <h2 id="h-faq">Engineering FAQ</h2>
+      <div class="faq">
+      <div><h3>What counts as a floating screw?</h3><p>A screw whose head is not fully seated against the part after fastening. The acceptance limit comes from the product drawing and is usually stated as a maximum head height above the surface or a maximum gap under the head.</p></div>
+      <div><h3>Can torque monitoring alone detect screw float?</h3><p>Not reliably. A torque window passes any screw that reaches target torque, and most floating screws do reach it early. Torque-angle analysis catches many of the causes, such as cross-threading, but a direct seating-depth or height measurement is the dependable confirmation.</p></div>
+      <div><h3>Is it better to check in the fastening station or after it?</h3><p>Both have a place. In-process depth and torque-angle checks cost no extra cycle time and stop a bad screw immediately. A post-fastening laser or 3D vision check sees every screw on the finished part, including missing or tilted screws, and keeps an image record.</p></div>
+      <div><h3>Can float detection be added to an existing line?</h3><p>Usually. A post-fastening height or 3D vision station can be added as a separate step. In-process depth monitoring needs servo screwdrivers with position feedback. Send drawings and sample parts and our US engineering team will evaluate the options.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sub-band band-soft" aria-labelledby="h-rel">
+    <div class="container">
+      <h2 id="h-rel">Related solutions</h2>
+      <div class="related"><a class="solution-card" href="/automated-screw-fastening"><h3>Automated Screw Fastening Systems</h3><p>Multi-axis servo fastening with vision-guided torque control.</p><span>View solution</span></a><a class="solution-card" href="/3d-aoi-inspection-usa"><h3>3D AOI Inspection Systems</h3><p>Height, flatness and volume measurement in one station.</p><span>View solution</span></a></div>
+      <div class="datasheet-box"><div><strong>Talk to our US engineering team</strong><p>Send drawings or sample parts for an evaluation. Call +1-669-241-9275 or request a quote.</p></div>
+      <a class="btn-primary" href="mailto:Sales@rongcheerusa.com?subject=Quote%20Request%20-%20Screw%20Float%20Detection">Request a Quote / Engineering Consultation</a></div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span>&copy; 2026 Rongcheer LLC &middot; SZSE: 301360 &middot; Cupertino, CA</span>
+    <div class="footer-links">
+      <a href="/3d-aoi-inspection-usa">3D AOI</a>
+      <a href="/avi-cosmetic-inspection">AVI Inspection</a>
+      <a href="/photometric-stereo-vision">Photometric Stereo</a>
+      <a href="/automated-screw-fastening">Screw Fastening</a>
+      <a href="/screw-float-detection">Screw Float Detection</a>
+      <a href="/precision-dispensing-bonding">Dispensing &amp; Bonding</a>
+      <a href="/vision-guided-alignment">Vision Alignment</a>
+      <a href="/robotic-assembly-cells">Robotic Assembly</a>
+      <a href="/smart-glasses-manufacturing">Smart Glasses</a>
+      <a href="/#contact">Contact</a>
+      <a href="mailto:Sales@rongcheerusa.com">Sales@rongcheerusa.com</a>
+    </div>
+  </div>
+</footer>
+<script src="/assets/pages.js"></script>
+</body>
+</html>

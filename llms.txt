@@ -17,7 +17,12 @@
 - [3D AOI Optical Inspection Systems](https://www.rongcheerusa.com/3d-aoi-inspection-usa): height, flatness and volume measurement with defect detection
 - [AVI Cosmetic & Surface Defect Inspection](https://www.rongcheerusa.com/avi-cosmetic-inspection): automated detection of scratches, pits, dents and glue residue
 - [Photometric Stereo Vision Solutions](https://www.rongcheerusa.com/photometric-stereo-vision): 2.5D photometric stereo and phase deflectometry for reflective surfaces
-- Also offered: 5-axis micro-dispensing and assembly, servo fastening, turnkey assembly and test lines (see https://www.rongcheerusa.com)
+- [Automated Screw Fastening Systems](https://www.rongcheerusa.com/automated-screw-fastening): Multi-axis servo fastening with vision-guided torque control.
+- [Screw Float Detection](https://www.rongcheerusa.com/screw-float-detection): How to catch raised and unseated screws inline.
+- [Precision Dispensing & Adhesive Bonding](https://www.rongcheerusa.com/precision-dispensing-bonding): 5-axis micro-dispensing with inline glue-seam checks.
+- [Vision-Guided Alignment Assembly](https://www.rongcheerusa.com/vision-guided-alignment): Place precision parts by what the camera sees.
+- [Robotic Assembly Cells & Turnkey Lines](https://www.rongcheerusa.com/robotic-assembly-cells): Dispensing, assembly, fastening and test in one line.
+- [Smart Glasses & AR Eyewear Manufacturing](https://www.rongcheerusa.com/smart-glasses-manufacturing): Assembly, dispensing and inspection for eyewear.
 
 ## Industries served
 - Smart wearables (smartwatches, rings, earphones, AR/VR eyewear)
