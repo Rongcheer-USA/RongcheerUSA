@@ -46,7 +46,12 @@
 .sub-hero .btn-primary,.datasheet-box .btn-primary{white-space:normal;text-align:center;max-width:100%}
 .cover-actions{flex-wrap:wrap}
 /* Topic pages (screw fastening, dispensing, alignment, smart glasses, robotic cells) */
-.nav-label{display:block;padding:10px 12px 4px;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.nav-label{display:flex;align-items:center;gap:8px;margin:2px 0 4px;padding:8px 12px;border-radius:6px;background:var(--brand-tint);font-family:var(--display);font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--brand)}
+.nav-label::before{content:"";width:3px;height:12px;border-radius:2px;background:var(--brand)}
+.nav-menu a+.nav-label{margin-top:10px;position:relative}
+.nav-menu a+.nav-label::after{content:"";position:absolute;left:0;right:0;top:-6px;border-top:1px solid var(--line)}
+.nav-menu a{color:var(--ink)!important;font-size:14.5px;font-weight:500;padding-left:23px!important}
+.nav-menu a:hover{color:var(--brand)!important}
 .nav-menu{max-height:80vh;overflow-y:auto}
 .compare-table th{width:auto}
 .compare-table thead th{background:var(--bg-stage);font-size:14px}
@@ -67,3 +72,4 @@
 .compare-table td:last-child{padding-bottom:14px}
 .compare-table td[data-label]::before{content:attr(data-label);display:block;font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:2px}
 }
+.nav-menu{min-width:340px}
