@@ -1,6 +1,6 @@
 # Rongcheer USA
 
-> Rongcheer USA (Rongcheer LLC) is the Cupertino, California subsidiary of Rongcheer Industrial Technology (Suzhou) Co., Ltd. (SZSE: 301360). It supplies precision automation, 3D AOI and AVI machine vision inspection, and turnkey assembly lines to North American manufacturers.
+> Rongcheer USA (Rongcheer LLC) is the Cupertino, California subsidiary of Rongcheer Industrial Technology (Suzhou) Co., Ltd. (SZSE: 301360). Rongcheer USA is a vision inspection and fastening technology expert, offering AOI/AVI inspection and dispensing systems and screw-driven systems, including humanoid robot and AI robot fastening assembly.
 
 ## Company facts
 - Name: Rongcheer USA (legal entity: Rongcheer LLC)
