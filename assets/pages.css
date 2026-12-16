@@ -112,3 +112,8 @@
 .sub-hero .figure-block{height:auto;justify-content:center}
 .sub-hero .media-frame,.sub-hero .media-frame--16-9{aspect-ratio:auto;flex:0 0 auto}
 .sub-hero .media-frame img{display:block;width:100%;height:auto;object-fit:contain}
+/* Text-only sub-page hero (guide and overview pages without a hero image) */
+.sub-hero--text .cover-copy{max-width:72ch}
+.sub-hero--text .cover-lead{max-width:68ch}
+.sub-hero .hero-def{margin-top:14px;font-size:15px;line-height:1.6;color:var(--body);max-width:68ch}
+.ref-list a{overflow-wrap:anywhere}

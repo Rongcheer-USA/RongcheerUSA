@@ -23,6 +23,21 @@
 - [Vision-Guided Alignment Assembly](https://www.rongcheerusa.com/vision-guided-alignment): Place precision parts by what the camera sees.
 - [Robotic Assembly Cells & Turnkey Lines](https://www.rongcheerusa.com/robotic-assembly-cells): Dispensing, assembly, fastening and test in one line.
 - [Smart Glasses & AR Eyewear Manufacturing](https://www.rongcheerusa.com/smart-glasses-manufacturing): Assembly, dispensing and inspection for eyewear.
+- [Humanoid Robot Assembly Automation](https://www.rongcheerusa.com/humanoid-robot-assembly-automation): Screw fastening, dispensing and bonding, vision-guided alignment and inspection for robotic arms, dexterous hands and other humanoid robot components.
+
+## Guides
+- [AOI vs AVI vs Machine Vision](https://www.rongcheerusa.com/aoi-vs-avi-vs-machine-vision): What automated optical inspection, automated visual inspection, machine vision and AI visual inspection mean, and where they overlap.
+
+## Capabilities and also known as
+- 3D AOI: also called 3D automated optical inspection or 3D inspection
+- AVI: also called automated visual inspection, automated vision inspection or final vision inspection (FVI); covers cosmetic defect inspection
+- Photometric stereo: also called photometric stereo imaging or 2.5D surface inspection
+- Automated screw fastening: also called automated screwdriving or screw fastening systems, including small-fastener screwdriving
+- Screw float detection: also called raised screw detection or screw seating height inspection
+- Precision dispensing: also called adhesive dispensing; with adhesive bonding
+- Vision-guided alignment: also called CCD alignment or vision-guided assembly
+- Robotic assembly cells: also called automated assembly systems or assembly automation, including precision micro-assembly
+- Humanoid robot assembly automation: fastening, dispensing, alignment and inspection for robotic arm, dexterous hand and actuator and joint module assembly (https://www.rongcheerusa.com/humanoid-robot-assembly-automation)
 
 ## Industries served
 - Smart wearables (smartwatches, rings, earphones, AR/VR eyewear)
