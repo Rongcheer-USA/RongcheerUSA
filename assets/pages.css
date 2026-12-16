@@ -78,7 +78,7 @@
 .category-grid{display:grid;gap:16px;grid-template-columns:1fr;margin-top:28px}
 .category-card{position:relative;min-width:0}
 .category-card h2{font-family:var(--display);font-size:clamp(18px,2.2vw,22px);line-height:1.25;color:var(--ink);letter-spacing:-.015em;margin:4px 0 6px}
-.category-num{display:block;font-family:var(--mono,monospace);font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--brand)!important}
+.category-num{display:block;font-family:var(--mono,monospace);font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--cat-color,var(--brand))!important}
 .section-sub{font-family:var(--display);font-size:clamp(18px,2.2vw,22px);color:var(--ink);letter-spacing:-.015em;margin:36px 0 16px}
 .app-example{scroll-margin-top:64px}
 .app-example+.app-example{margin-top:44px;padding-top:36px;border-top:1px solid var(--line)}
@@ -89,3 +89,26 @@
 .anchor-alias{display:block;height:0;scroll-margin-top:64px}
 @media (min-width:760px){.category-grid{grid-template-columns:1fr 1fr}}
 @media (min-width:900px) and (max-width:1199px){.primary-nav{gap:14px;min-width:0}.primary-nav a,.nav-group>button{font-size:13.5px}.primary-nav>a{flex-shrink:1;min-width:0;white-space:normal;max-width:11em;line-height:1.25;text-align:center}}
+/* Round 2 (Bruce 2026-12-16): art headline, inspection blue / fastening red */
+@font-face{font-family:"Fraunces";font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-wght-normal.woff2) format("woff2-variations"),url(fonts/fraunces-latin-wght-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:"Fraunces";font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-wght-italic.woff2) format("woff2-variations"),url(fonts/fraunces-latin-wght-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{--rc-red:#d70d26;--art:"Fraunces",Georgia,"Times New Roman",serif}
+.cover-title--art{max-width:none;font-family:var(--art);font-weight:600;letter-spacing:-.015em;line-height:1.02;font-size:clamp(2.05rem,9.6vw,3.7rem);text-wrap:nowrap}
+.cover-title--art .ct-line{display:block;white-space:nowrap}
+.cover-title--art .ct-inspect{color:var(--brand)}
+.cover-title--art .ct-fasten{color:var(--rc-red)}
+.cover-title--art .ct-amp{font-style:italic;font-weight:500;font-size:.45em;color:var(--muted);margin-right:.12em}
+.cover-title--art .ct-sub{margin-top:.75rem;font-family:var(--sans);font-size:15px;font-weight:600;letter-spacing:2px;text-transform:uppercase;line-height:1.3;color:var(--muted)}
+@media (min-width:900px){.cover-title--art{font-size:clamp(2.4rem,calc(4.7vw - 6px),3.4rem)}.cover-title--art .ct-sub{font-size:16px}}
+.proof-note{margin-top:14px;font-size:13px;line-height:1.5;color:var(--muted)}
+.category-card--inspect{--cat-color:var(--brand);border-top:3px solid var(--brand)}
+.category-card--fasten{--cat-color:var(--rc-red);border-top:3px solid var(--rc-red)}
+.category-card--fasten>span:last-child{color:var(--rc-red)}
+.category-card--fasten:hover{border-color:var(--rc-red)}
+.theme-fasten .chapter-num,.theme-fasten .chapter-kicker,.theme-fasten .app-example-label,.theme-fasten .chapter-title em,.theme-fasten .app-example-title em{color:var(--rc-red)}
+.theme-fasten .chapter-kicker>span:not(.chapter-num){color:var(--rc-red)}
+#aoi-avi-inspection .chapter-kicker>span:not(.chapter-num){color:var(--brand)}
+/* Sub-page hero images: show the whole picture at its own ratio (was cropped by the 16:9 frame + object-fit:cover) */
+.sub-hero .figure-block{height:auto;justify-content:center}
+.sub-hero .media-frame,.sub-hero .media-frame--16-9{aspect-ratio:auto;flex:0 0 auto}
+.sub-hero .media-frame img{display:block;width:100%;height:auto;object-fit:contain}
