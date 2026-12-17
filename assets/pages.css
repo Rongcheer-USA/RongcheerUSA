@@ -95,7 +95,7 @@
 .cover-title--art .ct-line{display:block;white-space:nowrap}
 .cover-title--art .ct-inspect{color:var(--navy)}
 .cover-title--art .ct-fasten{color:var(--brand)}
-.cover-title--art .ct-amp{font-family:var(--sans);font-style:normal;font-weight:400;font-size:.45em;letter-spacing:0;color:var(--muted);margin-left:.1em}
+.cover-title--art .ct-amp{font-family:var(--sans);font-style:normal;font-weight:400;font-size:.5em;line-height:1.15;letter-spacing:0;color:var(--muted)}
 .cover-title--art .ct-sub{margin-top:.8rem;font-family:var(--sans);font-size:14px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;line-height:1.3;color:var(--muted)}
 @media (min-width:900px){.cover-title--art{font-size:clamp(2.3rem,calc(4.4vw - 6px),3.25rem)}.cover-title--art .ct-sub{font-size:15px}}
 .proof-note{margin-top:14px;font-size:13px;line-height:1.5;color:var(--muted)}
