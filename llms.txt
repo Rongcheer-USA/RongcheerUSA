@@ -13,8 +13,22 @@
 - Standard delivery: 6-8 weeks
 - Inspection performance in volume production: defect escape below 0.2%, overkill below 1.8%
 
-## Core products
-- [All products and solutions](https://www.rongcheerusa.com/products/): overview of AOI/AVI inspection systems and dispensing and screw-driven systems
+## Products
+- [Product catalog](https://www.rongcheerusa.com/products/): equipment by category, with typical throughput, cycle time and footprint
+- Dim/Cos Machine AOI: https://www.rongcheerusa.com/products/#dim-cos-machine-aoi
+- VCM Machine AOI: https://www.rongcheerusa.com/products/#vcm-machine-aoi
+- NC Machine AVI: https://www.rongcheerusa.com/products/#nc-machine-avi
+- FPC Machine AVI: https://www.rongcheerusa.com/products/#fpc-machine-avi
+- Internal Battery Tab AOI: https://www.rongcheerusa.com/products/#internal-battery-tab-aoi
+- Al Case (Power Battery) AOI: https://www.rongcheerusa.com/products/#al-case-power-battery-aoi
+- Finished Cell AOI: https://www.rongcheerusa.com/products/#finished-cell-aoi
+- LCR Function Test Machine: https://www.rongcheerusa.com/products/#lcr-function-test-machine
+- LCR / OS / Click-Ratio Test Machine: https://www.rongcheerusa.com/products/#lcr-os-click-ratio-test-machine
+- Electrical Performance Test Machine: https://www.rongcheerusa.com/products/#electrical-performance-test-machine
+- 5-Axis Dispensing: https://www.rongcheerusa.com/products/#5-axis-dispensing
+- Fan Assembly Equipment: https://www.rongcheerusa.com/products/#fan-assembly-equipment
+
+## Solutions
 - [3D AOI Optical Inspection Systems](https://www.rongcheerusa.com/3d-aoi-inspection-usa): height, flatness and volume measurement with defect detection
 - [AVI Cosmetic & Surface Defect Inspection](https://www.rongcheerusa.com/avi-cosmetic-inspection): automated detection of scratches, pits, dents and glue residue
 - [Photometric Stereo Vision Solutions](https://www.rongcheerusa.com/photometric-stereo-vision): 2.5D photometric stereo and phase deflectometry for reflective surfaces
