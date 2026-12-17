@@ -1,28 +1,54 @@
 # Rongcheer USA
 
-> Rongcheer USA (Rongcheer LLC) is the wholly owned US subsidiary of Rongcheer Industrial Technology (Suzhou) Co., Ltd., listed on the Shenzhen Stock Exchange (SZSE: 301360). It builds precision automation, machine vision inspection (AOI), automated dispensing, and servo fastening equipment, plus turnkey assembly and test lines, for manufacturers of smart wearables, smartphones, and personal computing devices.
+> Rongcheer USA (Rongcheer LLC) is the Cupertino, California subsidiary of Rongcheer Industrial Technology (Suzhou) Co., Ltd. (SZSE: 301360). Rongcheer USA is a vision inspection and fastening technology expert, offering AOI/AVI inspection and dispensing systems and screw-driven systems, including humanoid robot and AI robot fastening assembly.
 
 ## Company facts
-- Name: Rongcheer USA (legal entity: Rongcheer LLC), US office established 2019
-- Parent company: Rongcheer Industrial Technology (Suzhou) Co., Ltd. (SZSE: 301360), automation specialist since 2011
-- Group scale: 35,000 m² manufacturing campus, 837 staff, about 15% of revenue invested in R&D, 240 patents and 126 software copyrights
-- Certifications: ISO 9001, ISO 14001, ISO 45001, ISO 27001, SA8000
+- Name: Rongcheer USA (legal entity: Rongcheer LLC)
+- Parent company: Rongcheer Industrial Technology (Suzhou) Co., Ltd., listed on the Shenzhen Stock Exchange (SZSE: 301360), founded 2011
 - US office: 20863 Stevens Creek Blvd, Ste 450, Cupertino, CA 95014
 - Website: https://www.rongcheerusa.com
+- Phone: +1-669-241-9275
 - Sales and RFQs: Sales@rongcheerusa.com
-- Standard delivery: 6–8 weeks
+- Response time: within 1 business day
+- Standard delivery: 6-8 weeks
+- Inspection performance in volume production: defect escape below 0.2%, overkill below 1.8%
 
-## Capabilities
-- Automated optical inspection (AOI): multi-angle optical imaging, 2.5D photometric stereo and deflectometry, inline metrology and sorting; in volume production, defect escape below 0.2% and overkill below 1.8%
-- Automated precision dispensing: 5-axis micro-dispensing with vision-guided alignment and glue-seam verification
-- Servo screw fastening: multi-axis servo fastening with vision-guided torque control and inline traceability, for laptops, tablets, PCs and keyboards
-- Turnkey assembly and test lines: modular robotic cells with inline optical inspection
+## Core products
+- [3D AOI Optical Inspection Systems](https://www.rongcheerusa.com/3d-aoi-inspection-usa): height, flatness and volume measurement with defect detection
+- [AVI Cosmetic & Surface Defect Inspection](https://www.rongcheerusa.com/avi-cosmetic-inspection): automated detection of scratches, pits, dents and glue residue
+- [Photometric Stereo Vision Solutions](https://www.rongcheerusa.com/photometric-stereo-vision): 2.5D photometric stereo and phase deflectometry for reflective surfaces
+- [Automated Screw Fastening Systems](https://www.rongcheerusa.com/automated-screw-fastening): Multi-axis servo fastening with vision-guided torque control.
+- [Screw Float Detection](https://www.rongcheerusa.com/screw-float-detection): How to catch raised and unseated screws inline.
+- [Precision Dispensing & Adhesive Bonding](https://www.rongcheerusa.com/precision-dispensing-bonding): 5-axis micro-dispensing with inline glue-seam checks.
+- [Vision-Guided Alignment Assembly](https://www.rongcheerusa.com/vision-guided-alignment): Place precision parts by what the camera sees.
+- [Robotic Assembly Cells & Turnkey Lines](https://www.rongcheerusa.com/robotic-assembly-cells): Dispensing, assembly, fastening and test in one line.
+- [Smart Glasses & AR Eyewear Manufacturing](https://www.rongcheerusa.com/smart-glasses-manufacturing): Assembly, dispensing and inspection for eyewear.
+- [Humanoid Robot Assembly Automation](https://www.rongcheerusa.com/humanoid-robot-assembly-automation): Screw fastening, dispensing and bonding, vision-guided alignment and inspection for robotic arms, dexterous hands and other humanoid robot components.
+
+## Guides
+- [AOI vs AVI vs Machine Vision](https://www.rongcheerusa.com/aoi-vs-avi-vs-machine-vision): What automated optical inspection, automated visual inspection, machine vision and AI visual inspection mean, and where they overlap.
+
+## Capabilities and also known as
+- 3D AOI: also called 3D automated optical inspection or 3D inspection
+- AVI: also called automated visual inspection, automated vision inspection or final vision inspection (FVI); covers cosmetic defect inspection
+- Photometric stereo: also called photometric stereo imaging or 2.5D surface inspection
+- Automated screw fastening: also called automated screwdriving or screw fastening systems, including small-fastener screwdriving
+- Screw float detection: also called raised screw detection or screw seating height inspection
+- Precision dispensing: also called adhesive dispensing; with adhesive bonding
+- Vision-guided alignment: also called CCD alignment or vision-guided assembly
+- Robotic assembly cells: also called automated assembly systems or assembly automation, including precision micro-assembly
+- Humanoid robot assembly automation: fastening, dispensing, alignment and inspection for robotic arm, dexterous hand and actuator and joint module assembly (https://www.rongcheerusa.com/humanoid-robot-assembly-automation)
 
 ## Industries served
-- Smart wearables: smartwatches, smart rings, wristbands, wireless earphones, AR eyewear
-- Smartphones and smartphone components
-- Personal computing and 3C electronics: laptops, tablets, PCs, keyboards
-- The parent group also serves new energy, semiconductor, and solar/PV manufacturing
+- Smart wearables (smartwatches, rings, earphones, AR/VR eyewear)
+- Consumer electronics and personal computing (smartphones, tablets, laptops)
+- Automotive electronics
+- Semiconductor packaging (BGA, die)
+- New energy (lithium-ion cells) and solar/PV
+
+## North American support
+- US engineering team in Cupertino, CA for sample evaluation, optical trials, installation and custom equipment engineering
+- Global hubs: Suzhou, Shenzhen, Chengdu, Hong Kong, Vietnam, India
 
 ## Contact
 - Request a quote or engineering consultation: https://www.rongcheerusa.com/#contact
