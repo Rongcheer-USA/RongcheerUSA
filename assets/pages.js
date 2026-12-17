@@ -1,7 +1,7 @@
 (function () {
-  // Staging banner (phase2test only: delete this block before merging to main)
+  // Test-environment banner: shown only on Cloudflare Pages preview hosts (*.pages.dev), never on www.rongcheerusa.com
   try {
-    if (!sessionStorage.getItem('p2-banner-closed')) {
+    if (/(^|\.)pages\.dev$/.test(location.hostname) && !sessionStorage.getItem('p2-banner-closed')) {
       var b = document.createElement('div');
       b.className = 'staging-banner';
       b.setAttribute('role', 'status');
