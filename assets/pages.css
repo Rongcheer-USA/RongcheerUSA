@@ -88,7 +88,7 @@
 .app-example-title em{font-style:normal;color:var(--brand)}
 .anchor-alias{display:block;height:0;scroll-margin-top:64px}
 @media (min-width:760px){.category-grid{grid-template-columns:1fr 1fr}}
-@media (min-width:900px) and (max-width:1199px){.primary-nav{gap:14px;min-width:0}.primary-nav a,.nav-group>button{font-size:13.5px}.primary-nav>a{flex-shrink:1;min-width:0;white-space:normal;max-width:11em;line-height:1.25;text-align:center}}
+@media (min-width:900px) and (max-width:1299px){.primary-nav{gap:14px;min-width:0}.primary-nav a,.nav-group>button{font-size:13.5px}.primary-nav>a{flex-shrink:1;min-width:0;white-space:normal;max-width:11em;line-height:1.25;text-align:center}}
 /* Homepage headline: site sans, navy + brand blue, one color family */
 :root{--navy:#0f1b3d}
 .cover-title--art{max-width:none;font-family:var(--display);font-weight:700;letter-spacing:-.035em;line-height:1.04;font-size:clamp(2rem,9.2vw,3.5rem);text-wrap:nowrap}
