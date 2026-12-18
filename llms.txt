@@ -12,6 +12,12 @@
 - Standard delivery: 6-8 weeks
 - Inspection performance in volume production: defect escape below 0.2%, overkill below 1.8%
 
+## Insights (technical articles)
+- [Insights index](https://www.rongcheerusa.com/insights/)
+- 3D AOI vs 2D AOI: when you need height data: https://www.rongcheerusa.com/insights/3d-aoi-vs-2d-aoi
+- Photometric stereo: seeing scratches and dents only a few microns deep: https://www.rongcheerusa.com/insights/photometric-stereo-shallow-defects
+- Inline glue-seam inspection after dispensing: https://www.rongcheerusa.com/insights/inline-glue-seam-inspection
+
 ## Products
 - [Product catalog](https://www.rongcheerusa.com/products/): equipment by category, with typical throughput, cycle time and footprint
 - Dim/Cos Machine AOI: https://www.rongcheerusa.com/products/#dim-cos-machine-aoi
