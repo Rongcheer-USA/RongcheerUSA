@@ -13,19 +13,19 @@
 - Inspection performance in volume production: defect escape below 0.2%, overkill below 1.8%
 
 ## Core products
-- [3D AOI Optical Inspection Systems](https://www.rongcheerusa.com/3d-aoi-inspection-usa): height, flatness and volume measurement with defect detection
-- [AVI Cosmetic & Surface Defect Inspection](https://www.rongcheerusa.com/avi-cosmetic-inspection): automated detection of scratches, pits, dents and glue residue
-- [Photometric Stereo Vision Solutions](https://www.rongcheerusa.com/photometric-stereo-vision): 2.5D photometric stereo and phase deflectometry for reflective surfaces
-- [Automated Screw Fastening Systems](https://www.rongcheerusa.com/automated-screw-fastening): Multi-axis servo fastening with vision-guided torque control.
-- [Screw Float Detection](https://www.rongcheerusa.com/screw-float-detection): How to catch raised and unseated screws inline.
-- [Precision Dispensing & Adhesive Bonding](https://www.rongcheerusa.com/precision-dispensing-bonding): 5-axis micro-dispensing with inline glue-seam checks.
-- [Vision-Guided Alignment Assembly](https://www.rongcheerusa.com/vision-guided-alignment): Place precision parts by what the camera sees.
-- [Robotic Assembly Cells & Turnkey Lines](https://www.rongcheerusa.com/robotic-assembly-cells): Dispensing, assembly, fastening and test in one line.
-- [Smart Glasses & AR Eyewear Manufacturing](https://www.rongcheerusa.com/smart-glasses-manufacturing): Assembly, dispensing and inspection for eyewear.
-- [Humanoid Robot Assembly Automation](https://www.rongcheerusa.com/humanoid-robot-assembly-automation): Screw fastening, dispensing and bonding, vision-guided alignment and inspection for robotic arms, dexterous hands and other humanoid robot components.
+- [3D AOI Optical Inspection Systems](https://www.rongcheerusa.com/3d-aoi-inspection-usa/): height, flatness and volume measurement with defect detection
+- [AVI Cosmetic & Surface Defect Inspection](https://www.rongcheerusa.com/avi-cosmetic-inspection/): automated detection of scratches, pits, dents and glue residue
+- [Photometric Stereo Vision Solutions](https://www.rongcheerusa.com/photometric-stereo-vision/): 2.5D photometric stereo and phase deflectometry for reflective surfaces
+- [Automated Screw Fastening Systems](https://www.rongcheerusa.com/automated-screw-fastening/): Multi-axis servo fastening with vision-guided torque control.
+- [Screw Float Detection](https://www.rongcheerusa.com/screw-float-detection/): How to catch raised and unseated screws inline.
+- [Precision Dispensing & Adhesive Bonding](https://www.rongcheerusa.com/precision-dispensing-bonding/): 5-axis micro-dispensing with inline glue-seam checks.
+- [Vision-Guided Alignment Assembly](https://www.rongcheerusa.com/vision-guided-alignment/): Place precision parts by what the camera sees.
+- [Robotic Assembly Cells & Turnkey Lines](https://www.rongcheerusa.com/robotic-assembly-cells/): Dispensing, assembly, fastening and test in one line.
+- [Smart Glasses & AR Eyewear Manufacturing](https://www.rongcheerusa.com/smart-glasses-manufacturing/): Assembly, dispensing and inspection for eyewear.
+- [Humanoid Robot Assembly Automation](https://www.rongcheerusa.com/humanoid-robot-assembly-automation/): Screw fastening, dispensing and bonding, vision-guided alignment and inspection for robotic arms, dexterous hands and other humanoid robot components.
 
 ## Guides
-- [AOI vs AVI vs Machine Vision](https://www.rongcheerusa.com/aoi-vs-avi-vs-machine-vision): What automated optical inspection, automated visual inspection, machine vision and AI visual inspection mean, and where they overlap.
+- [AOI vs AVI vs Machine Vision](https://www.rongcheerusa.com/aoi-vs-avi-vs-machine-vision/): What automated optical inspection, automated visual inspection, machine vision and AI visual inspection mean, and where they overlap.
 
 ## Capabilities and also known as
 - 3D AOI: also called 3D automated optical inspection or 3D inspection
@@ -36,7 +36,7 @@
 - Precision dispensing: also called adhesive dispensing; with adhesive bonding
 - Vision-guided alignment: also called CCD alignment or vision-guided assembly
 - Robotic assembly cells: also called automated assembly systems or assembly automation, including precision micro-assembly
-- Humanoid robot assembly automation: fastening, dispensing, alignment and inspection for robotic arm, dexterous hand and actuator and joint module assembly (https://www.rongcheerusa.com/humanoid-robot-assembly-automation)
+- Humanoid robot assembly automation: fastening, dispensing, alignment and inspection for robotic arm, dexterous hand and actuator and joint module assembly (https://www.rongcheerusa.com/humanoid-robot-assembly-automation/)
 
 ## Industries served
 - Smart wearables (smartwatches, rings, earphones, AR/VR eyewear)
